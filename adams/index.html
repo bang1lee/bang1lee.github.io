@@ -93,6 +93,87 @@ dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
 @media(max-width:362px){h1 small{display:none}h1{white-space:normal;word-break:keep-all}.mode button{padding:7px 6px}}
 @media(max-height:540px) and (min-width:560px){header{display:flex}#search{width:auto}}
 @media(max-height:540px) and (max-width:559px){header{display:grid}#search{width:100%}}
+/* A single guided reading of the chart. */
+#tourStart,#tourHead,#tourControls,#tourHead button,#tourFoot,#tourTitleRow{display:flex;align-items:center}
+#tourStart{flex:none;gap:7px;padding:0 14px;height:41px;background:#f0dca4;color:#14362c;white-space:nowrap;justify-content:center;border-radius:3px;font:700 16px var(--serif)}
+#tourStart:hover{background:#fff1ca}
+#tourStart svg,#play svg{width:13px;height:14px;fill:currentColor}
+#search{min-width:0}
+#app[data-tour=on] :is(header,nav,#tools,footer){display:none!important}
+#tourHead{background:var(--pine);color:var(--paper);padding:0 clamp(12px,2.4vw,44px);gap:16px;border-bottom:1px solid var(--brass);flex:none}
+#tourHead strong{display:flex;align-items:center;gap:9px;white-space:nowrap;font:700 17px var(--serif);color:#f7dfa5}
+#tourHead svg,#tourControls .arrow{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#tourHead button{gap:6px;justify-content:center;white-space:nowrap;height:50px;font-size:14px}
+#tourHead button:hover{color:#ffdf96}
+#tourCount{font:italic 16px Georgia,serif;letter-spacing:.05em;white-space:nowrap;color:#f9e6bb}
+#tourSteps{display:flex;align-items:center;flex:1;max-width:830px;margin:0 auto;min-width:0}
+#tourSteps button{flex:1;position:relative;color:#dddcca;font:500 15px var(--serif)}
+#tourSteps button[aria-current=true]{color:#ffe2a0;font-weight:700;box-shadow:inset 0 -3px #e9c574}
+#tourSteps button:hover{background:#ffffff0e;color:white}
+#tourFoot{flex:none;position:relative;justify-content:center;gap:clamp(24px,4vw,70px);padding:17px 3vw max(18px,env(safe-area-inset-bottom));background:#faf4e5;box-shadow:0 -3px 18px #28190230}
+#tourTrack{position:absolute;left:0;right:0;top:0;height:4px;background:#c8bb97}
+#tourProgress{display:block;width:100%;height:100%;background:#a65326;transform-origin:left;transform:scaleX(0)}
+#tourCaption{flex:1;max-width:900px;word-break:keep-all;overflow-wrap:anywhere}
+#tourTitleRow{gap:6px 18px;flex-wrap:wrap;align-items:baseline}
+#tourTitle{font:700 clamp(20px,2vw,26px)/1.42 var(--serif);letter-spacing:-.045em;color:var(--pine);margin:0}
+#tourRef{font:600 14px/1.4 system-ui,sans-serif;color:#87411f}
+#tourText{font:500 clamp(16px,1.46vw,19px)/1.65 var(--serif);letter-spacing:-.018em;margin:5px 0 0;min-height:3.3em;text-wrap:pretty}
+#tourControls{justify-content:center;gap:10px}
+#tourControls button{display:flex;align-items:center;justify-content:center;gap:5px;color:var(--pine);height:44px;padding:0 8px;font-size:15px;font-weight:600;white-space:nowrap;border-radius:4px}
+#tourControls button:not(:disabled):hover{background:#e9ddc3}
+#tourControls #play{gap:9px;color:var(--paper);background:var(--pine);width:125px}
+#tourControls #play:hover{background:#285246}
+@media(min-width:721px) and (max-width:1100px){header{gap:12px;padding:10px 14px}#tourStart{padding:0 10px;font-size:15px}#tourHead{gap:10px}#tourSteps button{font-size:13px}#tourFoot{gap:16px;padding-inline:2vw}#tourControls{gap:3px}}
+@media(max-width:900px){#tourHead strong svg,#tourShare span,#tourControls .stepText{display:none}#tourControls .arrow{width:22px;height:22px}#tourControls button{min-width:40px}#tourHead{gap:10px}#tourHead button{min-width:34px}#tourSteps button{min-width:0}}
+@media(max-width:720px){
+ #tourStart{grid-row:2;height:37px}
+
+ #tourHead{gap:7px;padding:0 10px}#tourHead strong{font-size:15px}#tourCount{font-size:14px}#tourHead button{height:43px}
+ #tourSteps button{font-size:0}#tourSteps button:before{content:"";width:7px;height:7px;border-radius:50%;background:#8d9c8e}
+ #tourSteps button[aria-current=true]{box-shadow:none}#tourSteps button[aria-current=true]:before{background:#f8d88e;box-shadow:0 0 0 2px #766944}
+ #tourFoot{flex-direction:column;align-items:stretch;gap:10px;padding:14px 18px max(11px,env(safe-area-inset-bottom))}
+ #tourTitleRow{gap:1px 12px}#tourTitle{font-size:20px}#tourRef{font-size:12px}
+ #tourText{line-height:1.6;margin-top:5px;font-size:16px;min-height:4.8em}
+ #tourControls{justify-content:space-between;gap:10px}#tourControls .stepText{display:inline}#tourControls button{height:42px;font-size:14px}
+}
+@media(max-width:410px){#tourTitleRow{display:block}#tourRef{display:block;margin-top:2px}#tourEnd span{display:none}#tourControls #play{width:110px}}
+@media(max-width:355px){#tourSteps{visibility:hidden}#tourControls{gap:2px}#tourFoot{padding-inline:12px}#tourText{font-size:15px}}
+@media(max-height:540px){
+ #tourHead button{height:36px}#tourStart{height:34px;font-size:14px;padding-inline:8px}#tourFoot{padding:9px 14px 7px;gap:10px}#tourTitle{font-size:17px}#tourText{font-size:14px;min-height:0;line-height:1.48;margin-top:2px}#tourRef{font-size:11px}
+ #tourControls{gap:2px}#tourControls #play{width:95px;font-size:13px}#tourControls button{height:37px;min-width:33px;padding:0 4px}#tourControls .stepText{display:none}
+}
+@media(max-height:540px) and (min-width:560px){
+ #tourFoot{flex-direction:row;align-items:center}header{gap:7px}#guide span,#share span{display:none}
+}
+@media(max-height:540px) and (max-width:720px) and (min-width:560px){h1{max-width:127px;white-space:normal;font-size:13px}.mode button{padding:6px 5px}}
+#printOpen{display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;font:500 16px var(--serif);min-height:37px}
+#printOpen svg{height:22px;width:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+#printGuide{width:550px;padding:24px 27px;word-break:keep-all;overflow-wrap:anywhere}
+#printGuide h2{margin-bottom:13px}
+.printStrip{display:flex;aspect-ratio:50195/5347;margin:14px 0 8px;border:1px solid #937038;background:#dbc9a3;overflow:hidden}
+.printStrip img{flex:1;min-width:0;width:10%;height:100%;display:block}
+#printGuide strong{color:var(--pine)}
+#printGuide p{font-size:15px;line-height:1.62;margin:7px 0}
+#printGuide .size{text-align:center;font-variant-numeric:tabular-nums;font-weight:600;color:#764329;font-size:14px;margin:6px 0 15px}
+.printChoice,.printActions{display:flex;gap:8px;margin:17px 0 13px}
+#printGuide .printChoice button,.printActions button,#rollLink{flex:1;display:flex;justify-content:center;align-items:center;min-height:43px;font-weight:600;color:#183d32;border:1px solid #b39b69;border-radius:3px;background:#fff9eb;padding:7px 10px;font-size:15px;line-height:1.4;text-align:center;text-decoration:none}
+#printGuide .printChoice button[aria-pressed=true]{background:#f1dca4;border:2px solid var(--pine)}
+#printGuide #printWhole,#rollLink{background:var(--pine);color:white;border:1px solid var(--pine)}
+#printGuide .note{font-size:14px;color:#715634;margin:8px 0 0}
+#printGuide progress{width:100%;height:8px;display:block;accent-color:var(--pine);margin:16px 0 10px}
+#printGuide #rollStatus{font-size:14px;color:#773a21}
+#printGuide #rollStatus:empty{display:none}
+#printGuide #rollLink{margin-top:12px}
+@media(max-width:1199px){#printOpen span,#guide span,#share span{display:none}header{gap:13px}}
+@media(max-width:840px) and (min-width:721px){header{gap:9px;padding:9px 11px}h1{font-size:16px}#search input::placeholder{font-size:13px}#tourStart{padding:0 8px}}
+@media(max-width:720px){
+ header{grid-template-columns:minmax(0,1fr) auto 25px 25px 25px;gap:6px}
+ #search{grid-column:1/3}#tourStart{grid-column:3/-1;font-size:13px;padding:0 4px;gap:4px}#tourStart svg{width:10px}
+ #guide{width:25px}.mode button{padding:6px}#printGuide{padding:18px;max-width:95vw}
+}
+@media(max-width:405px){h1 small{display:none}h1{white-space:normal;word-break:keep-all}#printGuide .size{font-size:13px}#printGuide .printActions button{font-size:14px;padding:8px}}
+@media(max-width:355px){header{gap:4px;padding-inline:7px}.mode button{font-size:13px;padding:6px 4px}}
+@media(max-height:540px) and (min-width:560px){header{gap:7px}#tourStart{height:34px}#search{min-width:0}#printOpen{min-height:30px}}
 </style>
 </head>
 <body>
@@ -100,11 +181,19 @@ dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
 <header>
 <h1>애덤스 성경·세계사 연대표<small>Adams’ Chart of History &nbsp;·&nbsp; 1881</small></h1>
 <div id="search"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="6"/><path d="m11 11 6 6"/></svg><input type="search" id="query" autocomplete="off" aria-label="한글 번역에서 찾기" placeholder="인물·지명·사건 검색" aria-controls="results"><div id="results" hidden></div></div>
+<button id="tourStart" title="창조부터 예수님의 부활까지 일곱 장면 자동 재생"><svg viewBox="0 0 12 14" aria-hidden="true"><path d="M1 0 12 7 1 14Z"/></svg>성경 투어</button>
 <div class="mode"><button id="ko" aria-pressed="true">한글</button><button id="en" aria-pressed="false">원본</button></div>
+<button id="printOpen" aria-label="인쇄 가이드 및 PDF 저장" title="인쇄 가이드 및 PDF 저장"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg><span>인쇄</span></button>
 <button id="guide" aria-label="도움말"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 2.8q-1 .5-1 2M12 17h.01"/></svg><span>읽는 법</span></button>
 <button id="share" aria-label="공유" title="연대표 공유"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>공유</span></button>
 </header>
 <nav id="nav" aria-label="시대별 탐색"></nav>
+<div id="tourHead" hidden>
+<strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>성경 투어</strong>
+<span id="tourCount"></span><div id="tourSteps" role="group" aria-label="성경 장면 선택"></div>
+<button id="tourShare" aria-label="성경 투어 공유"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>공유</span></button>
+<button id="tourEnd" aria-label="투어 끝내기"><span>끝내기</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+</div>
 <main>
 <canvas id="stage" tabindex="0" aria-label="연대표. 방향키로 이동, 더하기와 빼기로 확대 및 축소, 한글을 눌러 크게 읽기"></canvas>
 <div id="status" role="status">연대표를 여는 중…</div>
@@ -118,7 +207,38 @@ dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
 </div>
 <aside id="reading" hidden aria-label="확대 읽기"><button id="close" aria-label="읽기 닫기" class="cross">×</button><small id="chName"></small><h2 id="tileName"></h2><article id="quote"></article><p id="explain"></p><div id="pager"><button id="before">이전 구역</button><button id="return">해당 위치</button><button id="after">다음 구역</button></div><details id="catalog"><summary id="catalogTitle">한글 모아 읽기</summary><p>위에서 아래로 정리한 목록입니다. 항목을 누르면 해당 위치를 확대합니다.</p><div id="entries"></div></details></aside>
 </main>
+<section id="tourFoot" hidden aria-label="성경 투어 해설">
+<div id="tourTrack" aria-hidden="true"><i id="tourProgress"></i></div>
+<div id="tourCaption" aria-live="polite" aria-atomic="true">
+<div id="tourTitleRow"><h2 id="tourTitle"></h2><span id="tourRef"></span></div>
+<p id="tourText"></p>
+</div>
+<div id="tourControls">
+<button id="tourPrev" aria-label="이전 장면"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span class="stepText">이전</span></button>
+<button id="play"><svg viewBox="0 0 12 14" aria-hidden="true"><path id="playIcon"/></svg><span id="playText"></span></button>
+<button id="tourNext" aria-label="다음 장면"><span class="stepText">다음</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+</section>
 <footer><button id="chapter" title="이 구역 해설 열기"></button><canvas id="minimap" aria-label="전체 연대표에서 위치 선택"></canvas><div id="legend">끌어서 이동 · 글자를 눌러 크게 읽기</div></footer>
+<dialog id="printGuide" aria-labelledby="printTitle">
+<button id="printClose" class="cross" aria-label="인쇄 가이드 닫기">×</button>
+<small>인쇄 가이드 · 롤 용지</small><h2 id="printTitle">연대표를 한 장으로 인쇄하기</h2>
+<div class="printStrip" id="printStrip" aria-hidden="true"></div>
+<p class="size">가로 4.8m × 세로 51.1cm &nbsp;·&nbsp; 266ppi</p>
+<p><strong>출력소에 이렇게 요청하세요.</strong><br>“폭 610mm 롤 용지에 실제 크기 100%로, 나누지 않고 한 장으로 출력해 주세요.”</p>
+<div class="printChoice" role="group" aria-label="인쇄 언어">
+<button id="printKo" aria-pressed="true">한글본</button><button id="printEn" aria-pressed="false">영문 원본</button>
+</div>
+<p id="editionNote"></p>
+<p class="note">작은 주석은 가까이서 읽어야 합니다. 현재 위치를 A4 가로 한 장에 100%로 시험 인쇄해 보세요.</p>
+<div class="printActions">
+<button id="printWhole">전체 한 장 PDF</button><button id="printSample">A4 시험 인쇄 PDF</button>
+</div>
+<progress id="rollProgress" max="100" value="0" hidden aria-label="PDF 생성 진행률"></progress>
+<p id="rollStatus" role="status"></p>
+<a id="rollLink" hidden download>PDF 저장</a>
+<p class="note">전체 PDF는 용량이 커서 컴퓨터에서 저장하는 것을 권합니다.</p>
+</dialog>
 <dialog id="links" aria-labelledby="sharetitle">
 <button id="leave" class="cross" aria-label="공유 창 닫기">×</button>
 <small>1881년판 · 한글 대조판</small><h2 id="sharetitle">연대표 공유</h2>
@@ -129,6 +249,7 @@ dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
 <p id="notice" role="status" aria-live="polite"></p>
 </dialog>
 <dialog id="help"><button id="dismiss" class="cross" aria-label="닫기">×</button><small>1881년판  ·  세바스천 C. 애덤스</small><h2>연대표를 읽는 법</h2>
+<p><b>성경 투어</b>를 누르면 창조부터 예수님의 십자가와 부활까지 일곱 장면을 따라갑니다. 스페이스바로 멈추거나 이어 보고, 좌우 방향키로 장면을 옮깁니다. 그림을 끌거나 확대해도 잠시 멈춥니다. Esc를 누르면 보던 곳으로 돌아갑니다.</p>
 <p>굵은 검은 선은 시간의 흐름입니다. 기둥 사이는 100년, 가는 붉은 선 사이는 10년입니다. 한 사람의 생애를 표시한 선에서 자녀의 선이 갈라집니다. 물음표는 연대가 불확실하다는 뜻입니다.</p>
 <p>마우스 휠이나 두 손가락으로 확대하고, 끌어서 이동하세요. 아래 작은 지도에서 위치를 고르거나 시대 이름을 누르면 그 시대로 이동합니다.</p>
 <p>한글 표기를 누르면 크게 읽을 수 있습니다. 펼친 책 모양 버튼을 누르고 ‘한글 모아 읽기’를 열면 같은 구역의 번역을 이어 읽을 수 있습니다. 검색창에서 ‘노아’, ‘스룹바벨’, ‘예루살렘’처럼 입력해 보세요. <b>원본</b>을 누르면 같은 위치의 영문 인쇄면이 보입니다.</p>
@@ -137,7 +258,8 @@ dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
 <p class="small"><a href="https://commons.wikimedia.org/wiki/File:Adams_Synchronological_Chart,_1881.jpg" target="_blank" rel="noopener">1881년 원도 · David Rumsey Map Collection</a><br><a href="https://www.adamschart.org/" target="_blank" rel="noopener">참고한 영어판 웹 뷰어</a></p></dialog>
 </div>
 <noscript>연대표를 보려면 자바스크립트를 켜 주세요.</noscript>
-<script src="viewer.js?v=1"></script>
+<script src="roll.js?v=1"></script>
+<script src="viewer.js?v=2"></script>
 <template id="type-license">Adams web lettering, subset of Noto Serif KR. (c) 2017-2024 Adobe (http://www.adobe.com/).
 SIL Open Font License 1.1
 =========================
