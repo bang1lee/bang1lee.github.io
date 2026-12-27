@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#133b31"><title>애덤스 성경·세계사 연대표 | 1881년판</title>
+<meta name="description" content="아담에서 19세기까지, 애덤스의 1881년 세계사 연대표를 한글과 영문으로 비교하고 인물과 사건을 찾아보세요.">
+<meta property="og:title" content="애덤스 성경·세계사 연대표 · 한글 대조판">
+<meta property="og:description" content="1881년 원도 위에서 한글로 인물과 사건을 찾고, 60개 구역의 해설을 읽어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://raw.githubusercontent.com/bang1lee/bang1lee.github.io/gh-pages/adams/maps/p0.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23153b31'/%3E%3Cpath d='M4 8Q11 6 16 10Q21 6 28 8V24Q21 22 16 26Q11 22 4 24ZM16 10V26' stroke='%23ebd18c' fill='none' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="maps/p0.webp" as="image">
+<style>
+@font-face{font-family:Adams;src:url("serif.woff2?v=1") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Adams;src:url("bold.woff2?v=1") format("woff2");font-weight:700;font-display:swap}
+:root{--pine:#153b31;--paper:#faf4e3;--brass:#d3b265;--red:#833923;--serif:Adams,"AppleMyungjo",Batang,serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;color:#231d13;background:#172b25;font:16px/1.5 system-ui,"Apple SD Gothic Neo",sans-serif;overflow:hidden}
+button,input,dialog{font:inherit;color:inherit}
+button{cursor:pointer;border:0;padding:0;background:transparent;touch-action:manipulation}
+button:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #d3a442;outline-offset:-3px}
+button:disabled{opacity:.42;cursor:default}a{color:inherit}
+#app{position:relative;height:100vh;height:100dvh;display:flex;flex-flow:column;isolation:isolate}
+header{background:var(--pine);border-bottom:2px solid #99793b;display:flex;align-items:center;color:var(--paper);gap:clamp(12px,2.4vw,42px);padding:11px 24px;z-index:7}
+h1{font:700 21px/1.42 var(--serif);margin:0;white-space:nowrap;letter-spacing:-.04em}
+h1 small{display:block;font:italic 13px/1.4 Georgia,serif;letter-spacing:.11em;color:#ddc383;margin-top:1px}
+#search{flex:1;position:relative;max-width:700px;margin:auto}
+input{width:100%;display:block;height:42px;padding:0 38px;border:1px solid #c2a567;border-radius:3px;font-size:16px;background:#fff9ed;color:#192f29}
+input::placeholder{color:#736956;font-size:15px}
+#search>svg{position:absolute;left:11px;top:12px;color:#6e5a36}
+#results{position:absolute;top:calc(100% + 7px);margin:0;left:0;width:100%;max-height:min(440px,56vh);overflow-y:auto;box-shadow:0 14px 36px #10201940;background:var(--paper);color:#282319;border:1px solid #aa8c52;border-radius:3px}
+#results button,#results p{display:block;width:100%;text-align:left;border-bottom:1px solid #dcd0bb;padding:12px 17px;font-size:16px;margin:0;word-break:keep-all;overflow-wrap:anywhere}
+#results small{display:block;color:var(--red);font:700 13px/1.6 var(--serif)}
+#results button:hover,#results button:focus{background:#f4dfb6}
+.mode{display:flex;white-space:nowrap;font:700 15px/1.4 var(--serif);border:1px solid #c9ab67;border-radius:3px;overflow:hidden}
+.mode button{padding:9px 17px}
+.mode [aria-pressed=true]{background:#dbc17e;color:#192f27}
+#guide{font:500 15px var(--serif);white-space:nowrap;display:flex;align-items:center;gap:7px;height:40px}
+nav{display:grid;grid-template-columns:repeat(11,minmax(max-content,1fr));padding:6px 15px;gap:5px;background:#ede5ce;border-bottom:1px solid #98743c;overflow:auto;scrollbar-width:none;z-index:2}
+nav button{border:1px solid #b9a476;border-radius:2px;color:#224036;background:#f8f3e7;min-width:74px;padding:5px 7px 6px;font:700 15px/1.25 var(--serif);white-space:nowrap}
+nav button b{display:block;font:italic 14px Georgia;margin:0 0 3px;color:#855728}
+nav button:hover{background:#fffaf2;border-color:#876830}
+nav button[aria-current=true]{background:var(--pine);color:#fffae9;border-color:var(--pine)}
+nav button[aria-current=true] b{color:var(--brass)}
+main{position:relative;flex:1;min-height:0;overflow:hidden;background:#202e28;display:flex}
+#stage{display:block;touch-action:none;cursor:grab;min-width:0;flex:1;height:100%;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#stage:active{cursor:grabbing}
+#tools{position:absolute;right:18px;bottom:16px;display:flex;flex-direction:column;gap:8px;color:var(--paper)}
+#tools button{width:46px;height:46px;display:grid;place-items:center;background:#133a30f5;border:1px solid #c29b50;box-shadow:0 2px 4px #0003;border-radius:50%}
+#tools button:hover,#tools button[aria-expanded=true]{background:#244d42;color:#ffe6a8}
+#tools svg,#guide svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#zoomValue{text-align:center;background:var(--pine);border-radius:12px;font:13px/1.8 Georgia;cursor:default}
+#reading{position:absolute;z-index:4;left:17px;bottom:17px;max-width:calc(100% - 100px);width:386px;max-height:calc(100% - 30px);overflow-y:auto;background:#fcf6e8;color:#262015;padding:21px 23px;box-shadow:0 8px 20px #1d201e40;border:1px solid #8f7139;border-top:4px solid var(--pine)}
+#reading article{font:500 17px/1.83 var(--serif);word-break:keep-all;overflow-wrap:anywhere}
+#reading h2,dialog h2{font:700 21px/1.5 var(--serif);color:var(--pine);margin:5px 0 11px}
+#reading small,dialog small{color:var(--red);font-weight:600;font-size:13px;letter-spacing:.04em}
+#reading p{margin:10px 0;font-size:15px;line-height:1.7;word-break:keep-all}
+#quote:not(:empty){padding-bottom:15px;border-bottom:1px solid #cfbe97;margin-bottom:14px}
+.cross{float:right;font-size:26px;width:32px;line-height:30px}
+#pager{margin-top:18px;display:flex;border-top:1px solid #cfbe97;padding-top:11px;justify-content:space-between;color:var(--pine);font-size:15px}
+#pager button{padding:3px}
+#catalog{border-top:1px solid #cfbe97;margin-top:13px}
+#catalog summary{cursor:pointer;font:700 16px/1.6 var(--serif);color:var(--pine);padding:12px 0 0}
+#catalog p{font-size:14px;color:#675236}
+#entries button{display:block;width:100%;border-top:1px solid #e0d5b8;font:500 17px/1.7 var(--serif);text-align:left;padding:12px 2px;word-break:keep-all;overflow-wrap:anywhere}
+#entries button:hover,#entries button:focus{background:#f1e4be;color:#173a2b}
+footer{display:flex;align-items:center;gap:18px;padding:8px 22px max(8px,env(safe-area-inset-bottom));background:var(--pine);color:var(--paper);border-top:1px solid #c09850}
+#minimap{height:43px;flex:1;min-width:1px;cursor:crosshair;touch-action:none;display:block;border:1px solid #bc9f66;border-radius:1px}
+#chapter{font:700 15px var(--serif);width:200px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;text-align:left}
+#chapter i{font:italic 17px Georgia;color:var(--brass);margin-right:9px}
+#legend{font-size:14px;color:#efe3be}
+dialog{padding:28px 32px;max-width:min(90vw,550px);max-height:88vh;overflow:auto;border:3px double #907037;background:var(--paper);box-shadow:0 10px 80px #10201870}
+dialog::backdrop{background:#0a1714a6}
+dialog p{word-break:keep-all}dialog hr{border:0;border-top:1px solid #c8af78}
+dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
+#status{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:#16392eed;color:white;padding:5px 14px;z-index:3;pointer-events:none;white-space:nowrap;font-size:14px}
+[hidden],#app.wide header,#app.wide nav,#app.wide footer{display:none!important}
+@media(max-width:950px){#legend{display:none}header{gap:13px;padding:10px 13px}.mode button{padding:9px 11px}#guide span{display:none}h1{font-size:18px}nav{padding:5px 7px}#chapter{width:168px}}
+@media(max-width:720px){header{display:grid;grid-template-columns:1fr auto auto;row-gap:8px;column-gap:9px;padding:9px 11px}h1{font-size:clamp(14px,4vw,19px)}h1 small{font-size:11px;letter-spacing:.06em}.mode button{font-size:14px;padding:7px 10px}#guide{width:28px;justify-content:center}#search{grid-row:2;grid-column:1/-1;width:100%}#search input{height:37px}#search>svg{top:9px}nav{gap:4px;padding:4px 6px}nav button{min-width:auto;display:flex;align-items:center;gap:4px;padding:8px 10px;font-size:14px}nav button b{font-size:12px;margin:0}#tools{right:9px;bottom:10px;gap:6px}#tools button{width:41px;height:41px}#reading{padding:15px;left:8px;bottom:8px;max-width:calc(100% - 66px);max-height:58%}#reading article{font-size:16px}#reading h2{font-size:18px}footer{padding:6px 9px;gap:9px}#chapter{width:108px;font-size:14px}#chapter i{display:none}#minimap{height:37px}}
+@media(max-height:540px){h1 small,#legend,#zoomValue{display:none}header{display:flex;padding:4px 12px}h1{font-size:15px}#search{width:auto;min-width:80px}#search input{height:35px}#search>svg{top:8px}.mode button{padding:6px}nav button{display:flex;align-items:center;gap:4px;padding:5px 11px;font-size:14px}nav button b{margin:0;font-size:12px}#tools{flex-direction:row}#tools button{width:36px;height:36px}footer{padding:3px 12px}#minimap{height:29px}#reading{max-height:90%;max-width:50%}}
+#share{display:flex;align-items:center;gap:7px;white-space:nowrap;font:500 16px var(--serif);padding:8px 0}
+#share svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#links{width:510px;max-width:94vw;padding:22px 24px}
+#links label{display:block;margin:18px 0 5px;font:700 16px var(--serif);color:var(--pine)}
+#links .copyline{display:flex;gap:8px}
+#links .copyline button{border-radius:3px;background:var(--pine);color:var(--paper);white-space:nowrap;padding:7px 14px}
+#links input{font:16px Georgia,serif;min-width:0;padding:6px 9px}
+#links p{margin:6px 0;font-size:16px}
+#links #notice{min-height:1.6em;color:#7a361f;margin:12px 0 0}
+@media(max-width:1000px){#share span,#guide span{display:none}}
+@media(max-width:720px){header{grid-template-columns:minmax(0,1fr) auto 27px 27px;column-gap:6px}#share{justify-content:center}h1{font-size:clamp(13px,3.9vw,19px)}h1 small{font-size:10px}.mode button{padding:7px 8px}}
+@media(max-width:362px){h1 small{display:none}h1{white-space:normal;word-break:keep-all}.mode button{padding:7px 6px}}
+@media(max-height:540px) and (min-width:560px){header{display:flex}#search{width:auto}}
+@media(max-height:540px) and (max-width:559px){header{display:grid}#search{width:100%}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+<h1>애덤스 성경·세계사 연대표<small>Adams’ Chart of History &nbsp;·&nbsp; 1881</small></h1>
+<div id="search"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="6"/><path d="m11 11 6 6"/></svg><input type="search" id="query" autocomplete="off" aria-label="한글 번역에서 찾기" placeholder="인물·지명·사건 검색" aria-controls="results"><div id="results" hidden></div></div>
+<div class="mode"><button id="ko" aria-pressed="true">한글</button><button id="en" aria-pressed="false">원본</button></div>
+<button id="guide" aria-label="도움말"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 2.8q-1 .5-1 2M12 17h.01"/></svg><span>읽는 법</span></button>
+<button id="share" aria-label="공유" title="연대표 공유"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>공유</span></button>
+</header>
+<nav id="nav" aria-label="시대별 탐색"></nav>
+<main>
+<canvas id="stage" tabindex="0" aria-label="연대표. 방향키로 이동, 더하기와 빼기로 확대 및 축소, 한글을 눌러 크게 읽기"></canvas>
+<div id="status" role="status">연대표를 여는 중…</div>
+<div id="tools">
+<button id="read" aria-label="구역 해설" title="구역 해설" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg></button>
+<button id="plus" aria-label="확대" title="확대"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button>
+<div id="zoomValue"></div>
+<button id="minus" aria-label="축소" title="축소"><svg viewBox="0 0 24 24"><path d="M4 12h16"/></svg></button>
+<button id="home" aria-label="처음 위치" title="창조와 계보로 돌아가기"><svg viewBox="0 0 24 24"><path d="M2 11 12 3 22 11M5 10v11h5v-7h4v7h5V10"/></svg></button>
+<button id="screen" aria-label="전체 화면" title="전체 화면"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg></button>
+</div>
+<aside id="reading" hidden aria-label="확대 읽기"><button id="close" aria-label="읽기 닫기" class="cross">×</button><small id="chName"></small><h2 id="tileName"></h2><article id="quote"></article><p id="explain"></p><div id="pager"><button id="before">이전 구역</button><button id="return">해당 위치</button><button id="after">다음 구역</button></div><details id="catalog"><summary id="catalogTitle">한글 모아 읽기</summary><p>위에서 아래로 정리한 목록입니다. 항목을 누르면 해당 위치를 확대합니다.</p><div id="entries"></div></details></aside>
+</main>
+<footer><button id="chapter" title="이 구역 해설 열기"></button><canvas id="minimap" aria-label="전체 연대표에서 위치 선택"></canvas><div id="legend">끌어서 이동 · 글자를 눌러 크게 읽기</div></footer>
+<dialog id="links" aria-labelledby="sharetitle">
+<button id="leave" class="cross" aria-label="공유 창 닫기">×</button>
+<small>1881년판 · 한글 대조판</small><h2 id="sharetitle">연대표 공유</h2>
+<label for="position" id="positionName">현재 위치</label>
+<div class="copyline"><input type="text" id="position" readonly><button id="copyHere" aria-label="현재 위치 링크 복사">복사</button></div>
+<label for="beginning">처음부터 보기</label>
+<div class="copyline"><input type="text" id="beginning" readonly><button id="copyStart" aria-label="시작 링크 복사">복사</button></div>
+<p id="notice" role="status" aria-live="polite"></p>
+</dialog>
+<dialog id="help"><button id="dismiss" class="cross" aria-label="닫기">×</button><small>1881년판  ·  세바스천 C. 애덤스</small><h2>연대표를 읽는 법</h2>
+<p>굵은 검은 선은 시간의 흐름입니다. 기둥 사이는 100년, 가는 붉은 선 사이는 10년입니다. 한 사람의 생애를 표시한 선에서 자녀의 선이 갈라집니다. 물음표는 연대가 불확실하다는 뜻입니다.</p>
+<p>마우스 휠이나 두 손가락으로 확대하고, 끌어서 이동하세요. 아래 작은 지도에서 위치를 고르거나 시대 이름을 누르면 그 시대로 이동합니다.</p>
+<p>한글 표기를 누르면 크게 읽을 수 있습니다. 펼친 책 모양 버튼을 누르고 ‘한글 모아 읽기’를 열면 같은 구역의 번역을 이어 읽을 수 있습니다. 검색창에서 ‘노아’, ‘스룹바벨’, ‘예루살렘’처럼 입력해 보세요. <b>원본</b>을 누르면 같은 위치의 영문 인쇄면이 보입니다.</p>
+<p>상단의 공유 버튼으로 현재 위치를 나눌 수 있습니다. 방향키로 이동하고 +와 − 키로 확대·축소합니다. K 키로 한글과 원본을 전환하고 Esc 키로 해설을 닫습니다.</p><hr>
+<p class="small" id="scope"></p><p class="small">연대와 민족의 계통은 19세기 저자의 해석을 반영합니다. 오늘날의 역사 연구와 다른 부분이 있습니다.</p>
+<p class="small"><a href="https://commons.wikimedia.org/wiki/File:Adams_Synchronological_Chart,_1881.jpg" target="_blank" rel="noopener">1881년 원도 · David Rumsey Map Collection</a><br><a href="https://www.adamschart.org/" target="_blank" rel="noopener">참고한 영어판 웹 뷰어</a></p></dialog>
+</div>
+<noscript>연대표를 보려면 자바스크립트를 켜 주세요.</noscript>
+<script src="viewer.js?v=1"></script>
+<template id="type-license">Adams web lettering, subset of Noto Serif KR. (c) 2017-2024 Adobe (http://www.adobe.com/).
+SIL Open Font License 1.1
+=========================
+
+PREAMBLE
+
+The goals of the Open Font License (OFL) are to stimulate worldwide development of collaborative font projects, to support the font creation efforts of academic and linguistic communities, and to provide a free and open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and redistributed freely as long as they are not sold by themselves. The fonts, including any derivative works, can be bundled, embedded, redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives, however, cannot be released under any other type of license. The requirement for fonts to remain under this license does not apply to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+“Font Software” refers to the set of files released by the Copyright Holder(s) under this license and clearly marked as such. This may include source files, build scripts and documentation.
+
+“Reserved Font Name” refers to any names specified as such after the copyright statement(s).
+
+“Original Version” refers to the collection of Font Software components as distributed by the Copyright Holder(s).
+
+“Modified Version” refers to any derivative made by adding to, deleting, or substituting – in part or in whole – any of the components of the Original Version, by changing formats or by porting the Font Software to a new environment.
+
+“Author” refers to any designer, engineer, programmer, technical writer or other person who contributed to the Font Software.
+
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software, to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies of the Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled, redistributed and/or sold with any software, provided that each copy contains the above copyright notice and this license. These can be included either as stand-alone text files, human-readable headers or in the appropriate machine-readable metadata fields within text or binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font Name(s) unless explicit written permission is granted by the corresponding Copyright Holder. This restriction only applies to the primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font Software shall not be used to promote, endorse or advertise any Modified Version, except to acknowledge the contribution(s) of the Copyright Holder(s) and the Author(s) or with their explicit written permission.
+
+5) The Font Software, modified or unmodified, in part or in whole, must be distributed entirely under this license, and must not be distributed under any other license. The requirement for fonts to remain under this license does not apply to any document created using the Font Software.
+
+TERMINATION
+
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+
+THE FONT SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+© 2003-2009 SIL International, all rights reserved, unless otherwise noted elsewhere on this page.
+Provided by SIL’s Non-Roman Script Initiative. Contact us at nrsi@sil.org.</template></body></html>
