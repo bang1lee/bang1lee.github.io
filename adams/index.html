@@ -174,6 +174,10 @@ dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
 @media(max-width:405px){h1 small{display:none}h1{white-space:normal;word-break:keep-all}#printGuide .size{font-size:13px}#printGuide .printActions button{font-size:14px;padding:8px}}
 @media(max-width:355px){header{gap:4px;padding-inline:7px}.mode button{font-size:13px;padding:6px 4px}}
 @media(max-height:540px) and (min-width:560px){header{gap:7px}#tourStart{height:34px}#search{min-width:0}#printOpen{min-height:30px}}
+#genealogy{text-decoration:none;color:#ffdfa0;font:700 15px var(--serif);white-space:nowrap;border:1px solid #caac6d;padding:8px 13px;border-radius:3px}
+#genealogy:hover{background:#f5d594;color:#153b31}
+@media(max-width:1150px){#legend{display:none}}
+@media(max-width:720px){#genealogy{font-size:14px;padding:8px}#chapter{width:min(25vw,108px)}}
 </style>
 </head>
 <body>
@@ -219,7 +223,7 @@ dialog .small{font-size:14px;color:#61543e}dialog a{color:var(--pine)}
 <button id="tourNext" aria-label="다음 장면"><span class="stepText">다음</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
 </div>
 </section>
-<footer><button id="chapter" title="이 구역 해설 열기"></button><canvas id="minimap" aria-label="전체 연대표에서 위치 선택"></canvas><div id="legend">끌어서 이동 · 글자를 눌러 크게 읽기</div></footer>
+<footer><button id="chapter" title="이 구역 해설 열기"></button><canvas id="minimap" aria-label="전체 연대표에서 위치 선택"></canvas><a id="genealogy" href="lineage.html">인류계보 3D</a><div id="legend">끌어서 이동 · 글자를 눌러 크게 읽기</div></footer>
 <dialog id="printGuide" aria-labelledby="printTitle">
 <button id="printClose" class="cross" aria-label="인쇄 가이드 닫기">×</button>
 <small>인쇄 가이드 · 롤 용지</small><h2 id="printTitle">연대표를 한 장으로 인쇄하기</h2>
