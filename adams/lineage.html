@@ -4,7 +4,7 @@
 <title>인류계보 3D · 아담부터 예수님까지</title>
 <meta name="description" content="열두 장면으로 따라가는 성경의 계보. 인물의 이름을 누르거나 애덤스 연대표를 한국과 세계의 역사와 나란히 읽어 보세요.">
 <meta name="theme-color" content="#03060d"><link rel="icon" href="data:,">
-<link rel="preload" as="font" href="lineage.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="lineage.woff2?v=3" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Adams;src:url(lineage.woff2) format("woff2");font-weight:400 900;font-display:swap}
 :root{color-scheme:dark;--ivory:#fff3d9;--sand:#ebc68b;--dim:#a9b4c4;--rule:#d7e5ff26;--type:Adams,AppleMyungjo,Batang,serif;--in:clamp(22px,4.5vw,88px)}
@@ -100,13 +100,34 @@ summary:after{content:'+';color:var(--sand);margin-left:auto}details[open]>summa
  #caption,#caption.person{bottom:75px;width:95%}#caption h1,#caption.intro h1,#caption.person h1{font-size:17px}#caption p,#caption button{font-size:12px;margin-top:2px}
  footer{padding-bottom:5px}#track{min-height:35px}#track #play{width:33px;height:33px}#track button{height:32px}
 }
+#living{pointer-events:auto;color:#a5deeb;display:flex;align-items:center;gap:6px;margin-left:6px;font-size:13px;border-left:1px solid var(--rule);padding-left:16px}
+#living:hover{color:#fff}#living svg{width:13px;height:13px}
+#living span::before{display:none}
+#box .switch{display:flex;gap:12px}
+#box .switch button{font-size:14px;justify-content:center;color:#a6bace}
+#box .switch button[aria-pressed=true]{color:#ffda99;border-color:#d6b477}
+#box small,#count{color:#a9bcd1;font-size:12px}
+#box .small a,#readingName a{text-decoration:underline;text-underline-offset:3px;color:#eace94}
+#readingName:not(:empty){padding:14px 0;border-bottom:1px solid var(--rule)}
+#readingName p{margin:3px 0}
+#chartNames{position:static;display:block;width:100%;height:192px;cursor:crosshair;z-index:0;background:#080e1b}
+#box #generations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+#box #generations button{display:block}#box #generations button span{display:block;text-align:left}
+#box #more{justify-content:center;color:var(--sand)}
+#caption p{text-wrap:pretty}
+@media(max-width:720px){#label{width:calc(100% - 2 * var(--in));font-size:12px;flex-wrap:wrap}#label strong{font-size:13px}#living{font-size:12px;gap:3px;padding:2px 0 2px 7px;margin-left:auto}#living svg{width:11px}
+#caption{bottom:107px}#caption.person p{word-break:normal}#label span+span:not(:empty):before{margin-right:7px}#key{font-size:11px}
+#box .switch button{font-size:13px}
+}
+@media(max-width:370px){#label #era{display:none}#caption h1{font-size:19px}}
+@media(max-height:560px){#caption{bottom:72px}#label{font-size:11px}#key{font-size:11px}}
 </style></head>
 <body><main id="theater">
-<canvas id="sky" aria-label="성경 인물 계보. 드래그하여 회전하고 이름을 눌러 성경 구절과 소개를 읽으세요."></canvas>
+<canvas id="sky" aria-label="성경 인물 계보. 밝은 끝점은 그해 살아 있는 사람입니다. 드래그하여 회전하고 이름을 눌러 성경 구절과 소개를 읽으세요."></canvas>
 <header><button class="brand" id="home" title="첫 장면">
 <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><ellipse cx="20" cy="20" rx="20" ry="7" transform="rotate(-35 20 20)"/><path d="M20 9v22m-6-15h12"/><circle cx="36.4" cy="8.7" r="2" fill="currentColor"/></svg>인류계보 <span>3D</span></button>
 <nav><button id="people"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>인물<span>찾기</span></button><button id="compare">연대 비교</button><a href="index.html" id="atlas"><svg viewBox="0 0 24 24"><path d="M21 5C16 4 14 5 12 7 10 5 8 4 3 5v14q5-1 9 1 4-2 9-1ZM12 7v13"/></svg>연대표</a></nav></header>
-<div id="label"><strong id="num"></strong><span id="era"></span><span id="year"></span></div>
+<div id="label"><strong id="num"></strong><span id="era"></span><span id="year"></span><button id="living" title="이때 함께 살아 있던 세대" hidden><span id="countNow"></span><svg viewBox="0 0 20 20"><path d="m4 7 6 6 6-6"/></svg></button></div>
 <div id="key" hidden>━ 마태복음 <span>━ 누가복음</span></div>
 <section id="caption"><h1 id="title">아담부터 예수님까지</h1><p id="desc">계보를 불러오고 있습니다.</p><button id="back" hidden>장면으로 돌아가기</button></section>
 <footer>
@@ -124,4 +145,5 @@ summary:after{content:'+';color:var(--sand);margin-left:auto}details[open]>summa
 </div></div></footer>
 <dialog id="drawer" aria-labelledby="drawerTitle"><div class="row"><h2 id="drawerTitle"></h2><button aria-label="닫기" id="close"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><div id="box"></div></dialog>
 </main>
-<script src="events.js"></script><script src="space.js"></script><script src="lineage.js"></script></body></html>
+<script src="events.js"></script><script src="space.js?v=3"></script><script src="lineage.js?v=3"></script></body></html>
+

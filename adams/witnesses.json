@@ -1,0 +1,7232 @@
+[
+ {
+  "id": "gen_eve",
+  "name": "하와",
+  "ref": "창 3:20·4:1–2,25",
+  "desc": "아담의 아내로 가인과 아벨을 낳았고 아벨을 잃은 뒤 셋을 낳았습니다.",
+  "t": 2.2,
+  "parent": null,
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_cainwife",
+  "name": "가인의 아내",
+  "ref": "창 4:16–17",
+  "desc": "가인과의 사이에서 에녹을 낳았으며 이름은 전해지지 않습니다.",
+  "t": 10.4,
+  "parent": null,
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_cain_enoch",
+  "name": "에녹",
+  "ref": "창 4:17",
+  "desc": "가인이 성을 세우고 그 이름을 따서 부른 아들로 야렛의 아들과 구별됩니다.",
+  "t": 14.6,
+  "parent": "cain",
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_irad",
+  "name": "이랏",
+  "ref": "창 4:18",
+  "desc": "가인의 손자이며 므후야엘의 아버지입니다.",
+  "t": 17.8,
+  "parent": "gen_cain_enoch",
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_meh",
+  "name": "므후야엘",
+  "ref": "창 4:18",
+  "desc": "이랏의 아들이며 므드사엘의 아버지입니다.",
+  "t": 20.8,
+  "parent": "gen_irad",
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_met",
+  "name": "므드사엘",
+  "ref": "창 4:18",
+  "desc": "두 아내를 둔 가인 계열 라멕의 아버지입니다.",
+  "t": 23.8,
+  "parent": "gen_meh",
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_cain_lamech",
+  "name": "라멕",
+  "ref": "창 4:18–24",
+  "desc": "아다와 씰라의 남편으로 노아의 아버지 라멕과 구별됩니다.",
+  "t": 26.4,
+  "parent": "gen_met",
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_adah",
+  "name": "아다",
+  "ref": "창 4:19–21",
+  "desc": "가인 계열 라멕의 아내로 야발과 유발을 낳았습니다.",
+  "t": 29.6,
+  "parent": null,
+  "group": "witness",
+  "act": 1
+ },
+ {
+  "id": "gen_zillah",
+  "name": "씰라",
+  "ref": "창 4:19,22",
+  "desc": "가인 계열 라멕의 아내로 두발가인을 낳았습니다.",
+  "t": 32.8,
+  "parent": null,
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_jabal",
+  "name": "야발",
+  "ref": "창 4:20",
+  "desc": "아다의 아들로 장막을 치고 가축을 기르는 이들의 조상입니다.",
+  "t": 35.4,
+  "parent": "gen_cain_lamech",
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_jubal",
+  "name": "유발",
+  "ref": "창 4:21",
+  "desc": "야발의 아우로 수금과 퉁소를 연주하는 이들의 조상입니다.",
+  "t": 38.1,
+  "parent": "gen_cain_lamech",
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_tubal",
+  "name": "두발가인",
+  "ref": "창 4:22",
+  "desc": "씰라의 아들로 구리와 쇠로 도구를 만드는 기술을 지녔습니다.",
+  "t": 42.8,
+  "parent": "gen_cain_lamech",
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_naamah",
+  "name": "나아마",
+  "ref": "창 4:22",
+  "desc": "가인의 계보에 두발가인의 누이로 이름이 전해집니다.",
+  "t": 46.7,
+  "parent": "gen_cain_lamech",
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_noahwife",
+  "name": "노아의 아내",
+  "ref": "창 6:18·7:13",
+  "desc": "노아와 세 아들, 세 며느리와 함께 방주에 들어갔습니다.",
+  "t": 59.4,
+  "parent": null,
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_ham",
+  "name": "함",
+  "ref": "창 5:32·10:6",
+  "desc": "노아의 아들로 구스와 미스라임, 붓과 가나안의 아버지입니다.",
+  "t": 67.3,
+  "parent": "noah",
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_japheth",
+  "name": "야벳",
+  "ref": "창 5:32·10:2",
+  "desc": "노아의 아들로 홍수 뒤 고멜과 야완 등 일곱 아들의 계보가 이어집니다.",
+  "t": 68.1,
+  "parent": "noah",
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_shemwife",
+  "name": "셈의 아내",
+  "ref": "창 7:13·8:18",
+  "desc": "남편 셈과 함께 방주에 들어갔다가 홍수가 지난 뒤 나왔습니다.",
+  "t": 70.6,
+  "parent": null,
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_hamwife",
+  "name": "함의 아내",
+  "ref": "창 7:13·8:18",
+  "desc": "노아의 며느리로 함과 함께 방주에서 홍수를 지났습니다.",
+  "t": 71.8,
+  "parent": null,
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_japhethwife",
+  "name": "야벳의 아내",
+  "ref": "창 7:13·8:18",
+  "desc": "야벳의 아내로 노아 가족 여덟 명 가운데 한 사람입니다.",
+  "t": 73.2,
+  "parent": null,
+  "group": "witness",
+  "act": 2
+ },
+ {
+  "id": "gen_gomer",
+  "name": "고멜",
+  "ref": "창 10:2",
+  "desc": "노아의 아들 야벳에게서 이어지는 일곱 갈래 중 하나로 기록됩니다.",
+  "t": 82,
+  "parent": "gen_japheth",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_japheth_2",
+  "name": "마곡",
+  "ref": "창 10:2",
+  "desc": "노아의 아들 야벳에게서 이어지는 일곱 갈래 중 하나로 기록됩니다.",
+  "t": 82.06,
+  "parent": "gen_japheth",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_japheth_3",
+  "name": "마대",
+  "ref": "창 10:2",
+  "desc": "노아의 아들 야벳에게서 이어지는 일곱 갈래 중 하나로 기록됩니다.",
+  "t": 82.12,
+  "parent": "gen_japheth",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_javan",
+  "name": "야완",
+  "ref": "창 10:2",
+  "desc": "노아의 아들 야벳에게서 이어지는 일곱 갈래 중 하나로 기록됩니다.",
+  "t": 82.18,
+  "parent": "gen_japheth",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_japheth_5",
+  "name": "두발",
+  "ref": "창 10:2",
+  "desc": "노아의 아들 야벳에게서 이어지는 일곱 갈래 중 하나로 기록됩니다.",
+  "t": 82.24,
+  "parent": "gen_japheth",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_japheth_6",
+  "name": "메섹",
+  "ref": "창 10:2",
+  "desc": "노아의 아들 야벳에게서 이어지는 일곱 갈래 중 하나로 기록됩니다.",
+  "t": 82.3,
+  "parent": "gen_japheth",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_japheth_7",
+  "name": "디라스",
+  "ref": "창 10:2",
+  "desc": "노아의 아들 야벳에게서 이어지는 일곱 갈래 중 하나로 기록됩니다.",
+  "t": 82.36,
+  "parent": "gen_japheth",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_gomer_1",
+  "name": "아스그나스",
+  "ref": "창 10:3",
+  "desc": "야벳의 손자로 고멜의 세 아들 가운데 하나입니다.",
+  "t": 82.45,
+  "parent": "gen_gomer",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_gomer_2",
+  "name": "리밧",
+  "ref": "창 10:3",
+  "desc": "야벳의 손자로 고멜의 세 아들 가운데 하나입니다.",
+  "t": 82.51,
+  "parent": "gen_gomer",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_gomer_3",
+  "name": "도갈마",
+  "ref": "창 10:3",
+  "desc": "야벳의 손자로 고멜의 세 아들 가운데 하나입니다.",
+  "t": 82.57,
+  "parent": "gen_gomer",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_javan_1",
+  "name": "엘리사",
+  "ref": "창 10:4–5",
+  "desc": "야벳의 아들 야완에게서 이어지는 바닷가 민족의 계보에 나옵니다.",
+  "t": 82.65,
+  "parent": "gen_javan",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_javan_2",
+  "name": "달시스",
+  "ref": "창 10:4–5",
+  "desc": "야벳의 아들 야완에게서 이어지는 바닷가 민족의 계보에 나옵니다.",
+  "t": 82.71,
+  "parent": "gen_javan",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_javan_3",
+  "name": "깃딤",
+  "ref": "창 10:4–5",
+  "desc": "야벳의 아들 야완에게서 이어지는 바닷가 민족의 계보에 나옵니다.",
+  "t": 82.77,
+  "parent": "gen_javan",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_javan_4",
+  "name": "도다님",
+  "ref": "창 10:4–5",
+  "desc": "야벳의 아들 야완에게서 이어지는 바닷가 민족의 계보에 나옵니다.",
+  "t": 82.83,
+  "parent": "gen_javan",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_cush",
+  "name": "구스",
+  "ref": "창 10:6",
+  "desc": "노아의 아들 함에게서 이어지는 네 갈래 중 하나로 기록됩니다.",
+  "t": 82.9,
+  "parent": "gen_ham",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim",
+  "name": "미스라임",
+  "ref": "창 10:6",
+  "desc": "노아의 아들 함에게서 이어지는 네 갈래 중 하나로 기록됩니다.",
+  "t": 82.96,
+  "parent": "gen_ham",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_ham_3",
+  "name": "붓",
+  "ref": "창 10:6",
+  "desc": "노아의 아들 함에게서 이어지는 네 갈래 중 하나로 기록됩니다.",
+  "t": 83.02,
+  "parent": "gen_ham",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_canaan",
+  "name": "가나안",
+  "ref": "창 10:6",
+  "desc": "노아의 아들 함에게서 이어지는 네 갈래 중 하나로 기록됩니다.",
+  "t": 83.08,
+  "parent": "gen_ham",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_cush_1",
+  "name": "스바",
+  "ref": "창 10:7",
+  "desc": "함의 손자로 구스의 자손을 기록한 명단에 나옵니다.",
+  "t": 83.15,
+  "parent": "gen_cush",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_cush_2",
+  "name": "하윌라",
+  "ref": "창 10:7",
+  "desc": "함의 손자로 구스의 자손을 기록한 명단에 나옵니다.",
+  "t": 83.21,
+  "parent": "gen_cush",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_cush_3",
+  "name": "삽다",
+  "ref": "창 10:7",
+  "desc": "함의 손자로 구스의 자손을 기록한 명단에 나옵니다.",
+  "t": 83.27,
+  "parent": "gen_cush",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_raamah",
+  "name": "라아마",
+  "ref": "창 10:7",
+  "desc": "함의 손자로 구스의 자손을 기록한 명단에 나옵니다.",
+  "t": 83.33,
+  "parent": "gen_cush",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_cush_5",
+  "name": "삽드가",
+  "ref": "창 10:7",
+  "desc": "함의 손자로 구스의 자손을 기록한 명단에 나옵니다.",
+  "t": 83.39,
+  "parent": "gen_cush",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_raamah_1",
+  "name": "스바",
+  "ref": "창 10:7",
+  "desc": "구스의 아들 라아마에게서 이어지는 계보에 이름이 나옵니다.",
+  "t": 83.45,
+  "parent": "gen_raamah",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_raamah_2",
+  "name": "드단",
+  "ref": "창 10:7",
+  "desc": "구스의 아들 라아마에게서 이어지는 계보에 이름이 나옵니다.",
+  "t": 83.51,
+  "parent": "gen_raamah",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_nimrod",
+  "name": "니므롯",
+  "ref": "창 10:8–12",
+  "desc": "시날 땅에서 나라를 일으킨 용사이자 사냥꾼입니다.",
+  "t": 83.6,
+  "parent": "gen_cush",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim_1",
+  "name": "루딤",
+  "ref": "창 10:13–14",
+  "desc": "함의 아들 미스라임에게서 갈라진 후손들의 계보에 나오는 이름입니다.",
+  "t": 83.68,
+  "parent": "gen_mizraim",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim_2",
+  "name": "아나밈",
+  "ref": "창 10:13–14",
+  "desc": "함의 아들 미스라임에게서 갈라진 후손들의 계보에 나오는 이름입니다.",
+  "t": 83.74,
+  "parent": "gen_mizraim",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim_3",
+  "name": "르하빔",
+  "ref": "창 10:13–14",
+  "desc": "함의 아들 미스라임에게서 갈라진 후손들의 계보에 나오는 이름입니다.",
+  "t": 83.8,
+  "parent": "gen_mizraim",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim_4",
+  "name": "납두힘",
+  "ref": "창 10:13–14",
+  "desc": "함의 아들 미스라임에게서 갈라진 후손들의 계보에 나오는 이름입니다.",
+  "t": 83.86,
+  "parent": "gen_mizraim",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim_5",
+  "name": "바드루심",
+  "ref": "창 10:13–14",
+  "desc": "함의 아들 미스라임에게서 갈라진 후손들의 계보에 나오는 이름입니다.",
+  "t": 83.92,
+  "parent": "gen_mizraim",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim_6",
+  "name": "가슬루힘",
+  "ref": "창 10:13–14",
+  "desc": "함의 아들 미스라임에게서 갈라진 후손들의 계보에 나오는 이름입니다.",
+  "t": 83.98,
+  "parent": "gen_mizraim",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_mizraim_7",
+  "name": "갑도림",
+  "ref": "창 10:13–14",
+  "desc": "함의 아들 미스라임에게서 갈라진 후손들의 계보에 나오는 이름입니다.",
+  "t": 84.04,
+  "parent": "gen_mizraim",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_canaan_1",
+  "name": "시돈",
+  "ref": "창 10:15",
+  "desc": "함의 아들 가나안의 계보에서 여러 족속에 앞서 기록됩니다.",
+  "t": 84.14,
+  "parent": "gen_canaan",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_canaan_2",
+  "name": "헷",
+  "ref": "창 10:15",
+  "desc": "함의 아들 가나안의 계보에서 여러 족속에 앞서 기록됩니다.",
+  "t": 84.2,
+  "parent": "gen_canaan",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_shem_1",
+  "name": "엘람",
+  "ref": "창 10:22",
+  "desc": "셈의 아들로 아르박삿의 형제 가운데 한 사람입니다.",
+  "t": 84.34,
+  "parent": "shem",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_shem_2",
+  "name": "앗수르",
+  "ref": "창 10:22",
+  "desc": "셈의 아들로 아르박삿의 형제 가운데 한 사람입니다.",
+  "t": 84.41,
+  "parent": "shem",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_shem_3",
+  "name": "룻",
+  "ref": "창 10:22",
+  "desc": "셈의 아들로 아르박삿의 형제 가운데 한 사람입니다.",
+  "t": 84.48,
+  "parent": "shem",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_aram",
+  "name": "아람",
+  "ref": "창 10:22",
+  "desc": "셈의 아들로 아르박삿의 형제 가운데 한 사람입니다.",
+  "t": 84.55,
+  "parent": "shem",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_aram_1",
+  "name": "우스",
+  "ref": "창 10:23",
+  "desc": "셈의 손자로 아람의 네 아들 가운데 하나입니다.",
+  "t": 84.64,
+  "parent": "gen_aram",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_aram_2",
+  "name": "훌",
+  "ref": "창 10:23",
+  "desc": "셈의 손자로 아람의 네 아들 가운데 하나입니다.",
+  "t": 84.71,
+  "parent": "gen_aram",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_aram_3",
+  "name": "게델",
+  "ref": "창 10:23",
+  "desc": "셈의 손자로 아람의 네 아들 가운데 하나입니다.",
+  "t": 84.78,
+  "parent": "gen_aram",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_aram_4",
+  "name": "마스",
+  "ref": "창 10:23",
+  "desc": "셈의 손자로 아람의 네 아들 가운데 하나입니다.",
+  "t": 84.85,
+  "parent": "gen_aram",
+  "group": "witness",
+  "act": 3
+ },
+ {
+  "id": "gen_joktan",
+  "name": "욕단",
+  "ref": "창 10:25–29",
+  "desc": "벨렉의 아우로 열세 아들의 이름이 기록됩니다.",
+  "t": 87.15,
+  "parent": "eber",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_1",
+  "name": "알모닷",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.23,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_2",
+  "name": "셀렙",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.291,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_3",
+  "name": "하살마웻",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.352,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_4",
+  "name": "예라",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.413,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_5",
+  "name": "하도람",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.474,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_6",
+  "name": "우살",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.535,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_7",
+  "name": "디글라",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.596,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_8",
+  "name": "오발",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.657,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_9",
+  "name": "아비마엘",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.718,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_10",
+  "name": "스바",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.779,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_11",
+  "name": "오빌",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.84,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_12",
+  "name": "하윌라",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.901,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_joktan_13",
+  "name": "요밥",
+  "ref": "창 10:26–29",
+  "desc": "에벨의 손자로 욕단에게서 이어지는 열세 갈래에 이름이 나옵니다.",
+  "t": 87.962,
+  "parent": "gen_joktan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_haran",
+  "name": "하란",
+  "ref": "창 11:27–29",
+  "desc": "롯과 밀가와 이스가의 아버지로 데라보다 먼저 우르에서 죽었습니다.",
+  "t": 92.4,
+  "parent": "terah",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_nahor2",
+  "name": "나홀",
+  "ref": "창 11:26–29",
+  "desc": "아브라함의 형제로 하란의 딸 밀가와 결혼했습니다.",
+  "t": 92.9,
+  "parent": "terah",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_milcah",
+  "name": "밀가",
+  "ref": "창 11:29·22:20–23",
+  "desc": "나홀의 아내로 브두엘을 비롯한 여덟 아들을 낳았습니다.",
+  "t": 93.4,
+  "parent": "gen_haran",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_iscah",
+  "name": "이스가",
+  "ref": "창 11:29",
+  "desc": "하란의 딸로 밀가와 나란히 기록됩니다.",
+  "t": 93.8,
+  "parent": "gen_haran",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_lot",
+  "name": "롯",
+  "ref": "창 11:27·13:10–12",
+  "desc": "아브라함의 조카로 요단 들을 택하여 소돔 가까이에 거주했습니다.",
+  "t": 94.3,
+  "parent": "gen_haran",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_sarah",
+  "name": "사라",
+  "ref": "창 17:15–19·20:12",
+  "desc": "아브라함의 아내로 사래에서 사라로 이름이 바뀌었고 노년에 이삭을 낳았습니다.",
+  "t": 95.5,
+  "parent": "terah",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king0",
+  "name": "아므라벨",
+  "ref": "창 14:1–12",
+  "desc": "시날의 왕으로 싯딤 골짜기에서 다섯 왕을 상대로 싸운 연합군에 속했습니다.",
+  "t": 96.5,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king1",
+  "name": "아리옥",
+  "ref": "창 14:1–12",
+  "desc": "엘라살의 왕으로 싯딤 골짜기에서 다섯 왕을 상대로 싸운 연합군에 속했습니다.",
+  "t": 96.558,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king2",
+  "name": "그돌라오멜",
+  "ref": "창 14:1–12",
+  "desc": "엘람의 왕으로 싯딤 골짜기에서 다섯 왕을 상대로 싸운 연합군에 속했습니다.",
+  "t": 96.616,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king3",
+  "name": "디달",
+  "ref": "창 14:1–12",
+  "desc": "고임의 왕으로 싯딤 골짜기에서 다섯 왕을 상대로 싸운 연합군에 속했습니다.",
+  "t": 96.674,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king4",
+  "name": "베라",
+  "ref": "창 14:1–12",
+  "desc": "소돔의 왕으로 싯딤 골짜기에서 그돌라오멜의 연합군을 상대로 싸웠습니다.",
+  "t": 96.732,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king5",
+  "name": "비르사",
+  "ref": "창 14:1–12",
+  "desc": "고모라의 왕으로 싯딤 골짜기에서 그돌라오멜의 연합군을 상대로 싸웠습니다.",
+  "t": 96.79,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king6",
+  "name": "시납",
+  "ref": "창 14:1–12",
+  "desc": "아드마의 왕으로 싯딤 골짜기에서 그돌라오멜의 연합군을 상대로 싸웠습니다.",
+  "t": 96.848,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king7",
+  "name": "세메벨",
+  "ref": "창 14:1–12",
+  "desc": "스보임의 왕으로 싯딤 골짜기에서 그돌라오멜의 연합군을 상대로 싸웠습니다.",
+  "t": 96.906,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_king8",
+  "name": "소알 왕",
+  "ref": "창 14:1–12",
+  "desc": "소알의 왕으로 싯딤 골짜기에서 그돌라오멜의 연합군을 상대로 싸웠습니다.",
+  "t": 96.964,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ally0",
+  "name": "마므레",
+  "ref": "창 14:13–24",
+  "desc": "아브람과 동맹을 맺고 롯을 구하러 나선 세 형제 가운데 한 사람입니다.",
+  "t": 97.05,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ally1",
+  "name": "에스골",
+  "ref": "창 14:13–24",
+  "desc": "아브람과 동맹을 맺고 롯을 구하러 나선 세 형제 가운데 한 사람입니다.",
+  "t": 97.11,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ally2",
+  "name": "아넬",
+  "ref": "창 14:13–24",
+  "desc": "아브람과 동맹을 맺고 롯을 구하러 나선 세 형제 가운데 한 사람입니다.",
+  "t": 97.17,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_melchizedek",
+  "name": "멜기세덱",
+  "ref": "창 14:18–20",
+  "desc": "살렘의 왕이자 제사장으로 전쟁에서 돌아온 아브람을 축복했습니다.",
+  "t": 97.32,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_eliezer",
+  "name": "엘리에셀",
+  "ref": "창 15:2–4",
+  "desc": "아브람이 자녀가 없을 때 상속자로 생각했던 다메섹 출신 사람입니다.",
+  "t": 97.95,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_hagar",
+  "name": "하갈",
+  "ref": "창 16:1–16·21:14–19",
+  "desc": "사래의 이집트인 여종으로 광야에서 하나님의 돌보심을 경험했습니다.",
+  "t": 98.25,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael",
+  "name": "이스마엘",
+  "ref": "창 16:15–16·21:20–21",
+  "desc": "아브라함과 하갈의 아들로 바란 광야에서 활을 쏘며 살았습니다.",
+  "t": 98.65,
+  "parent": "abraham",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_lotwife",
+  "name": "롯의 아내",
+  "ref": "창 19:15–26",
+  "desc": "소돔을 떠나면서 뒤를 돌아보아 소금 기둥이 되었습니다.",
+  "t": 99.05,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_lotgirl1",
+  "name": "롯의 큰딸",
+  "ref": "창 19:30–37",
+  "desc": "소돔을 벗어나 아버지와 굴에서 지냈으며 모압의 어머니가 되었습니다.",
+  "t": 99.25,
+  "parent": "gen_lot",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_lotgirl2",
+  "name": "롯의 작은딸",
+  "ref": "창 19:30–38",
+  "desc": "언니와 함께 소돔에서 살아나와 벤암미의 어머니가 되었습니다.",
+  "t": 99.35,
+  "parent": "gen_lot",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_moab",
+  "name": "모압",
+  "ref": "창 19:37",
+  "desc": "롯의 큰딸이 낳은 아들로 모압 족속의 조상입니다.",
+  "t": 99.55,
+  "parent": "gen_lot",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_benammi",
+  "name": "벤암미",
+  "ref": "창 19:38",
+  "desc": "롯의 작은딸이 낳은 아들로 암몬 족속의 조상입니다.",
+  "t": 99.7,
+  "parent": "gen_lot",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_abi",
+  "name": "아비멜렉",
+  "ref": "창 20:1–18·21:22–32",
+  "desc": "그랄 왕으로 아브라함과 브엘세바에서 언약을 맺었습니다.",
+  "t": 100.2,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_phicol",
+  "name": "비골",
+  "ref": "창 21:22–32",
+  "desc": "아비멜렉의 군대 장관으로 아브라함과의 언약 자리에 동행했습니다.",
+  "t": 101.85,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_nahor2_1",
+  "name": "우스",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.06,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_nahor2_2",
+  "name": "부스",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.175,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_kemuel",
+  "name": "그므엘",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.29,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_nahor2_4",
+  "name": "게셋",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.405,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_nahor2_5",
+  "name": "하소",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.52,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_nahor2_6",
+  "name": "빌다스",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.635,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_nahor2_7",
+  "name": "이들랍",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.75,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_bethuel",
+  "name": "브두엘",
+  "ref": "창 22:20–23",
+  "desc": "아브라함의 형제 나홀과 밀가 사이에서 태어난 여덟 아들 가운데 한 사람입니다.",
+  "t": 102.865,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_aram2",
+  "name": "아람",
+  "ref": "창 22:21",
+  "desc": "밀가의 손자로 그므엘의 아들입니다.",
+  "t": 103.02,
+  "parent": "gen_kemuel",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_reumah",
+  "name": "르우마",
+  "ref": "창 22:24",
+  "desc": "나홀의 첩으로 데바를 비롯한 네 자녀의 어머니입니다.",
+  "t": 103.2,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_tebah",
+  "name": "데바",
+  "ref": "창 22:24",
+  "desc": "아브라함의 형제 나홀과 르우마 사이에서 태어난 자녀입니다.",
+  "t": 103.3,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_gaham",
+  "name": "가함",
+  "ref": "창 22:24",
+  "desc": "아브라함의 형제 나홀과 르우마 사이에서 태어난 자녀입니다.",
+  "t": 103.42,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_tahash",
+  "name": "다하스",
+  "ref": "창 22:24",
+  "desc": "아브라함의 형제 나홀과 르우마 사이에서 태어난 자녀입니다.",
+  "t": 103.54,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_maacah",
+  "name": "마아가",
+  "ref": "창 22:24",
+  "desc": "아브라함의 형제 나홀과 르우마 사이에서 태어난 자녀입니다.",
+  "t": 103.66,
+  "parent": "gen_nahor2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_zohar",
+  "name": "소할",
+  "ref": "창 23:8",
+  "desc": "헷 족속으로 막벨라 밭의 주인 에브론의 아버지입니다.",
+  "t": 104.1,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ephron",
+  "name": "에브론",
+  "ref": "창 23:8–20",
+  "desc": "사라의 장례를 위해 아브라함에게 막벨라 밭과 굴을 팔았습니다.",
+  "t": 104.32,
+  "parent": "gen_zohar",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_servant",
+  "name": "아브라함의 종",
+  "ref": "창 24:2–9",
+  "desc": "아브라함의 부탁으로 이삭의 아내를 찾으러 나홀의 성에 갔습니다.",
+  "t": 105.1,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_rebekah",
+  "name": "리브가",
+  "ref": "창 24:15–20·25:21–26",
+  "desc": "우물가에서 나그네와 낙타에게 물을 주었으며 이삭과 결혼해 쌍둥이를 낳았습니다.",
+  "t": 105.4,
+  "parent": "gen_bethuel",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_laban",
+  "name": "라반",
+  "ref": "창 24:29·29:15–30",
+  "desc": "리브가의 오라비이며 야곱의 두 아내 레아와 라헬의 아버지입니다.",
+  "t": 105.75,
+  "parent": "gen_bethuel",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_deborah",
+  "name": "드보라",
+  "ref": "창 24:59·35:8",
+  "desc": "리브가의 유모로 벧엘 아래 상수리나무 곁에 묻혔습니다.",
+  "t": 105.95,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_keturah",
+  "name": "그두라",
+  "ref": "창 25:1–4",
+  "desc": "아브라함의 아내로 시므란부터 수아까지 여섯 아들을 낳았습니다.",
+  "t": 106.1,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_abraham_1",
+  "name": "시므란",
+  "ref": "창 25:1–2",
+  "desc": "아브라함과 그두라 사이에서 태어난 여섯 아들 중 한 사람입니다.",
+  "t": 106.25,
+  "parent": "abraham",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_jokshan",
+  "name": "욕산",
+  "ref": "창 25:1–2",
+  "desc": "아브라함과 그두라 사이에서 태어난 여섯 아들 중 한 사람입니다.",
+  "t": 106.335,
+  "parent": "abraham",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_abraham_3",
+  "name": "므단",
+  "ref": "창 25:1–2",
+  "desc": "아브라함과 그두라 사이에서 태어난 여섯 아들 중 한 사람입니다.",
+  "t": 106.42,
+  "parent": "abraham",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_midian",
+  "name": "미디안",
+  "ref": "창 25:1–2",
+  "desc": "아브라함과 그두라 사이에서 태어난 여섯 아들 중 한 사람입니다.",
+  "t": 106.505,
+  "parent": "abraham",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_abraham_5",
+  "name": "이스박",
+  "ref": "창 25:1–2",
+  "desc": "아브라함과 그두라 사이에서 태어난 여섯 아들 중 한 사람입니다.",
+  "t": 106.59,
+  "parent": "abraham",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_abraham_6",
+  "name": "수아",
+  "ref": "창 25:1–2",
+  "desc": "아브라함과 그두라 사이에서 태어난 여섯 아들 중 한 사람입니다.",
+  "t": 106.675,
+  "parent": "abraham",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_jokshan_1",
+  "name": "스바",
+  "ref": "창 25:3",
+  "desc": "아브라함과 그두라의 손자로 욕산의 계보에 등장합니다.",
+  "t": 106.78,
+  "parent": "gen_jokshan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_jokshan_2",
+  "name": "드단",
+  "ref": "창 25:3",
+  "desc": "아브라함과 그두라의 손자로 욕산의 계보에 등장합니다.",
+  "t": 106.86,
+  "parent": "gen_jokshan",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_midian_1",
+  "name": "에바",
+  "ref": "창 25:4",
+  "desc": "아브라함과 그두라의 손자로 미디안의 다섯 아들 중 한 사람입니다.",
+  "t": 106.97,
+  "parent": "gen_midian",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_midian_2",
+  "name": "에벨",
+  "ref": "창 25:4",
+  "desc": "아브라함과 그두라의 손자로 미디안의 다섯 아들 중 한 사람입니다.",
+  "t": 107.037,
+  "parent": "gen_midian",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_midian_3",
+  "name": "하녹",
+  "ref": "창 25:4",
+  "desc": "아브라함과 그두라의 손자로 미디안의 다섯 아들 중 한 사람입니다.",
+  "t": 107.104,
+  "parent": "gen_midian",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_midian_4",
+  "name": "아비다",
+  "ref": "창 25:4",
+  "desc": "아브라함과 그두라의 손자로 미디안의 다섯 아들 중 한 사람입니다.",
+  "t": 107.171,
+  "parent": "gen_midian",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_midian_5",
+  "name": "엘다아",
+  "ref": "창 25:4",
+  "desc": "아브라함과 그두라의 손자로 미디안의 다섯 아들 중 한 사람입니다.",
+  "t": 107.238,
+  "parent": "gen_midian",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_1",
+  "name": "느바욧",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 107.36,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_2",
+  "name": "게달",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 107.47,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_3",
+  "name": "앗브엘",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 107.58,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_4",
+  "name": "밉삼",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 107.69,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_5",
+  "name": "미스마",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 107.8,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_6",
+  "name": "두마",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 107.91,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_7",
+  "name": "맛사",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 108.02,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_8",
+  "name": "하닷",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 108.13,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_9",
+  "name": "데마",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 108.24,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_10",
+  "name": "여둘",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 108.35,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_11",
+  "name": "나비스",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 108.46,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ishmael_12",
+  "name": "게드마",
+  "ref": "창 25:12–16",
+  "desc": "이스마엘의 아들로 자기 족속을 이끈 열두 지도자 가운데 한 사람입니다.",
+  "t": 108.57,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_esau",
+  "name": "에서",
+  "ref": "창 25:24–34·36:8",
+  "desc": "이삭과 리브가의 맏아들로 야곱의 쌍둥이 형이며 에돔의 조상입니다.",
+  "t": 110.37,
+  "parent": "isaac",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ahuzzath",
+  "name": "아훗삿",
+  "ref": "창 26:26–31",
+  "desc": "아비멜렉의 친구로 이삭을 찾아가 언약을 맺는 자리에 함께했습니다.",
+  "t": 110.65,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_rachel",
+  "name": "라헬",
+  "ref": "창 29:6–12·30:22–24·35:16–18",
+  "desc": "우물가에서 야곱을 만났고 뒤에 요셉과 베냐민을 낳았습니다.",
+  "t": 111.3,
+  "parent": "gen_laban",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_leah",
+  "name": "레아",
+  "ref": "창 29:16–35·30:17–21",
+  "desc": "라헬의 언니로 유다와 레위를 비롯한 여섯 아들과 딸 디나를 낳았습니다.",
+  "t": 111.75,
+  "parent": "gen_laban",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_zilpah",
+  "name": "실바",
+  "ref": "창 29:24·30:9–13",
+  "desc": "라반이 레아에게 준 여종으로 갓과 아셀을 낳았습니다.",
+  "t": 112.2,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_bilhah",
+  "name": "빌하",
+  "ref": "창 29:29·30:3–8",
+  "desc": "라헬의 여종으로 단과 납달리를 낳았습니다.",
+  "t": 112.5,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_elon",
+  "name": "엘론",
+  "ref": "창 36:2",
+  "desc": "헷 족속으로 에서의 아내 아다의 아버지입니다.",
+  "t": 112.77,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_adah2",
+  "name": "아다",
+  "ref": "창 36:2–4",
+  "desc": "에서의 아내로 엘리바스를 낳았습니다.",
+  "t": 112.85,
+  "parent": "gen_elon",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_basemath",
+  "name": "바스맛",
+  "ref": "창 36:3–4",
+  "desc": "느바욧의 누이로 에서와의 사이에서 르우엘을 낳았습니다.",
+  "t": 112.94,
+  "parent": "gen_ishmael",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_seir",
+  "name": "세일",
+  "ref": "창 36:20–21",
+  "desc": "에돔 땅에 살던 호리 족속의 계보 첫머리에 나옵니다.",
+  "t": 113.03,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_lotan",
+  "name": "로단",
+  "ref": "창 36:20–21",
+  "desc": "세일의 자손 가운데 에돔 땅의 호리 족속을 이끈 족장입니다.",
+  "t": 113.1,
+  "parent": "gen_seir",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_shobal",
+  "name": "소발",
+  "ref": "창 36:20–21",
+  "desc": "세일의 자손 가운데 에돔 땅의 호리 족속을 이끈 족장입니다.",
+  "t": 113.142,
+  "parent": "gen_seir",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_zibeon",
+  "name": "시브온",
+  "ref": "창 36:20–21",
+  "desc": "세일의 자손 가운데 에돔 땅의 호리 족속을 이끈 족장입니다.",
+  "t": 113.184,
+  "parent": "gen_seir",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_anah1",
+  "name": "아나",
+  "ref": "창 36:20–21",
+  "desc": "세일의 자손 가운데 에돔 땅의 호리 족속을 이끈 족장입니다.",
+  "t": 113.226,
+  "parent": "gen_seir",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_dishon",
+  "name": "디손",
+  "ref": "창 36:20–21",
+  "desc": "세일의 자손 가운데 에돔 땅의 호리 족속을 이끈 족장입니다.",
+  "t": 113.268,
+  "parent": "gen_seir",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_ezer",
+  "name": "에셀",
+  "ref": "창 36:20–21",
+  "desc": "세일의 자손 가운데 에돔 땅의 호리 족속을 이끈 족장입니다.",
+  "t": 113.31,
+  "parent": "gen_seir",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_dishan",
+  "name": "디산",
+  "ref": "창 36:20–21",
+  "desc": "세일의 자손 가운데 에돔 땅의 호리 족속을 이끈 족장입니다.",
+  "t": 113.352,
+  "parent": "gen_seir",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_anah2",
+  "name": "아나",
+  "ref": "창 36:14,24–25",
+  "desc": "시브온의 나귀를 치다가 광야에서 온천을 발견한 인물입니다.",
+  "t": 113.41,
+  "parent": "gen_zibeon",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_oholi",
+  "name": "오홀리바마",
+  "ref": "창 36:14",
+  "desc": "아나의 딸로 에서의 아들 여우스와 얄람과 고라를 낳았습니다.",
+  "t": 113.44,
+  "parent": "gen_anah2",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_eliphaz",
+  "name": "엘리바스",
+  "ref": "창 36:4–5",
+  "desc": "가나안에서 태어난 에서의 아들로 에돔의 계보에 기록됩니다.",
+  "t": 113.5,
+  "parent": "gen_esau",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_reuel",
+  "name": "르우엘",
+  "ref": "창 36:4–5",
+  "desc": "가나안에서 태어난 에서의 아들로 에돔의 계보에 기록됩니다.",
+  "t": 113.551,
+  "parent": "gen_esau",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_esau_3",
+  "name": "여우스",
+  "ref": "창 36:4–5",
+  "desc": "가나안에서 태어난 에서의 아들로 에돔의 계보에 기록됩니다.",
+  "t": 113.602,
+  "parent": "gen_esau",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_esau_4",
+  "name": "얄람",
+  "ref": "창 36:4–5",
+  "desc": "가나안에서 태어난 에서의 아들로 에돔의 계보에 기록됩니다.",
+  "t": 113.653,
+  "parent": "gen_esau",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_esau_5",
+  "name": "고라",
+  "ref": "창 36:4–5",
+  "desc": "가나안에서 태어난 에서의 아들로 에돔의 계보에 기록됩니다.",
+  "t": 113.704,
+  "parent": "gen_esau",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_timna",
+  "name": "딤나",
+  "ref": "창 36:12,22",
+  "desc": "로단의 누이로 엘리바스와의 사이에서 아말렉을 낳았습니다.",
+  "t": 113.76,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_eliphaz_1",
+  "name": "데만",
+  "ref": "창 36:11",
+  "desc": "에서의 손자로 엘리바스에게서 이어지는 에돔 계보에 나옵니다.",
+  "t": 113.8,
+  "parent": "gen_eliphaz",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_eliphaz_2",
+  "name": "오말",
+  "ref": "창 36:11",
+  "desc": "에서의 손자로 엘리바스에게서 이어지는 에돔 계보에 나옵니다.",
+  "t": 113.847,
+  "parent": "gen_eliphaz",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_eliphaz_3",
+  "name": "스보",
+  "ref": "창 36:11",
+  "desc": "에서의 손자로 엘리바스에게서 이어지는 에돔 계보에 나옵니다.",
+  "t": 113.894,
+  "parent": "gen_eliphaz",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_eliphaz_4",
+  "name": "가담",
+  "ref": "창 36:11",
+  "desc": "에서의 손자로 엘리바스에게서 이어지는 에돔 계보에 나옵니다.",
+  "t": 113.941,
+  "parent": "gen_eliphaz",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_eliphaz_5",
+  "name": "그나스",
+  "ref": "창 36:11",
+  "desc": "에서의 손자로 엘리바스에게서 이어지는 에돔 계보에 나옵니다.",
+  "t": 113.988,
+  "parent": "gen_eliphaz",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_amalek",
+  "name": "아말렉",
+  "ref": "창 36:12",
+  "desc": "엘리바스와 딤나의 아들로 에서의 손자입니다.",
+  "t": 114.04,
+  "parent": "gen_eliphaz",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_reuel_1",
+  "name": "나핫",
+  "ref": "창 36:13",
+  "desc": "에서의 손자로 바스맛이 낳은 르우엘의 자손입니다.",
+  "t": 114.1,
+  "parent": "gen_reuel",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_reuel_2",
+  "name": "세라",
+  "ref": "창 36:13",
+  "desc": "에서의 손자로 바스맛이 낳은 르우엘의 자손입니다.",
+  "t": 114.148,
+  "parent": "gen_reuel",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_reuel_3",
+  "name": "삼마",
+  "ref": "창 36:13",
+  "desc": "에서의 손자로 바스맛이 낳은 르우엘의 자손입니다.",
+  "t": 114.196,
+  "parent": "gen_reuel",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_reuel_4",
+  "name": "미사",
+  "ref": "창 36:13",
+  "desc": "에서의 손자로 바스맛이 낳은 르우엘의 자손입니다.",
+  "t": 114.244,
+  "parent": "gen_reuel",
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_0",
+  "name": "벨라",
+  "ref": "창 36:32",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 1번째로 등장합니다.",
+  "t": 114.41,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_1",
+  "name": "요밥",
+  "ref": "창 36:33",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 2번째로 등장합니다.",
+  "t": 114.476,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_2",
+  "name": "후삼",
+  "ref": "창 36:34",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 3번째로 등장합니다.",
+  "t": 114.542,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_3",
+  "name": "하닷",
+  "ref": "창 36:35",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 4번째로 등장합니다.",
+  "t": 114.608,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_4",
+  "name": "삼라",
+  "ref": "창 36:36",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 5번째로 등장합니다.",
+  "t": 114.674,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_5",
+  "name": "사울",
+  "ref": "창 36:37",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 6번째로 등장합니다.",
+  "t": 114.74,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_6",
+  "name": "바알하난",
+  "ref": "창 36:38",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 7번째로 등장합니다.",
+  "t": 114.806,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_edom_7",
+  "name": "하달",
+  "ref": "창 36:39",
+  "desc": "이스라엘의 왕정이 시작되기 전 에돔을 다스린 왕들의 명단에서 8번째로 등장합니다.",
+  "t": 114.872,
+  "parent": null,
+  "group": "witness",
+  "act": 4
+ },
+ {
+  "id": "gen_dinah",
+  "name": "디나",
+  "ref": "창 30:21·34:1",
+  "desc": "레아와 야곱 사이에서 태어난 딸입니다.",
+  "t": 117.98,
+  "parent": "jacob",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_hamor",
+  "name": "하몰",
+  "ref": "창 34:2–8",
+  "desc": "히위 족속의 지도자로 야곱의 가족에게 혼인을 제안했습니다.",
+  "t": 118.06,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_shechem",
+  "name": "세겜",
+  "ref": "창 34:2–4",
+  "desc": "하몰의 아들로 디나에게 폭력을 가한 뒤 혼인을 요구했습니다.",
+  "t": 118.13,
+  "parent": "gen_hamor",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_hirah",
+  "name": "히라",
+  "ref": "창 38:1,12",
+  "desc": "아둘람 사람으로 유다의 친구였습니다.",
+  "t": 119.06,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_er",
+  "name": "엘",
+  "ref": "창 38:3–7",
+  "desc": "유다의 맏아들로 다말과 결혼했으나 자녀 없이 죽었습니다.",
+  "t": 119.16,
+  "parent": "judah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_onan",
+  "name": "오난",
+  "ref": "창 38:4–10",
+  "desc": "유다의 둘째 아들로 형의 가계를 이어야 하는 책임을 거절했습니다.",
+  "t": 119.27,
+  "parent": "judah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_shelah",
+  "name": "셀라",
+  "ref": "창 38:5,11",
+  "desc": "유다의 셋째 아들로 다말이 그가 자라기를 기다렸습니다.",
+  "t": 119.36,
+  "parent": "judah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_zerah",
+  "name": "세라",
+  "ref": "창 38:27–30",
+  "desc": "다말의 아들로 손에 붉은 실을 맨 채 베레스에 이어 태어난 쌍둥이입니다.",
+  "t": 120.32,
+  "parent": "judah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_potiphar",
+  "name": "보디발",
+  "ref": "창 39:1–6",
+  "desc": "이집트의 친위대장으로 요셉에게 집안 관리를 맡겼습니다.",
+  "t": 120.45,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_potwife",
+  "name": "보디발의 아내",
+  "ref": "창 39:7–20",
+  "desc": "요셉을 거짓으로 고발해 감옥에 갇히게 했습니다.",
+  "t": 120.59,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_cup",
+  "name": "술 맡은 관원장",
+  "ref": "창 40:9–15·41:9–13",
+  "desc": "감옥에서 자기 꿈을 해석한 요셉을 바로에게 소개했습니다.",
+  "t": 120.74,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_baker",
+  "name": "떡 맡은 관원장",
+  "ref": "창 40:16–22",
+  "desc": "감옥에서 요셉에게 머리 위에 놓인 광주리 꿈을 들려주었습니다.",
+  "t": 120.85,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_pharaoh",
+  "name": "요셉 시대의 바로",
+  "ref": "창 41:37–45",
+  "desc": "꿈을 풀이한 요셉에게 이집트의 식량 관리를 맡긴 왕입니다.",
+  "t": 121.05,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_potiphera",
+  "name": "보디베라",
+  "ref": "창 41:45",
+  "desc": "온의 제사장으로 아스낫의 아버지입니다.",
+  "t": 121.29,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_asenath",
+  "name": "아스낫",
+  "ref": "창 41:45,50",
+  "desc": "요셉과 결혼해 므낫세와 에브라임을 낳았습니다.",
+  "t": 121.46,
+  "parent": "gen_potiphera",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_manasseh",
+  "name": "므낫세",
+  "ref": "창 41:50–52·48:13–20",
+  "desc": "요셉의 맏아들로 야곱에게서 동생 에브라임과 함께 복을 받았습니다.",
+  "t": 121.63,
+  "parent": "joseph_egypt",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_ephraim",
+  "name": "에브라임",
+  "ref": "창 41:52·48:14–20",
+  "desc": "요셉의 둘째 아들로 야곱은 오른손을 그의 머리에 얹어 축복했습니다.",
+  "t": 121.85,
+  "parent": "joseph_egypt",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_reuben_1",
+  "name": "하녹",
+  "ref": "창 46:9",
+  "desc": "르우벤의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 122.6,
+  "parent": "reuben",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_reuben_2",
+  "name": "발루",
+  "ref": "창 46:9",
+  "desc": "르우벤의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 122.632,
+  "parent": "reuben",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_reuben_3",
+  "name": "헤스론",
+  "ref": "창 46:9",
+  "desc": "르우벤의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 122.664,
+  "parent": "reuben",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_reuben_4",
+  "name": "갈미",
+  "ref": "창 46:9",
+  "desc": "르우벤의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 122.696,
+  "parent": "reuben",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_simeon_1",
+  "name": "여무엘",
+  "ref": "창 46:10",
+  "desc": "시므온의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 122.988,
+  "parent": "simeon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_simeon_2",
+  "name": "야민",
+  "ref": "창 46:10",
+  "desc": "시므온의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.02,
+  "parent": "simeon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_simeon_3",
+  "name": "오핫",
+  "ref": "창 46:10",
+  "desc": "시므온의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.052,
+  "parent": "simeon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_simeon_4",
+  "name": "야긴",
+  "ref": "창 46:10",
+  "desc": "시므온의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.084,
+  "parent": "simeon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_simeon_5",
+  "name": "스할",
+  "ref": "창 46:10",
+  "desc": "시므온의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.116,
+  "parent": "simeon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_simeon_6",
+  "name": "사울",
+  "ref": "창 46:10",
+  "desc": "시므온의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.148,
+  "parent": "simeon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gershon",
+  "name": "게르손",
+  "ref": "창 46:11",
+  "desc": "레위의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.376,
+  "parent": "levi",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_kohath",
+  "name": "고핫",
+  "ref": "창 46:11 · 출 6:16",
+  "desc": "레위의 아들로 창세기에 그핫으로도 기록되며 아므람의 아버지입니다.",
+  "t": 123.408,
+  "parent": "levi",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_merari",
+  "name": "므라리",
+  "ref": "창 46:11",
+  "desc": "레위의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.44,
+  "parent": "levi",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_perez_1",
+  "name": "하물",
+  "ref": "창 46:12",
+  "desc": "베레스의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 123.764,
+  "parent": "perez",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_issachar_1",
+  "name": "돌라",
+  "ref": "창 46:13",
+  "desc": "잇사갈의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.152,
+  "parent": "issachar",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_issachar_2",
+  "name": "부와",
+  "ref": "창 46:13",
+  "desc": "잇사갈의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.184,
+  "parent": "issachar",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_issachar_3",
+  "name": "욥",
+  "ref": "창 46:13",
+  "desc": "잇사갈의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.216,
+  "parent": "issachar",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_issachar_4",
+  "name": "시므론",
+  "ref": "창 46:13",
+  "desc": "잇사갈의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.248,
+  "parent": "issachar",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_zebulun_1",
+  "name": "세렛",
+  "ref": "창 46:14",
+  "desc": "스불론의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.54,
+  "parent": "zebulun",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_zebulun_2",
+  "name": "엘론",
+  "ref": "창 46:14",
+  "desc": "스불론의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.572,
+  "parent": "zebulun",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_zebulun_3",
+  "name": "얄르엘",
+  "ref": "창 46:14",
+  "desc": "스불론의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.604,
+  "parent": "zebulun",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gad_1",
+  "name": "시뵨",
+  "ref": "창 46:16",
+  "desc": "갓의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.928,
+  "parent": "gad",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gad_2",
+  "name": "학기",
+  "ref": "창 46:16",
+  "desc": "갓의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.96,
+  "parent": "gad",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gad_3",
+  "name": "수니",
+  "ref": "창 46:16",
+  "desc": "갓의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 124.992,
+  "parent": "gad",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gad_4",
+  "name": "에스본",
+  "ref": "창 46:16",
+  "desc": "갓의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.024,
+  "parent": "gad",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gad_5",
+  "name": "에리",
+  "ref": "창 46:16",
+  "desc": "갓의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.056,
+  "parent": "gad",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gad_6",
+  "name": "아로디",
+  "ref": "창 46:16",
+  "desc": "갓의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.088,
+  "parent": "gad",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gad_7",
+  "name": "아렐리",
+  "ref": "창 46:16",
+  "desc": "갓의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.12,
+  "parent": "gad",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_asher_1",
+  "name": "임나",
+  "ref": "창 46:17",
+  "desc": "아셀의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.316,
+  "parent": "asher",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_asher_2",
+  "name": "이스와",
+  "ref": "창 46:17",
+  "desc": "아셀의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.348,
+  "parent": "asher",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_asher_3",
+  "name": "이스위",
+  "ref": "창 46:17",
+  "desc": "아셀의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.38,
+  "parent": "asher",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_beriah",
+  "name": "브리아",
+  "ref": "창 46:17",
+  "desc": "아셀의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.412,
+  "parent": "asher",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_serah",
+  "name": "세라",
+  "ref": "창 46:17",
+  "desc": "아셀의 딸로 야곱의 가족 명단에 나옵니다.",
+  "t": 125.56,
+  "parent": "asher",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_beriah_1",
+  "name": "헤벨",
+  "ref": "창 46:17",
+  "desc": "브리아의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.704,
+  "parent": "gen_beriah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_beriah_2",
+  "name": "말기엘",
+  "ref": "창 46:17",
+  "desc": "브리아의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 125.736,
+  "parent": "gen_beriah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_1",
+  "name": "벨라",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.092,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_2",
+  "name": "베겔",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.124,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_3",
+  "name": "아스벨",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.156,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_4",
+  "name": "게라",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.188,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_5",
+  "name": "나아만",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.22,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_6",
+  "name": "에히",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.252,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_7",
+  "name": "로스",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.284,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_8",
+  "name": "뭅빔",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.316,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_9",
+  "name": "훕빔",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.348,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_benjamin_10",
+  "name": "아릇",
+  "ref": "창 46:21",
+  "desc": "베냐민의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.38,
+  "parent": "benjamin",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_dan_1",
+  "name": "후심",
+  "ref": "창 46:23",
+  "desc": "단의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.48,
+  "parent": "dan",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_naphtali_1",
+  "name": "야스엘",
+  "ref": "창 46:24",
+  "desc": "납달리의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.868,
+  "parent": "naphtali",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_naphtali_2",
+  "name": "구니",
+  "ref": "창 46:24",
+  "desc": "납달리의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.9,
+  "parent": "naphtali",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_naphtali_3",
+  "name": "예셀",
+  "ref": "창 46:24",
+  "desc": "납달리의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.932,
+  "parent": "naphtali",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_naphtali_4",
+  "name": "실렘",
+  "ref": "창 46:24",
+  "desc": "납달리의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 126.964,
+  "parent": "naphtali",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_shiphrah",
+  "name": "십브라",
+  "ref": "출 1:15–21",
+  "desc": "히브리 산파로 왕의 명령을 거슬러 사내아이들을 살렸습니다.",
+  "t": 127.05,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_puah",
+  "name": "부아",
+  "ref": "출 1:15–21",
+  "desc": "십브라와 함께 하나님을 경외하여 히브리 아이들을 살린 산파입니다.",
+  "t": 127.16,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_birthking",
+  "name": "모세 출생 당시의 바로",
+  "ref": "출 1:8–22",
+  "desc": "이스라엘 자손의 번성을 두려워해 갓난 남아를 강에 던지라고 명령했습니다.",
+  "t": 127.34,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_amram",
+  "name": "아므람",
+  "ref": "출 6:18",
+  "desc": "고핫의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.4,
+  "parent": "gen_kohath",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_izhar",
+  "name": "이스할",
+  "ref": "출 6:18",
+  "desc": "고핫의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.46,
+  "parent": "gen_kohath",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_kohath_3",
+  "name": "헤브론",
+  "ref": "출 6:18",
+  "desc": "고핫의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.52,
+  "parent": "gen_kohath",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_uzziel",
+  "name": "웃시엘",
+  "ref": "출 6:18",
+  "desc": "고핫의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.58,
+  "parent": "gen_kohath",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gershon_1",
+  "name": "립니",
+  "ref": "출 6:17",
+  "desc": "게르손의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.7,
+  "parent": "gen_gershon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gershon_2",
+  "name": "시므이",
+  "ref": "출 6:17",
+  "desc": "게르손의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.76,
+  "parent": "gen_gershon",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_merari_1",
+  "name": "마흘리",
+  "ref": "출 6:19",
+  "desc": "므라리의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.83,
+  "parent": "gen_merari",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_merari_2",
+  "name": "무시",
+  "ref": "출 6:19",
+  "desc": "므라리의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 127.89,
+  "parent": "gen_merari",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_jochebed",
+  "name": "요게벳",
+  "ref": "민 26:59",
+  "desc": "모세와 아론과 미리암의 어머니입니다.",
+  "t": 127.93,
+  "parent": "levi",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_miriam",
+  "name": "미리암",
+  "ref": "출 15:20–21·민 26:59",
+  "desc": "홍해를 건넌 뒤 소고를 들고 여인들과 함께 하나님을 찬양했습니다.",
+  "t": 128.12,
+  "parent": "gen_amram",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_aaron",
+  "name": "아론",
+  "ref": "출 4:14–16·6:20",
+  "desc": "모세의 형으로 동생의 말을 대신 백성에게 전했습니다.",
+  "t": 128.23,
+  "parent": "gen_amram",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_princess",
+  "name": "바로의 딸",
+  "ref": "출 2:5–10",
+  "desc": "나일강에서 갈대 상자를 건져 아기 모세를 아들로 삼았습니다.",
+  "t": 128.35,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_korah",
+  "name": "고라",
+  "ref": "출 6:21 · 민 16:1–3",
+  "desc": "이스할의 아들로 다단과 아비람 등과 함께 모세와 아론에게 맞섰습니다.",
+  "t": 128.41,
+  "parent": "gen_izhar",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_jethro",
+  "name": "이드로",
+  "ref": "출 3:1·18:13–24",
+  "desc": "모세의 장인으로 재판의 책임을 여러 지도자에게 나누도록 권했습니다.",
+  "t": 128.46,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_izhar_2",
+  "name": "네벡",
+  "ref": "출 6:21",
+  "desc": "이스할의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.47,
+  "parent": "gen_izhar",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_izhar_3",
+  "name": "시그리",
+  "ref": "출 6:21",
+  "desc": "이스할의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.53,
+  "parent": "gen_izhar",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_zipporah",
+  "name": "십보라",
+  "ref": "출 2:16–22·3:1",
+  "desc": "미디안에서 모세와 결혼하여 게르솜을 낳았습니다.",
+  "t": 128.57,
+  "parent": "gen_jethro",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_uzziel_1",
+  "name": "미사엘",
+  "ref": "출 6:22",
+  "desc": "웃시엘의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.63,
+  "parent": "gen_uzziel",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_uzziel_2",
+  "name": "엘사반",
+  "ref": "출 6:22",
+  "desc": "웃시엘의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.69,
+  "parent": "gen_uzziel",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_exking",
+  "name": "출애굽 당시의 바로",
+  "ref": "출 5:1–9·14:5–9",
+  "desc": "모세와 아론의 요구를 거부했고 이스라엘 백성이 떠나자 뒤쫓았습니다.",
+  "t": 128.71,
+  "parent": null,
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_uzziel_3",
+  "name": "시드리",
+  "ref": "출 6:22",
+  "desc": "웃시엘의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.75,
+  "parent": "gen_uzziel",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_korah_1",
+  "name": "앗실",
+  "ref": "출 6:24",
+  "desc": "고라의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.83,
+  "parent": "gen_korah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_korah_2",
+  "name": "엘가나",
+  "ref": "출 6:24",
+  "desc": "고라의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.89,
+  "parent": "gen_korah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_korah_3",
+  "name": "아비아삽",
+  "ref": "출 6:24",
+  "desc": "고라의 아들로 이 가문의 계보에 이름이 남아 있습니다.",
+  "t": 128.95,
+  "parent": "gen_korah",
+  "group": "witness",
+  "act": 5
+ },
+ {
+  "id": "gen_gershom",
+  "name": "게르솜",
+  "ref": "출 2:22",
+  "desc": "모세와 십보라의 아들로 그 이름에 나그네로 살았던 아버지의 경험이 담겨 있습니다.",
+  "t": 130.93,
+  "parent": "moses",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_eliezer2",
+  "name": "엘리에셀",
+  "ref": "출 18:3–4",
+  "desc": "모세의 아들로 아버지를 바로의 칼에서 건지신 하나님의 도움을 그 이름에 담았습니다.",
+  "t": 131.12,
+  "parent": "moses",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_nun",
+  "name": "눈",
+  "ref": "민 13:8,16",
+  "desc": "에브라임 지파의 여호수아를 낳은 아버지입니다.",
+  "t": 131.32,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_joshua",
+  "name": "여호수아",
+  "ref": "출 17:9–13·민 13:16·수 1:1–9",
+  "desc": "호세아라고도 불리며 모세를 이어 이스라엘을 가나안으로 이끌었습니다.",
+  "t": 131.43,
+  "parent": "gen_nun",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_hur",
+  "name": "훌",
+  "ref": "출 17:10–12",
+  "desc": "아론과 함께 모세의 두 손을 받쳐 아말렉과의 전투를 도왔습니다.",
+  "t": 131.56,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_uri",
+  "name": "우리",
+  "ref": "출 31:2",
+  "desc": "유다 지파에 속한 브살렐의 아버지입니다.",
+  "t": 131.78,
+  "parent": "gen_hur",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_bezalel",
+  "name": "브살렐",
+  "ref": "출 31:1–5",
+  "desc": "성막 기구를 만드는 일에 부름을 받은 유다 지파 기술자입니다.",
+  "t": 131.85,
+  "parent": "gen_uri",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_oholiab",
+  "name": "오홀리압",
+  "ref": "출 31:6",
+  "desc": "단 지파의 기술자로 브살렐과 함께 성막 제작에 참여했습니다.",
+  "t": 131.96,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_aaron_1",
+  "name": "나답",
+  "ref": "출 6:23",
+  "desc": "아론과 엘리세바의 아들로 제사장 직분에 부름을 받았습니다.",
+  "t": 132,
+  "parent": "gen_aaron",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_aaron_2",
+  "name": "아비후",
+  "ref": "출 6:23",
+  "desc": "아론과 엘리세바의 아들로 제사장 직분에 부름을 받았습니다.",
+  "t": 132.045,
+  "parent": "gen_aaron",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_eleazar_a",
+  "name": "엘르아살",
+  "ref": "출 6:23",
+  "desc": "아론과 엘리세바의 아들로 제사장 직분에 부름을 받았습니다.",
+  "t": 132.09,
+  "parent": "gen_aaron",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_aaron_4",
+  "name": "이다말",
+  "ref": "출 6:23",
+  "desc": "아론과 엘리세바의 아들로 제사장 직분에 부름을 받았습니다.",
+  "t": 132.135,
+  "parent": "gen_aaron",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_phinehas",
+  "name": "비느하스",
+  "ref": "민 25:7–13·수 22:30–32",
+  "desc": "제사장 엘르아살의 아들로 요단 동쪽 지파들의 제단에 관한 설명을 들었습니다.",
+  "t": 132.21,
+  "parent": "gen_eleazar_a",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather0",
+  "name": "삭굴",
+  "ref": "민 13:4",
+  "desc": "르우벤 지파를 대표해 가나안을 정탐한 삼무아의 아버지입니다.",
+  "t": 132.24,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy0",
+  "name": "삼무아",
+  "ref": "민 13:4",
+  "desc": "르우벤 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.242,
+  "parent": "gen_spyfather0",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather1",
+  "name": "호리",
+  "ref": "민 13:5",
+  "desc": "시므온 지파를 대표해 가나안을 정탐한 사밧의 아버지입니다.",
+  "t": 132.256,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy1",
+  "name": "사밧",
+  "ref": "민 13:5",
+  "desc": "시므온 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.258,
+  "parent": "gen_spyfather1",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather2",
+  "name": "요셉",
+  "ref": "민 13:7",
+  "desc": "잇사갈 지파를 대표해 가나안을 정탐한 이갈의 아버지입니다.",
+  "t": 132.272,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy2",
+  "name": "이갈",
+  "ref": "민 13:7",
+  "desc": "잇사갈 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.274,
+  "parent": "gen_spyfather2",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather3",
+  "name": "라부",
+  "ref": "민 13:9",
+  "desc": "베냐민 지파를 대표해 가나안을 정탐한 발디의 아버지입니다.",
+  "t": 132.288,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy3",
+  "name": "발디",
+  "ref": "민 13:9",
+  "desc": "베냐민 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.29,
+  "parent": "gen_spyfather3",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather4",
+  "name": "소디",
+  "ref": "민 13:10",
+  "desc": "스불론 지파를 대표해 가나안을 정탐한 갓디엘의 아버지입니다.",
+  "t": 132.304,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy4",
+  "name": "갓디엘",
+  "ref": "민 13:10",
+  "desc": "스불론 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.306,
+  "parent": "gen_spyfather4",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather5",
+  "name": "수시",
+  "ref": "민 13:11",
+  "desc": "므낫세 지파를 대표해 가나안을 정탐한 갓디의 아버지입니다.",
+  "t": 132.32,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy5",
+  "name": "갓디",
+  "ref": "민 13:11",
+  "desc": "므낫세 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.322,
+  "parent": "gen_spyfather5",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather6",
+  "name": "그말리",
+  "ref": "민 13:12",
+  "desc": "단 지파를 대표해 가나안을 정탐한 암미엘의 아버지입니다.",
+  "t": 132.336,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy6",
+  "name": "암미엘",
+  "ref": "민 13:12",
+  "desc": "단 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.338,
+  "parent": "gen_spyfather6",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather7",
+  "name": "미가엘",
+  "ref": "민 13:13",
+  "desc": "아셀 지파를 대표해 가나안을 정탐한 스둘의 아버지입니다.",
+  "t": 132.352,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy7",
+  "name": "스둘",
+  "ref": "민 13:13",
+  "desc": "아셀 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.354,
+  "parent": "gen_spyfather7",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather8",
+  "name": "웝시",
+  "ref": "민 13:14",
+  "desc": "납달리 지파를 대표해 가나안을 정탐한 나비의 아버지입니다.",
+  "t": 132.368,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy8",
+  "name": "나비",
+  "ref": "민 13:14",
+  "desc": "납달리 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.37,
+  "parent": "gen_spyfather8",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spyfather9",
+  "name": "마기",
+  "ref": "민 13:15",
+  "desc": "갓 지파를 대표해 가나안을 정탐한 그우엘의 아버지입니다.",
+  "t": 132.384,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_spy9",
+  "name": "그우엘",
+  "ref": "민 13:15",
+  "desc": "갓 지파 대표로 가나안 땅을 살피러 간 정탐꾼입니다.",
+  "t": 132.386,
+  "parent": "gen_spyfather9",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_jephunneh",
+  "name": "여분네",
+  "ref": "민 13:6",
+  "desc": "유다 지파의 정탐꾼 갈렙의 아버지입니다.",
+  "t": 132.42,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_caleb",
+  "name": "갈렙",
+  "ref": "민 13:30·수 14:6–14",
+  "desc": "여호수아와 함께 가나안 진입을 권했고 훗날 헤브론을 기업으로 받았습니다.",
+  "t": 132.53,
+  "parent": "gen_jephunneh",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_dathan",
+  "name": "다단",
+  "ref": "민 16:1–3",
+  "desc": "엘리압의 아들로 고라와 함께 모세와 아론에게 맞섰습니다.",
+  "t": 132.77,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_abiram",
+  "name": "아비람",
+  "ref": "민 16:1–3",
+  "desc": "다단의 형제로 고라의 무리에 합류했습니다.",
+  "t": 132.81,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_sihon",
+  "name": "시혼",
+  "ref": "민 21:21–25",
+  "desc": "이스라엘의 통행을 막고 야하스에서 맞서 싸운 아모리 왕입니다.",
+  "t": 132.93,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_og",
+  "name": "옥",
+  "ref": "민 21:33–35",
+  "desc": "에드레이에서 이스라엘과 맞붙은 바산 왕입니다.",
+  "t": 132.99,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_balak",
+  "name": "발락",
+  "ref": "민 22:2–6",
+  "desc": "모압 왕으로 이스라엘을 저주하도록 발람을 불렀습니다.",
+  "t": 133.13,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_balaam",
+  "name": "발람",
+  "ref": "민 22:5–6·24:10",
+  "desc": "브올의 아들로 발락의 요청과 달리 이스라엘을 축복했습니다.",
+  "t": 133.24,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_machir",
+  "name": "마길",
+  "ref": "수 17:1",
+  "desc": "요셉의 손자이며 길르앗의 아버지입니다.",
+  "t": 133.31,
+  "parent": "gen_manasseh",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_gilead",
+  "name": "길르앗",
+  "ref": "수 17:1",
+  "desc": "므낫세 가문의 마길에게서 태어났습니다.",
+  "t": 133.38,
+  "parent": "gen_machir",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_hepher",
+  "name": "헤벨",
+  "ref": "민 27:1",
+  "desc": "므낫세의 자손으로 슬로브핫의 아버지입니다.",
+  "t": 133.44,
+  "parent": "gen_gilead",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_zelophehad",
+  "name": "슬로브핫",
+  "ref": "민 27:1–4",
+  "desc": "아들이 없이 죽어 다섯 딸이 아버지의 기업을 요청했습니다.",
+  "t": 133.53,
+  "parent": "gen_hepher",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_zelophehad_1",
+  "name": "말라",
+  "ref": "민 27:1–7 · 수 17:3–6",
+  "desc": "슬로브핫의 딸로 자매들과 함께 아버지 가문 안에서 땅을 물려받았습니다.",
+  "t": 133.6,
+  "parent": "gen_zelophehad",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_zelophehad_2",
+  "name": "노아",
+  "ref": "민 27:1–7 · 수 17:3–6",
+  "desc": "슬로브핫의 딸로 자매들과 함께 아버지 가문 안에서 땅을 물려받았습니다.",
+  "t": 133.66,
+  "parent": "gen_zelophehad",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_zelophehad_3",
+  "name": "호글라",
+  "ref": "민 27:1–7 · 수 17:3–6",
+  "desc": "슬로브핫의 딸로 자매들과 함께 아버지 가문 안에서 땅을 물려받았습니다.",
+  "t": 133.72,
+  "parent": "gen_zelophehad",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_zelophehad_4",
+  "name": "밀가",
+  "ref": "민 27:1–7 · 수 17:3–6",
+  "desc": "슬로브핫의 딸로 자매들과 함께 아버지 가문 안에서 땅을 물려받았습니다.",
+  "t": 133.78,
+  "parent": "gen_zelophehad",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_zelophehad_5",
+  "name": "디르사",
+  "ref": "민 27:1–7 · 수 17:3–6",
+  "desc": "슬로브핫의 딸로 자매들과 함께 아버지 가문 안에서 땅을 물려받았습니다.",
+  "t": 133.84,
+  "parent": "gen_zelophehad",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_elisheba",
+  "name": "엘리세바",
+  "ref": "출 6:23",
+  "desc": "나손의 누이로 아론과 결혼해 네 아들을 낳았습니다.",
+  "t": 133.98,
+  "parent": "amminadab",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_z_abdi",
+  "name": "삽디",
+  "ref": "수 7:1",
+  "desc": "유다의 아들 세라에게서 이어지는 아간의 집안에 이름이 나옵니다.",
+  "t": 134.14,
+  "parent": "gen_zerah",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_carmi",
+  "name": "갈미",
+  "ref": "수 7:1",
+  "desc": "삽디의 아들로 아간의 아버지입니다.",
+  "t": 134.19,
+  "parent": "gen_z_abdi",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_achan",
+  "name": "아간",
+  "ref": "수 7:1,20–21",
+  "desc": "여리고 전투에서 하나님께 바쳐야 할 물건을 숨겼습니다.",
+  "t": 134.22,
+  "parent": "gen_carmi",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_josking0",
+  "name": "아도니세덱",
+  "ref": "수 10:1–5",
+  "desc": "예루살렘의 왕으로 기브온을 공격한 연합군에 속했습니다.",
+  "t": 134.33,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_josking1",
+  "name": "호함",
+  "ref": "수 10:1–5",
+  "desc": "헤브론의 왕으로 기브온을 공격한 연합군에 속했습니다.",
+  "t": 134.39,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_josking2",
+  "name": "비람",
+  "ref": "수 10:1–5",
+  "desc": "야르뭇의 왕으로 기브온을 공격한 연합군에 속했습니다.",
+  "t": 134.45,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_josking3",
+  "name": "야비아",
+  "ref": "수 10:1–5",
+  "desc": "라기스의 왕으로 기브온을 공격한 연합군에 속했습니다.",
+  "t": 134.51,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_josking4",
+  "name": "드빌",
+  "ref": "수 10:1–5",
+  "desc": "에글론의 왕으로 기브온을 공격한 연합군에 속했습니다.",
+  "t": 134.57,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_josking5",
+  "name": "야빈",
+  "ref": "수 11:1–5",
+  "desc": "하솔의 왕으로 여호수아에 맞선 북부 연합군에 속했습니다.",
+  "t": 134.63,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_josking6",
+  "name": "요밥",
+  "ref": "수 11:1–5",
+  "desc": "마돈의 왕으로 여호수아에 맞선 북부 연합군에 속했습니다.",
+  "t": 134.69,
+  "parent": null,
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "gen_achsah",
+  "name": "악사",
+  "ref": "수 15:16–19 · 삿 1:12–15",
+  "desc": "갈렙의 딸로 아버지에게 밭과 함께 샘물을 달라고 청했습니다.",
+  "t": 134.81,
+  "parent": "gen_caleb",
+  "group": "witness",
+  "act": 6
+ },
+ {
+  "id": "ot_othniel",
+  "name": "옷니엘",
+  "ref": "삿 3:7–11",
+  "desc": "첫 사사로 이스라엘을 구산 리사다임의 압제에서 구했습니다.",
+  "t": 135.05,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_cushan",
+  "name": "구산 리사다임",
+  "ref": "삿 3:8–10",
+  "desc": "이스라엘을 여덟 해 동안 지배하다 옷니엘에게 패한 메소보다미아 왕입니다.",
+  "t": 135.23,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ehud",
+  "name": "에훗",
+  "ref": "삿 3:15–30",
+  "desc": "왼손잡이 사사로 모압 왕 에글론을 쓰러뜨리고 백성을 이끌었습니다.",
+  "t": 135.43,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_eglon",
+  "name": "에글론",
+  "ref": "삿 3:12–14",
+  "desc": "여리고 일대를 차지하고 이스라엘을 억압한 모압 왕입니다.",
+  "t": 135.55,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_shamgar",
+  "name": "삼갈",
+  "ref": "삿 3:31",
+  "desc": "소 모는 막대기로 블레셋 사람들과 싸워 이스라엘을 구했습니다.",
+  "t": 135.77,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_jabin",
+  "name": "야빈",
+  "ref": "삿 4:1–3",
+  "desc": "하솔에서 다스리며 이스라엘을 억압한 가나안 왕입니다.",
+  "t": 136.01,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_deborah",
+  "name": "드보라",
+  "ref": "삿 4:4–10",
+  "desc": "선지자이자 사사로 바락에게 군사를 모으라는 말씀을 전했습니다.",
+  "t": 136.16,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_barak",
+  "name": "바락",
+  "ref": "삿 4:6–16",
+  "desc": "드보라와 함께 다볼산에 올라 시스라의 군대와 싸웠습니다.",
+  "t": 136.33,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_sisera",
+  "name": "시스라",
+  "ref": "삿 4:13–22",
+  "desc": "야빈의 군대 장관으로 전투에서 패한 뒤 야엘의 장막에 숨었습니다.",
+  "t": 136.49,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_heber",
+  "name": "헤벨",
+  "ref": "삿 4:11,17",
+  "desc": "게네 사람으로 게데스 근처에 장막을 친 야엘의 남편입니다.",
+  "t": 136.62,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_jael",
+  "name": "야엘",
+  "ref": "삿 4:17–22",
+  "desc": "장막으로 피신한 시스라를 죽여 전투에 마침표를 찍었습니다.",
+  "t": 136.73,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_joash_g",
+  "name": "요아스(아비에셀)",
+  "ref": "삿 6:25–32",
+  "desc": "아들 기드온이 바알 제단을 헐자 그를 죽이려는 사람들에게 맞섰습니다.",
+  "t": 136.87,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_gideon",
+  "name": "기드온",
+  "ref": "삿 6:11–16 · 7:15–22",
+  "desc": "여룹바알이라고도 불리며 삼백 명을 이끌고 미디안 진영을 무너뜨렸습니다.",
+  "t": 137.08,
+  "parent": "ot_joash_g",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_oreb",
+  "name": "오렙",
+  "ref": "삿 7:24–25",
+  "desc": "에브라임 사람들에게 붙잡힌 미디안의 두 지도자 중 한 사람입니다.",
+  "t": 137.19,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_zeeb",
+  "name": "스엡",
+  "ref": "삿 7:24–25",
+  "desc": "미디안의 지도자로 요단을 건너던 군대와 함께 추격을 받았습니다.",
+  "t": 137.31,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_zebah",
+  "name": "세바",
+  "ref": "삿 8:10–12",
+  "desc": "기드온에게 추격당하다가 붙잡힌 미디안 왕입니다.",
+  "t": 137.41,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_zalmunna",
+  "name": "살문나",
+  "ref": "삿 8:10–12",
+  "desc": "세바와 함께 남은 군대를 지휘하다 기드온에게 사로잡힌 왕입니다.",
+  "t": 137.51,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abimelech",
+  "name": "아비멜렉(세겜)",
+  "ref": "삿 8:30–31 · 9:1–6",
+  "desc": "형제들을 죽이고 세겜 사람들의 지지로 왕이 되었습니다.",
+  "t": 137.62,
+  "parent": "ot_gideon",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_jotham",
+  "name": "요담(기드온의 아들)",
+  "ref": "삿 9:5–21",
+  "desc": "형제들의 죽음에서 살아남아 나무들이 왕을 뽑는 비유를 들려주었습니다.",
+  "t": 137.73,
+  "parent": "ot_gideon",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_tola",
+  "name": "돌라",
+  "ref": "삿 10:1–2",
+  "desc": "아비멜렉 이후 이십삼 년 동안 이스라엘을 다스린 사사입니다.",
+  "t": 137.89,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_jair",
+  "name": "야일",
+  "ref": "삿 10:3–5",
+  "desc": "길르앗 출신으로 이십이 년 동안 이스라엘을 다스렸습니다.",
+  "t": 138.01,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_jephthah",
+  "name": "입다",
+  "ref": "삿 11:1–11,29–33",
+  "desc": "형제들에게 쫓겨났으나 길르앗 장로들의 요청을 받고 암몬과 싸웠습니다.",
+  "t": 138.14,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_daughter",
+  "name": "입다의 딸",
+  "ref": "삿 11:34–40",
+  "desc": "승리하고 돌아온 아버지를 맞으러 나갔다가 그가 한 서원을 알게 되었습니다.",
+  "t": 138.26,
+  "parent": "ot_jephthah",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ibzan",
+  "name": "입산",
+  "ref": "삿 12:8–10",
+  "desc": "베들레헴 출신으로 입다에 이어 칠 년 동안 이스라엘을 다스렸습니다.",
+  "t": 138.37,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_elon",
+  "name": "엘론",
+  "ref": "삿 12:11–12",
+  "desc": "스불론 사람으로 십 년 동안 이스라엘을 다스렸습니다.",
+  "t": 138.49,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abdon",
+  "name": "압돈",
+  "ref": "삿 12:13–15",
+  "desc": "비라돈 출신으로 팔 년 동안 이스라엘을 다스렸습니다.",
+  "t": 138.61,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_manoah",
+  "name": "마노아",
+  "ref": "삿 13:8–14",
+  "desc": "아내에게 아들을 주시겠다는 소식을 듣고 아이를 어떻게 기를지 여쭈었습니다.",
+  "t": 138.73,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_manoah_w",
+  "name": "마노아의 아내",
+  "ref": "삿 13:2–7",
+  "desc": "여호와의 사자에게서 삼손이 태어날 것이라는 소식을 들었습니다.",
+  "t": 138.86,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_samson",
+  "name": "삼손",
+  "ref": "삿 13:24–25 · 16:28–30",
+  "desc": "나실인으로 구별되어 블레셋 사람들과 싸운 단 지파의 사사입니다.",
+  "t": 139.02,
+  "parent": "ot_manoah",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_delilah",
+  "name": "들릴라",
+  "ref": "삿 16:4–21",
+  "desc": "블레셋 방백들의 부탁을 받고 삼손에게 힘의 비밀을 물었습니다.",
+  "t": 139.13,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_micah",
+  "name": "미가(에브라임)",
+  "ref": "삿 17:1–6",
+  "desc": "에브라임 산지에 살며 집에 신당을 둔 사람입니다.",
+  "t": 139.24,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_elimelech",
+  "name": "엘리멜렉",
+  "ref": "룻 1:1–3",
+  "desc": "흉년을 피해 가족을 데리고 베들레헴에서 모압으로 떠났습니다.",
+  "t": 139.35,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_naomi",
+  "name": "나오미",
+  "ref": "룻 1:3–6,19–22",
+  "desc": "모압에서 남편과 두 아들을 잃고 며느리 룻과 함께 베들레헴으로 돌아왔습니다.",
+  "t": 139.45,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_mahlon",
+  "name": "말론",
+  "ref": "룻 1:2–5 · 4:10",
+  "desc": "엘리멜렉과 나오미의 아들이며 모압에서 죽은 룻의 첫 남편입니다.",
+  "t": 139.54,
+  "parent": "ot_elimelech",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_chilion",
+  "name": "기룐",
+  "ref": "룻 1:2–5",
+  "desc": "말론의 형제로 부모와 함께 모압에 이주했다가 그곳에서 죽었습니다.",
+  "t": 139.64,
+  "parent": "ot_elimelech",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_orpah",
+  "name": "오르바",
+  "ref": "룻 1:4,8–15",
+  "desc": "나오미와 길을 나섰다가 작별하고 자기 백성에게 돌아갔습니다.",
+  "t": 139.82,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_kinsman",
+  "name": "가까운 친족",
+  "ref": "룻 4:1–8",
+  "desc": "보아스보다 먼저 기업을 무를 권리가 있었으나 성문에서 그 권리를 양보했습니다.",
+  "t": 140.15,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_eli",
+  "name": "엘리",
+  "ref": "삼상 1:9–18 · 3:1–9",
+  "desc": "실로의 제사장으로 어린 사무엘을 부르시는 분이 여호와임을 알아차렸습니다.",
+  "t": 141.55,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_hophni",
+  "name": "홉니",
+  "ref": "삼상 2:12–17 · 4:11",
+  "desc": "제사장의 직분을 악용하다가 블레셋과의 전투에서 죽었습니다.",
+  "t": 141.74,
+  "parent": "ot_eli",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_phinehas",
+  "name": "비느하스(엘리의 아들)",
+  "ref": "삼상 4:10–11,19–21",
+  "desc": "언약궤를 빼앗긴 전투에서 형제 홉니와 함께 죽었습니다.",
+  "t": 141.89,
+  "parent": "ot_eli",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ichabod",
+  "name": "이가봇",
+  "ref": "삼상 4:19–22",
+  "desc": "어머니가 언약궤를 빼앗긴 슬픔을 담아 이름을 붙인 아이입니다.",
+  "t": 141.99,
+  "parent": "ot_phinehas",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_elkanah",
+  "name": "엘가나",
+  "ref": "삼상 1:1–5",
+  "desc": "해마다 실로에 올라가 제사를 드린 사무엘의 아버지입니다.",
+  "t": 142.1,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_peninnah",
+  "name": "브닌나",
+  "ref": "삼상 1:2–7",
+  "desc": "엘가나의 아내로 자녀가 없던 한나를 괴롭혔습니다.",
+  "t": 142.24,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_hannah",
+  "name": "한나",
+  "ref": "삼상 1:9–11,24–28",
+  "desc": "아들을 달라고 기도하고 서원한 대로 사무엘을 여호와께 드렸습니다.",
+  "t": 142.36,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_samuel",
+  "name": "사무엘",
+  "ref": "삼상 3:19–21 · 16:1–13",
+  "desc": "실로에서 부름받은 선지자로 다윗에게 기름을 부었습니다.",
+  "t": 142.51,
+  "parent": "ot_elkanah",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_joel_s",
+  "name": "요엘(사무엘의 아들)",
+  "ref": "삼상 8:1–5",
+  "desc": "브엘세바에서 사사로 일했으나 뇌물을 받고 재판을 굽게 했습니다.",
+  "t": 142.67,
+  "parent": "ot_samuel",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abijah_s",
+  "name": "아비야(사무엘의 아들)",
+  "ref": "삼상 8:1–5",
+  "desc": "형 요엘과 함께 사사가 되었으나 아버지의 길을 따르지 않았습니다.",
+  "t": 142.79,
+  "parent": "ot_samuel",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_kish",
+  "name": "기스",
+  "ref": "삼상 9:1–3",
+  "desc": "잃어버린 암나귀들을 찾으라고 아들 사울을 보낸 베냐민 사람입니다.",
+  "t": 142.95,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_saul",
+  "name": "사울(이스라엘 왕)",
+  "ref": "삼상 9:1–2 · 10:1,24",
+  "desc": "사무엘에게 기름 부음을 받아 이스라엘의 첫 왕이 되었습니다.",
+  "t": 143.09,
+  "parent": "ot_kish",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abner",
+  "name": "아브넬",
+  "ref": "삼상 14:50–51 · 삼하 2:8–9",
+  "desc": "사울의 군대 장관으로 사울이 죽은 뒤 이스보셋을 왕으로 세웠습니다.",
+  "t": 143.18,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_jonathan",
+  "name": "요나단(사울의 아들)",
+  "ref": "삼상 14:1–14 · 18:1–4",
+  "desc": "아버지의 정적인 다윗을 사랑해 그와 언약을 맺었습니다.",
+  "t": 143.29,
+  "parent": "ot_saul",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_michal",
+  "name": "미갈",
+  "ref": "삼상 18:20–27 · 19:11–17",
+  "desc": "남편 다윗을 창으로 내려보내 사울의 부하들에게서 피하게 했습니다.",
+  "t": 143.43,
+  "parent": "ot_saul",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_merab",
+  "name": "메랍",
+  "ref": "삼상 18:17–19",
+  "desc": "사울이 다윗에게 주겠다고 약속했으나 아드리엘의 아내가 된 맏딸입니다.",
+  "t": 143.54,
+  "parent": "ot_saul",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ishbosheth",
+  "name": "이스보셋",
+  "ref": "삼하 2:8–10",
+  "desc": "사울이 죽은 뒤 아브넬의 도움으로 이스라엘의 왕이 되었습니다.",
+  "t": 143.63,
+  "parent": "ot_saul",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_mephibosheth",
+  "name": "므비보셋",
+  "ref": "삼하 4:4 · 9:6–13",
+  "desc": "다윗이 요나단과 맺은 언약을 기억해 왕의 식탁에 함께 앉힌 사람입니다.",
+  "t": 143.71,
+  "parent": "ot_jonathan",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_eliab",
+  "name": "엘리압",
+  "ref": "삼상 16:6–7 · 17:28",
+  "desc": "이새의 맏아들로 사무엘이 처음 보고 왕으로 여겼던 사람입니다.",
+  "t": 143.79,
+  "parent": "jesse",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abinadab",
+  "name": "아비나답",
+  "ref": "삼상 16:8 · 17:13",
+  "desc": "이새의 둘째 아들로 사울의 군대에 나아갔습니다.",
+  "t": 143.91,
+  "parent": "jesse",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_shammah",
+  "name": "삼마",
+  "ref": "삼상 16:9 · 17:13",
+  "desc": "이새의 셋째 아들로 형들과 함께 전장에 있었습니다.",
+  "t": 144.03,
+  "parent": "jesse",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_zeruiah",
+  "name": "스루야",
+  "ref": "대상 2:13–16",
+  "desc": "다윗의 자매로 아비새와 요압과 아사헬의 어머니입니다.",
+  "t": 144.11,
+  "parent": "jesse",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abishai",
+  "name": "아비새",
+  "ref": "대상 2:16 · 삼상 26:6–9",
+  "desc": "다윗과 함께 밤중에 사울의 진영에 들어간 용사입니다.",
+  "t": 144.24,
+  "parent": "ot_zeruiah",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_joab",
+  "name": "요압",
+  "ref": "대상 2:16 · 삼하 8:16",
+  "desc": "다윗의 군대를 지휘한 스루야의 아들입니다.",
+  "t": 144.35,
+  "parent": "ot_zeruiah",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_asahel",
+  "name": "아사헬",
+  "ref": "삼하 2:18–23",
+  "desc": "발이 빠른 용사로 아브넬을 추격하다 죽었습니다.",
+  "t": 144.44,
+  "parent": "ot_zeruiah",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_goliath",
+  "name": "골리앗",
+  "ref": "삼상 17:4–10,48–51",
+  "desc": "가드 출신의 블레셋 장수로 다윗과 맞서 싸웠습니다.",
+  "t": 144.58,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ahimelech",
+  "name": "아히멜렉",
+  "ref": "삼상 21:1–6",
+  "desc": "놉의 제사장으로 도망 중인 다윗에게 진설병을 건넸습니다.",
+  "t": 144.66,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_doeg",
+  "name": "도엑",
+  "ref": "삼상 22:9–19",
+  "desc": "사울의 명령을 받아 놉의 제사장들을 죽인 에돔 사람입니다.",
+  "t": 144.74,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abiathar",
+  "name": "아비아달",
+  "ref": "삼상 22:20–23",
+  "desc": "놉의 학살에서 살아남아 다윗에게 피한 제사장입니다.",
+  "t": 144.84,
+  "parent": "ot_ahimelech",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_nabal",
+  "name": "나발",
+  "ref": "삼상 25:2–11",
+  "desc": "부유했으나 다윗의 부하들이 요청한 양식을 거절했습니다.",
+  "t": 144.93,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_abigail",
+  "name": "아비가일",
+  "ref": "삼상 25:18–35,39–42",
+  "desc": "다윗의 보복을 막았으며 나발이 죽은 뒤 다윗과 결혼했습니다.",
+  "t": 145.02,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_achish",
+  "name": "아기스",
+  "ref": "삼상 27:1–7",
+  "desc": "사울을 피해 온 다윗에게 시글락을 내준 가드 왕입니다.",
+  "t": 145.11,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_uriah",
+  "name": "우리아",
+  "ref": "삼하 11:6–17",
+  "desc": "밧세바의 남편이자 다윗의 부하로 전투가 치열한 곳에 배치되어 죽었습니다.",
+  "t": 145.22,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_nathan",
+  "name": "나단(선지자)",
+  "ref": "삼하 12:1–13",
+  "desc": "가난한 사람의 암양 이야기를 들려주며 다윗의 죄를 지적했습니다.",
+  "t": 145.33,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ahinoam",
+  "name": "아히노암(이스르엘)",
+  "ref": "삼하 3:2",
+  "desc": "다윗의 아내로 맏아들 암논을 낳았습니다.",
+  "t": 145.51,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_amnon",
+  "name": "암논",
+  "ref": "삼하 3:2 · 13:10–15",
+  "desc": "다윗의 맏아들로 이복누이 다말에게 폭력을 저질렀습니다.",
+  "t": 145.63,
+  "parent": "david",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_maacah",
+  "name": "마아가(그술)",
+  "ref": "삼하 3:3",
+  "desc": "그술 왕 달매의 딸로 압살롬을 낳았습니다.",
+  "t": 145.71,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_absalom",
+  "name": "압살롬",
+  "ref": "삼하 3:3 · 15:1–12",
+  "desc": "백성의 마음을 얻어 아버지 다윗에게 반란을 일으켰습니다.",
+  "t": 145.82,
+  "parent": "david",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_tamar",
+  "name": "다말(다윗의 딸)",
+  "ref": "삼하 13:1,18–20 · 대상 3:9",
+  "desc": "암논에게 피해를 당한 뒤 오라비 압살롬의 집에서 지냈습니다.",
+  "t": 145.94,
+  "parent": "david",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ahithophel",
+  "name": "아히도벨",
+  "ref": "삼하 15:12,31",
+  "desc": "다윗의 모사였으나 압살롬의 반란에 가담했습니다.",
+  "t": 146.03,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_hushai",
+  "name": "후새",
+  "ref": "삼하 15:32–37 · 17:14",
+  "desc": "다윗의 부탁으로 예루살렘에 돌아가 아히도벨의 계략을 무산시켰습니다.",
+  "t": 146.14,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_barzillai",
+  "name": "바르실래",
+  "ref": "삼하 19:31–39",
+  "desc": "피란 중인 다윗에게 양식을 제공한 길르앗의 노인입니다.",
+  "t": 146.24,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_zadok",
+  "name": "사독(제사장)",
+  "ref": "삼하 15:24–29 · 왕상 1:38–40",
+  "desc": "다윗의 지시로 언약궤를 예루살렘에 돌려놓았고 솔로몬에게 기름을 부었습니다.",
+  "t": 146.34,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_gad",
+  "name": "갓(선견자)",
+  "ref": "삼하 24:11–19",
+  "desc": "다윗에게 아라우나의 타작마당에 제단을 쌓으라고 전했습니다.",
+  "t": 146.45,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_araunah",
+  "name": "아라우나",
+  "ref": "삼하 24:20–25",
+  "desc": "다윗이 제단을 쌓을 수 있도록 타작마당과 소를 판 여부스 사람입니다.",
+  "t": 146.58,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_asaph",
+  "name": "아삽",
+  "ref": "대상 16:4–7",
+  "desc": "언약궤 앞에서 찬양하도록 임명된 레위 사람들의 우두머리입니다.",
+  "t": 146.69,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_adonijah",
+  "name": "아도니야",
+  "ref": "왕상 1:5–10",
+  "desc": "다윗이 늙자 스스로 왕이 되려 한 학깃의 아들입니다.",
+  "t": 146.8,
+  "parent": "david",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_benaiah",
+  "name": "브나야",
+  "ref": "삼하 23:20–23 · 왕상 2:35",
+  "desc": "다윗의 용사로 솔로몬 때 요압을 대신해 군대 장관이 되었습니다.",
+  "t": 146.91,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_shimea",
+  "name": "시므아(다윗의 아들)",
+  "ref": "대상 3:5",
+  "desc": "예루살렘에서 밧세바가 낳은 네 아들 가운데 한 사람입니다.",
+  "t": 147.01,
+  "parent": "david",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_shobab",
+  "name": "소밥",
+  "ref": "대상 3:5",
+  "desc": "시므아와 나단과 솔로몬과 함께 기록된 다윗의 아들입니다.",
+  "t": 147.12,
+  "parent": "david",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_hiram",
+  "name": "히람(두로 왕)",
+  "ref": "왕상 5:1–12",
+  "desc": "솔로몬의 성전 건축을 위해 백향목과 잣나무를 공급했습니다.",
+  "t": 147.42,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_hiram_c",
+  "name": "히람(놋 기술자)",
+  "ref": "왕상 7:13–22",
+  "desc": "두로에서 불려와 성전 앞에 세울 놋기둥 두 개를 만들었습니다.",
+  "t": 147.57,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_sheba",
+  "name": "스바 여왕",
+  "ref": "왕상 10:1–10",
+  "desc": "솔로몬의 지혜를 시험하려고 어려운 질문과 예물을 가지고 찾아왔습니다.",
+  "t": 147.75,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_naama",
+  "name": "나아마",
+  "ref": "왕상 14:21",
+  "desc": "암몬 출신으로 유다 왕 르호보암의 어머니입니다.",
+  "t": 147.94,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_ahijah",
+  "name": "아히야(실로)",
+  "ref": "왕상 11:29–39",
+  "desc": "겉옷을 열두 조각으로 찢고 여로보암에게 열 조각을 건넨 선지자입니다.",
+  "t": 148.17,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_jeroboam",
+  "name": "여로보암 1세",
+  "ref": "왕상 12:20,26–33",
+  "desc": "북이스라엘의 첫 왕으로 벧엘과 단에 금송아지를 세웠습니다.",
+  "t": 148.41,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_shemaiah",
+  "name": "스마야",
+  "ref": "왕상 12:21–24",
+  "desc": "르호보암에게 북쪽 형제들과 싸우지 말라는 말씀을 전했습니다.",
+  "t": 148.69,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_shishak",
+  "name": "시삭",
+  "ref": "왕상 14:25–26",
+  "desc": "르호보암 때 예루살렘을 쳐서 성전과 왕궁의 보물을 가져간 이집트 왕입니다.",
+  "t": 149.02,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_nadab",
+  "name": "나답(북이스라엘)",
+  "ref": "왕상 15:25–28",
+  "desc": "여로보암을 이어 북이스라엘을 다스리다가 바아사에게 죽었습니다.",
+  "t": 149.37,
+  "parent": "ot_jeroboam",
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_baasha",
+  "name": "바아사",
+  "ref": "왕상 15:33–34",
+  "desc": "디르사에서 북이스라엘을 이십사 년 동안 다스렸습니다.",
+  "t": 149.73,
+  "parent": null,
+  "group": "witness",
+  "act": 7
+ },
+ {
+  "id": "ot_elah",
+  "name": "엘라(북이스라엘)",
+  "ref": "왕상 16:8–10",
+  "desc": "바아사의 뒤를 이었으나 부하 시므리의 반란으로 죽었습니다.",
+  "t": 150.04,
+  "parent": "ot_baasha",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_zimri",
+  "name": "시므리(북이스라엘)",
+  "ref": "왕상 16:15–18",
+  "desc": "디르사에서 일주일 동안 왕 노릇을 하다 오므리에게 포위되었습니다.",
+  "t": 150.24,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_omri",
+  "name": "오므리",
+  "ref": "왕상 16:21–24",
+  "desc": "사마리아 산을 사서 새 수도를 세운 북이스라엘 왕입니다.",
+  "t": 150.41,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_ahab",
+  "name": "아합",
+  "ref": "왕상 16:28–33",
+  "desc": "이세벨과 결혼해 사마리아에 바알 신전을 세웠습니다.",
+  "t": 150.66,
+  "parent": "ot_omri",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jezebel",
+  "name": "이세벨",
+  "ref": "왕상 21:5–16",
+  "desc": "아합이 나봇의 포도원을 차지하도록 거짓 증인들을 내세웠습니다.",
+  "t": 150.85,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_naboth",
+  "name": "나봇",
+  "ref": "왕상 21:1–3,13–16",
+  "desc": "조상에게서 물려받은 포도원을 팔지 않으려다가 누명을 쓰고 죽었습니다.",
+  "t": 151.05,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_elijah",
+  "name": "엘리야",
+  "ref": "왕상 18:20–39 · 왕하 2:11",
+  "desc": "갈멜산에서 바알 선지자들과 맞섰고 뒤에 회오리바람을 타고 올라갔습니다.",
+  "t": 151.21,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_widow",
+  "name": "사르밧 과부",
+  "ref": "왕상 17:8–16",
+  "desc": "가뭄 속에서 남은 가루와 기름으로 엘리야를 대접했습니다.",
+  "t": 151.36,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_obadiah_h",
+  "name": "오바댜(왕궁 책임자)",
+  "ref": "왕상 18:3–4",
+  "desc": "이세벨을 피해 선지자 백 명을 굴에 숨겨 먹였습니다.",
+  "t": 151.51,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_micaiah",
+  "name": "미가야",
+  "ref": "왕상 22:13–28",
+  "desc": "아합 앞에서 다른 선지자들과 달리 전쟁의 패배를 예고했습니다.",
+  "t": 151.67,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_ahaziah_i",
+  "name": "아하시야(북이스라엘)",
+  "ref": "왕상 22:51–53 · 왕하 1:2",
+  "desc": "다락 난간에서 떨어진 뒤 에그론의 신에게 병의 경과를 물으려 했습니다.",
+  "t": 151.82,
+  "parent": "ot_ahab",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_joram_i",
+  "name": "요람(북이스라엘)",
+  "ref": "왕하 3:1–3",
+  "desc": "아합의 아들로 사마리아에서 십이 년 동안 다스렸습니다.",
+  "t": 152.09,
+  "parent": "ot_ahab",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_elisha",
+  "name": "엘리사",
+  "ref": "왕상 19:19–21 · 왕하 2:9–15",
+  "desc": "엘리야를 따라가다가 그의 겉옷을 이어받은 선지자입니다.",
+  "t": 152.24,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_shun",
+  "name": "수넴 여인",
+  "ref": "왕하 4:8–17,32–37",
+  "desc": "엘리사에게 방을 마련해 주었으며 죽었던 아들이 다시 살아나는 일을 경험했습니다.",
+  "t": 152.35,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_naaman",
+  "name": "나아만",
+  "ref": "왕하 5:1–14",
+  "desc": "아람의 군대 장관으로 엘리사의 말에 따라 요단강에 일곱 번 몸을 씻고 나았습니다.",
+  "t": 152.47,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_servant",
+  "name": "이스라엘 소녀",
+  "ref": "왕하 5:2–4",
+  "desc": "아람에 붙잡혀 와 나아만의 아내에게 사마리아의 선지자를 알려 주었습니다.",
+  "t": 152.56,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_gehazi",
+  "name": "게하시",
+  "ref": "왕하 5:20–27",
+  "desc": "엘리사의 사환으로 몰래 나아만에게서 은과 옷을 받았습니다.",
+  "t": 152.68,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_hazael",
+  "name": "하사엘",
+  "ref": "왕하 8:7–15",
+  "desc": "엘리사를 만난 뒤 벤하닷을 죽이고 아람의 왕이 되었습니다.",
+  "t": 152.81,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jehu",
+  "name": "예후",
+  "ref": "왕하 9:1–13,21–26",
+  "desc": "기름 부음을 받고 북이스라엘의 요람을 쳐서 왕이 되었습니다.",
+  "t": 152.97,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jehoahaz_i",
+  "name": "여호아하스(북이스라엘)",
+  "ref": "왕하 13:1–5",
+  "desc": "아람의 압제를 당하자 여호와께 간구한 북이스라엘 왕입니다.",
+  "t": 153.13,
+  "parent": "ot_jehu",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_joash_i",
+  "name": "요아스(북이스라엘)",
+  "ref": "왕하 13:10–19",
+  "desc": "병든 엘리사를 찾아가 그의 지시에 따라 활을 쏘았습니다.",
+  "t": 153.28,
+  "parent": "ot_jehoahaz_i",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jeroboam_ii",
+  "name": "여로보암 2세",
+  "ref": "왕하 14:23–27",
+  "desc": "요나가 전한 말씀대로 이스라엘의 영토를 회복했습니다.",
+  "t": 153.46,
+  "parent": "ot_joash_i",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jonah",
+  "name": "요나",
+  "ref": "왕하 14:25 · 욘 3:1–10",
+  "desc": "앗수르의 니느웨에 가서 심판을 알린 아밋대의 아들입니다.",
+  "t": 153.58,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_amos",
+  "name": "아모스(선지자)",
+  "ref": "암 1:1 · 7:14–15",
+  "desc": "드고아에서 가축을 치다가 북이스라엘에 말씀을 전하도록 부름받았습니다.",
+  "t": 153.74,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_hosea",
+  "name": "호세아(선지자)",
+  "ref": "호 1:1–9",
+  "desc": "자신의 가정을 통해 이스라엘이 하나님을 떠난 일을 드러냈습니다.",
+  "t": 153.85,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_ahaziah_j",
+  "name": "아하시야(남유다)",
+  "ref": "왕하 8:24–27",
+  "desc": "요람과 아달랴의 아들로 예루살렘에서 일 년 동안 다스렸습니다.",
+  "t": 153.94,
+  "parent": "joram",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_athaliah",
+  "name": "아달랴",
+  "ref": "왕하 11:1–3",
+  "desc": "아들 아하시야가 죽자 유다의 왕권을 차지했습니다.",
+  "t": 154.01,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jehosheba",
+  "name": "여호세바",
+  "ref": "왕하 11:2–3",
+  "desc": "아하시야의 아들 요아스를 죽음의 위기에서 숨겨 주었습니다.",
+  "t": 154.09,
+  "parent": "joram",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jehoiada",
+  "name": "여호야다",
+  "ref": "왕하 11:4–12",
+  "desc": "요아스를 보호하고 왕으로 세운 제사장입니다.",
+  "t": 154.16,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_joash_j",
+  "name": "요아스(남유다)",
+  "ref": "왕하 11:2,21 · 12:4–15",
+  "desc": "일곱 살에 왕이 되었고 이후 성전을 수리했습니다.",
+  "t": 154.23,
+  "parent": "ot_ahaziah_j",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_amaziah",
+  "name": "아마샤(남유다)",
+  "ref": "왕하 14:1–6",
+  "desc": "아버지를 죽인 신하들을 벌하면서도 그 자녀들은 살려 두었습니다.",
+  "t": 154.31,
+  "parent": "ot_joash_j",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_zechariah_i",
+  "name": "스가랴(북이스라엘)",
+  "ref": "왕하 15:8–12",
+  "desc": "예후 왕조의 마지막 왕으로 살룸에게 죽었습니다.",
+  "t": 154.38,
+  "parent": "ot_jeroboam_ii",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_shallum",
+  "name": "살룸(북이스라엘)",
+  "ref": "왕하 15:13–15",
+  "desc": "사마리아에서 한 달 동안 다스리다가 므나헴에게 죽었습니다.",
+  "t": 154.45,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_menahem",
+  "name": "므나헴",
+  "ref": "왕하 15:17–20",
+  "desc": "왕권을 유지하기 위해 앗수르 왕 불에게 은을 바쳤습니다.",
+  "t": 154.53,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_pekahiah",
+  "name": "브가히야",
+  "ref": "왕하 15:23–25",
+  "desc": "므나헴에 이어 다스리다가 장관 베가의 반란으로 죽었습니다.",
+  "t": 154.63,
+  "parent": "ot_menahem",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_pekah",
+  "name": "베가",
+  "ref": "왕하 15:27–30",
+  "desc": "앗수르가 북쪽 성읍들을 점령하던 때의 북이스라엘 왕입니다.",
+  "t": 154.72,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_hoshea",
+  "name": "호세아(북이스라엘)",
+  "ref": "왕하 17:1–6",
+  "desc": "사마리아가 앗수르에 함락될 무렵의 북이스라엘 마지막 왕입니다.",
+  "t": 154.81,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_shalmaneser",
+  "name": "살만에셀",
+  "ref": "왕하 17:3–5",
+  "desc": "호세아를 치러 올라온 앗수르 왕입니다.",
+  "t": 154.93,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_micah_p",
+  "name": "미가(선지자)",
+  "ref": "미 1:1 · 5:2",
+  "desc": "사마리아와 예루살렘에 대해 말하고 베들레헴에서 나올 통치자를 예고했습니다.",
+  "t": 155.08,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_sennacherib",
+  "name": "산헤립",
+  "ref": "왕하 18:13–17",
+  "desc": "히스기야 시대에 유다의 견고한 성읍들을 공격한 앗수르 왕입니다.",
+  "t": 155.19,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_rabshakeh",
+  "name": "랍사게",
+  "ref": "왕하 18:17–25",
+  "desc": "앗수르 왕의 사신으로 예루살렘의 항복을 요구했으며 랍사게는 그의 관직명입니다.",
+  "t": 155.34,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_nahum",
+  "name": "나훔(선지자)",
+  "ref": "나 1:1 · 3:1–7",
+  "desc": "니느웨의 몰락을 선포한 엘고스 사람입니다.",
+  "t": 155.47,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_zephaniah",
+  "name": "스바냐",
+  "ref": "습 1:1–6",
+  "desc": "요시야 때 유다의 우상 숭배와 다가오는 심판을 선포했습니다.",
+  "t": 155.61,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_hilkiah",
+  "name": "힐기야",
+  "ref": "왕하 22:8–10",
+  "desc": "성전에서 율법책을 발견해 서기관 사반에게 준 대제사장입니다.",
+  "t": 155.76,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_shaphan",
+  "name": "사반",
+  "ref": "왕하 22:8–11",
+  "desc": "성전에서 발견한 율법책을 요시야 왕 앞에서 읽은 서기관입니다.",
+  "t": 155.89,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_huldah",
+  "name": "훌다",
+  "ref": "왕하 22:14–20",
+  "desc": "요시야가 보낸 사람들에게 유다의 장래에 대한 말씀을 전한 여선지자입니다.",
+  "t": 156.04,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_habakkuk",
+  "name": "하박국",
+  "ref": "합 1:1–6 · 3:17–19",
+  "desc": "악이 계속되는 이유를 하나님께 묻고 고난 속에서도 기쁨을 고백했습니다.",
+  "t": 156.25,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_neco",
+  "name": "느고",
+  "ref": "왕하 23:29–35",
+  "desc": "므깃도에서 요시야와 맞섰으며 뒤에 유다 왕을 교체한 이집트 왕입니다.",
+  "t": 156.41,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_nebuchadnezzar",
+  "name": "느부갓네살",
+  "ref": "왕하 25:1–10",
+  "desc": "예루살렘을 포위하고 함락한 바벨론 왕입니다.",
+  "t": 156.63,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_nebuzaradan",
+  "name": "느부사라단",
+  "ref": "왕하 25:8–12",
+  "desc": "바벨론의 시위대장으로 예루살렘 성전과 왕궁에 불을 놓았습니다.",
+  "t": 156.86,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_gedaliah",
+  "name": "그달리야",
+  "ref": "왕하 25:22–25",
+  "desc": "바벨론 왕이 유다에 남은 사람들을 맡긴 총독입니다.",
+  "t": 157.13,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_ezekiel",
+  "name": "에스겔",
+  "ref": "겔 1:1–3 · 37:1–14",
+  "desc": "포로들 가운데서 부름받아 마른 뼈가 살아나는 환상을 보았습니다.",
+  "t": 157.43,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_daniel",
+  "name": "다니엘",
+  "ref": "단 1:6–9 · 6:10–23",
+  "desc": "바벨론에 끌려갔으며 사자 굴에 던져질 위험에도 기도를 계속했습니다.",
+  "t": 157.68,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_hananiah",
+  "name": "하나냐(사드락)",
+  "ref": "단 1:6–7 · 3:16–27",
+  "desc": "금 신상에 절하지 않아 풀무불에 던져졌으나 살아남았습니다.",
+  "t": 157.88,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_mishael",
+  "name": "미사엘(메삭)",
+  "ref": "단 1:6–7 · 3:16–27",
+  "desc": "두 친구와 함께 왕의 금 신상에 절하기를 거절했습니다.",
+  "t": 158.04,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_azariah",
+  "name": "아사랴(아벳느고)",
+  "ref": "단 1:6–7 · 3:16–27",
+  "desc": "풀무불에서 두 친구와 함께 무사히 나왔습니다.",
+  "t": 158.22,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_belshazzar",
+  "name": "벨사살",
+  "ref": "단 5:1–6,25–30",
+  "desc": "잔치 중 벽에 글자가 나타나자 다니엘에게 해석을 맡겼습니다.",
+  "t": 158.58,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_darius_m",
+  "name": "다리오(메대)",
+  "ref": "단 5:31 · 6:14–23",
+  "desc": "다니엘이 사자 굴에 던져진 이튿날 그를 찾아갔습니다.",
+  "t": 158.93,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_joel",
+  "name": "요엘(선지자)",
+  "ref": "욜 1:1–4 · 2:28–29",
+  "desc": "활동 시기는 불확실하며 모든 사람에게 하나님의 영이 임할 것을 전했습니다.",
+  "t": 159.36,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_obadiah",
+  "name": "오바댜(선지자)",
+  "ref": "옵 1:1–14",
+  "desc": "연대가 확실하지 않으며 형제의 재난을 기뻐한 에돔을 책망했습니다.",
+  "t": 159.76,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_ahikam",
+  "name": "아히감",
+  "ref": "렘 26:24",
+  "desc": "예레미야가 백성의 손에 넘겨지지 않도록 보호했습니다.",
+  "t": 160.14,
+  "parent": "ot_shaphan",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_ebed",
+  "name": "에벳멜렉",
+  "ref": "렘 38:7–13",
+  "desc": "진흙 구덩이에 빠진 예레미야를 밧줄로 끌어 올린 구스 사람입니다.",
+  "t": 160.52,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jehoahaz_j",
+  "name": "여호아하스(남유다)",
+  "ref": "왕하 23:30–34",
+  "desc": "요시야의 뒤를 이어 석 달간 다스리다가 이집트로 끌려갔습니다.",
+  "t": 161.09,
+  "parent": "josiah",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_jehoiakim",
+  "name": "여호야김",
+  "ref": "왕하 23:34–36 · 렘 36:22–23",
+  "desc": "엘리아김에서 이름이 바뀐 왕으로 예레미야의 두루마리를 불태웠습니다.",
+  "t": 161.34,
+  "parent": "josiah",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_zedekiah",
+  "name": "시드기야",
+  "ref": "왕하 24:17–20 · 대상 3:15",
+  "desc": "바벨론 왕이 맛다니야를 개명해 세운 남유다의 마지막 왕입니다.",
+  "t": 161.67,
+  "parent": "josiah",
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_baruch",
+  "name": "바룩",
+  "ref": "렘 36:4–10",
+  "desc": "예레미야가 불러 준 말씀을 두루마리에 기록하고 백성에게 읽어 주었습니다.",
+  "t": 161.98,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_evil",
+  "name": "에윌므로닥",
+  "ref": "왕하 25:27–30",
+  "desc": "포로로 잡혀 온 여호야긴을 감옥에서 풀어 준 바벨론 왕입니다.",
+  "t": 162.48,
+  "parent": null,
+  "group": "witness",
+  "act": 8
+ },
+ {
+  "id": "ot_cyrus",
+  "name": "고레스",
+  "ref": "스 1:1–4",
+  "desc": "포로들이 예루살렘으로 돌아가 성전을 짓도록 허락한 바사 왕입니다.",
+  "t": 163.03,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_sheshbazzar",
+  "name": "세스바살",
+  "ref": "스 1:7–11",
+  "desc": "고레스가 돌려준 성전 기구들을 예루살렘으로 옮겼습니다.",
+  "t": 163.44,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_jeshua",
+  "name": "예수아(대제사장)",
+  "ref": "스 3:2 · 학 1:1",
+  "desc": "여호수아라고도 불리며 스룹바벨과 함께 제단을 다시 세웠습니다.",
+  "t": 163.76,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_haggai",
+  "name": "학개",
+  "ref": "학 1:1–8",
+  "desc": "귀환한 백성에게 성전 재건을 다시 시작하라고 촉구했습니다.",
+  "t": 164.37,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_zechariah",
+  "name": "스가랴(선지자)",
+  "ref": "슥 1:1–4 · 스 5:1–2",
+  "desc": "학개와 함께 성전을 다시 짓는 이들을 격려했습니다.",
+  "t": 164.73,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_darius_p",
+  "name": "다리오(바사)",
+  "ref": "스 6:1–12",
+  "desc": "고레스의 조서를 확인하고 예루살렘 성전 공사를 지원했습니다.",
+  "t": 165.25,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_ahasuerus",
+  "name": "아하수에로",
+  "ref": "에 1:1–3 · 2:17",
+  "desc": "수산 궁에서 다스리며 에스더를 왕후로 세운 왕입니다.",
+  "t": 165.94,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_vashti",
+  "name": "와스디",
+  "ref": "에 1:10–19",
+  "desc": "왕의 잔치에 나오라는 명령을 거절하여 왕후의 자리를 잃었습니다.",
+  "t": 166.24,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_mordecai",
+  "name": "모르드개",
+  "ref": "에 2:5–11",
+  "desc": "부모를 잃은 사촌 에스더를 딸처럼 길렀습니다.",
+  "t": 166.54,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_esther",
+  "name": "에스더",
+  "ref": "에 2:7,17 · 4:13–16",
+  "desc": "하닷사라고도 불리며 유다 민족을 위해 목숨을 걸고 왕에게 나아갔습니다.",
+  "t": 166.88,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_haman",
+  "name": "하만",
+  "ref": "에 3:5–13",
+  "desc": "모르드개에게 분노하여 유다 민족을 멸하는 일을 꾸몄습니다.",
+  "t": 167.23,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_artaxerxes",
+  "name": "아닥사스다",
+  "ref": "스 7:11–13 · 느 2:1–8",
+  "desc": "에스라와 느헤미야의 예루살렘 행을 허락한 바사 왕입니다.",
+  "t": 167.86,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_ezra",
+  "name": "에스라",
+  "ref": "스 7:6–10",
+  "desc": "율법을 연구하고 실천하며 백성에게 가르치기로 결심한 제사장입니다.",
+  "t": 168.46,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_hanani",
+  "name": "하나니",
+  "ref": "느 1:1–3 · 7:2",
+  "desc": "예루살렘의 성벽이 무너진 소식을 느헤미야에게 전했습니다.",
+  "t": 169.15,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_nehemiah",
+  "name": "느헤미야",
+  "ref": "느 2:1–8,17–18",
+  "desc": "왕의 술 관원으로 일하다 예루살렘에 와서 성벽 재건을 이끌었습니다.",
+  "t": 169.95,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_eliashib",
+  "name": "엘리아십",
+  "ref": "느 3:1",
+  "desc": "동료 제사장들과 함께 양문을 다시 세운 대제사장입니다.",
+  "t": 170.54,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_sanballat",
+  "name": "산발랏",
+  "ref": "느 2:19 · 4:1–3",
+  "desc": "성벽을 다시 쌓는 유다 사람들을 조롱하며 공사를 방해했습니다.",
+  "t": 171.08,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_tobiah",
+  "name": "도비야",
+  "ref": "느 4:3,7–8",
+  "desc": "산발랏과 함께 성벽 재건을 방해한 암몬 사람입니다.",
+  "t": 171.48,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_geshem",
+  "name": "게셈",
+  "ref": "느 2:19 · 6:1–2",
+  "desc": "산발랏과 함께 느헤미야를 오노 평지로 불러내려 한 아라비아 사람입니다.",
+  "t": 171.95,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_malachi",
+  "name": "말라기",
+  "ref": "말 1:1,6–10 · 4:5–6",
+  "desc": "제사장들의 그릇된 예배를 책망하고 엘리야가 올 것을 전했습니다.",
+  "t": 172.6,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_job",
+  "name": "욥",
+  "ref": "욥 1:1–5 · 42:1–6",
+  "desc": "시대가 특정되지 않은 우스 땅의 사람으로 고난 가운데 하나님께 물었습니다.",
+  "t": 173.45,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_eliphaz",
+  "name": "엘리바스(데만)",
+  "ref": "욥 2:11 · 4:1–8",
+  "desc": "시대 미상인 욥의 친구로 고난의 원인을 죄에서 찾았습니다.",
+  "t": 174.13,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_bildad",
+  "name": "빌닷",
+  "ref": "욥 2:11 · 8:1–7",
+  "desc": "시대 미상인 욥의 친구로 하나님의 공의를 강조했습니다.",
+  "t": 174.87,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_zophar",
+  "name": "소발",
+  "ref": "욥 2:11 · 11:1–6",
+  "desc": "시대 미상인 욥의 친구로 욥의 말을 반박했습니다.",
+  "t": 175.46,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "ot_elihu",
+  "name": "엘리후",
+  "ref": "욥 32:1–6",
+  "desc": "시대 미상인 욥기의 인물로 세 친구의 말이 끝난 뒤 의견을 밝혔습니다.",
+  "t": 176.12,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "nt_zechariah",
+  "name": "사가랴",
+  "ref": "눅 1:5–23",
+  "desc": "제사장으로 성전에서 아들을 주시겠다는 소식을 들었습니다.",
+  "t": 178,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "nt_elizabeth",
+  "name": "엘리사벳",
+  "ref": "눅 1:24–25,39–45",
+  "desc": "사가랴의 아내이자 마리아의 친족으로, 마리아가 찾아왔을 때 그를 축복했습니다.",
+  "t": 178.25,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "nt_baptist",
+  "name": "침례 요한",
+  "ref": "눅 1:57–66 · 요 1:29–34",
+  "desc": "사가랴와 엘리사벳의 아들로 요단강에서 침례를 베풀며 예수님을 증언했습니다.",
+  "t": 178.55,
+  "parent": "nt_zechariah",
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "nt_augustus",
+  "name": "아구스도",
+  "ref": "눅 2:1–5",
+  "desc": "온 천하에 호적 등록을 명한 로마 황제입니다.",
+  "t": 179.85,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "nt_quirinius",
+  "name": "구레뇨",
+  "ref": "눅 2:2",
+  "desc": "누가가 호적 등록을 설명하면서 언급한 수리아 총독입니다.",
+  "t": 180.25,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "nt_herod",
+  "name": "헤롯 대왕",
+  "ref": "마 2:1–8,16–19",
+  "desc": "동방에서 온 박사들에게서 아기 왕의 소식을 듣고 베들레헴 일대의 어린아이들을 죽이게 했습니다.",
+  "t": 180.7,
+  "parent": null,
+  "group": "witness",
+  "act": 9
+ },
+ {
+  "id": "nt_simeon",
+  "name": "성전의 시므온",
+  "ref": "눅 2:25–35",
+  "desc": "이스라엘의 위로를 기다리다가 성전에서 아기 예수님을 안고 하나님을 찬송했습니다.",
+  "t": 182.8,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_anna",
+  "name": "안나",
+  "ref": "눅 2:36–38",
+  "desc": "성전에서 기도하며 지내던 선지자로 예루살렘의 구속을 기다리던 이들에게 아기 이야기를 전했습니다.",
+  "t": 183.3,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_archelaus",
+  "name": "아켈라오",
+  "ref": "마 2:22–23",
+  "desc": "헤롯의 뒤를 이어 유대를 다스렸고 요셉은 그 소식을 듣고 갈릴리로 향했습니다.",
+  "t": 185.4,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_tiberius",
+  "name": "디베료",
+  "ref": "눅 3:1–3",
+  "desc": "누가는 이 황제의 통치 제십오년에 하나님의 말씀이 요한에게 임했다고 기록합니다.",
+  "t": 187.7,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_antipas",
+  "name": "헤롯 안디바",
+  "ref": "눅 3:1,19–20 · 23:6–11",
+  "desc": "갈릴리 분봉 왕으로 요한을 가두었고 훗날 예수님을 심문했습니다.",
+  "t": 188.1,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_philipt",
+  "name": "빌립 분봉왕",
+  "ref": "눅 3:1",
+  "desc": "갈릴리 분봉 왕 헤롯의 동생으로 이두래와 드라고닛 지방을 다스렸습니다.",
+  "t": 188.35,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_lysanias",
+  "name": "루사니아",
+  "ref": "눅 3:1",
+  "desc": "요한이 사역을 시작할 무렵 아빌레네를 다스리던 분봉 왕입니다.",
+  "t": 188.55,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_andrew",
+  "name": "안드레",
+  "ref": "요 1:35–42",
+  "desc": "요한의 증언을 듣고 예수님을 따라간 뒤 자기 형제 시몬을 데려왔습니다.",
+  "t": 189.7,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_peter",
+  "name": "시몬 베드로",
+  "ref": "요 1:40–42 · 21:15–19",
+  "desc": "예수님이 게바라 부르신 제자로 부활하신 주님께 양을 돌보라는 부탁을 받았습니다.",
+  "t": 190.1,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_philip",
+  "name": "빌립",
+  "ref": "요 1:43–46",
+  "desc": "예수님의 부르심을 받고 나다나엘에게 자신이 만난 분을 소개했습니다.",
+  "t": 190.6,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_nathanael",
+  "name": "나다나엘",
+  "ref": "요 1:45–51",
+  "desc": "빌립의 권유로 예수님을 만나 무화과나무 아래 있던 자신을 보셨다는 말씀을 들었습니다.",
+  "t": 191,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_zebedee",
+  "name": "세베대",
+  "ref": "막 1:19–20",
+  "desc": "갈릴리 바닷가에서 아들 야고보와 요한이 부르심을 받을 때 배에 있었습니다.",
+  "t": 191.4,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_james",
+  "name": "야고보 사도",
+  "ref": "막 1:19–20 · 행 12:1–2",
+  "desc": "세베대의 아들이자 요한의 형제로 헤롯 왕에게 죽임을 당했습니다.",
+  "t": 191.8,
+  "parent": "nt_zebedee",
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_john",
+  "name": "요한 사도",
+  "ref": "막 1:19–20 · 행 3:1–10",
+  "desc": "세베대의 아들로 부르심을 받았고 베드로와 함께 성전 미문에서 걷지 못하던 사람을 만났습니다.",
+  "t": 192.2,
+  "parent": "nt_zebedee",
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_matthew",
+  "name": "마태",
+  "ref": "마 9:9–13 · 10:3",
+  "desc": "세관에 앉아 있다가 예수님의 부르심을 듣고 일어나 따랐습니다.",
+  "t": 192.65,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_thomas",
+  "name": "도마",
+  "ref": "요 11:16 · 20:24–29",
+  "desc": "디두모라고도 불렸으며 부활하신 예수님을 직접 뵙고 믿음을 고백했습니다.",
+  "t": 193,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_bartholomew",
+  "name": "바돌로매",
+  "ref": "마 10:2–4",
+  "desc": "예수님이 보내신 열두 사도 가운데 한 명입니다.",
+  "t": 193.3,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_jamesa",
+  "name": "알패오의 아들 야고보",
+  "ref": "마 10:2–4",
+  "desc": "열두 사도 명단에서 세베대의 아들 야고보와 구분됩니다.",
+  "t": 193.6,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_thaddaeus",
+  "name": "다대오",
+  "ref": "마 10:3",
+  "desc": "마태가 기록한 열두 사도의 명단에 실린 제자입니다.",
+  "t": 193.9,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_simon",
+  "name": "시몬 셀롯",
+  "ref": "눅 6:15 · 행 1:13",
+  "desc": "열두 사도 가운데 열심당원이라는 별칭으로 구별되는 시몬입니다.",
+  "t": 194.2,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_judas",
+  "name": "가룟 유다",
+  "ref": "마 10:4 · 26:14–16",
+  "desc": "열두 제자 중 하나로 대제사장들에게 예수님을 넘겨줄 기회를 찾았습니다.",
+  "t": 194.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_nicodemus",
+  "name": "니고데모",
+  "ref": "요 3:1–10 · 19:39–40",
+  "desc": "밤에 찾아와 거듭남에 관해 물었고 예수님이 돌아가신 뒤 장례를 도왔습니다.",
+  "t": 194.85,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_samaritan",
+  "name": "사마리아 여인",
+  "ref": "요 4:7–30,39",
+  "desc": "야곱의 우물에서 예수님과 대화한 뒤 마을 사람들에게 자신이 만난 분을 알렸습니다.",
+  "t": 195.4,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_official",
+  "name": "왕의 신하",
+  "ref": "요 4:46–53",
+  "desc": "아들을 살려 달라고 청하고 예수님의 말씀을 믿고 돌아갔습니다.",
+  "t": 196.15,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_boy",
+  "name": "왕의 신하의 아들",
+  "ref": "요 4:46–53",
+  "desc": "가버나움에서 앓던 중 예수님이 아버지에게 아들이 살겠다고 말씀하신 그 시각에 열이 내렸습니다.",
+  "t": 196.55,
+  "parent": "nt_official",
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_motherinlaw",
+  "name": "베드로의 장모",
+  "ref": "막 1:29–31",
+  "desc": "열병으로 누워 있다가 예수님이 손을 잡아 일으키시자 일어나 섬겼습니다.",
+  "t": 197.1,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_paralytic",
+  "name": "지붕으로 내려온 중풍병자",
+  "ref": "막 2:1–12",
+  "desc": "네 사람이 지붕을 뜯고 달아 내리자 예수님이 죄 사함을 선포하시고 일으키셨습니다.",
+  "t": 197.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_magdalene",
+  "name": "막달라 마리아",
+  "ref": "눅 8:2 · 요 20:11–18",
+  "desc": "일곱 귀신이 나간 뒤 예수님을 따랐고 부활하신 주님을 만나 제자들에게 알렸습니다.",
+  "t": 198,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_joanna",
+  "name": "요안나",
+  "ref": "눅 8:3 · 24:10",
+  "desc": "헤롯의 청지기 구사의 아내로 예수님의 일행을 돕고 빈 무덤 소식을 전했습니다.",
+  "t": 198.28,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_susanna",
+  "name": "수산나",
+  "ref": "눅 8:3",
+  "desc": "여러 여인과 함께 자신의 소유로 예수님의 일행을 섬겼습니다.",
+  "t": 198.57,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_brotherjames",
+  "name": "주의 형제 야고보",
+  "ref": "마 13:55 · 갈 1:19",
+  "desc": "바울이 예루살렘에서 만났다고 밝힌 주님의 형제입니다.",
+  "t": 199.35,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_brotherjoseph",
+  "name": "예수님의 형제 요셉",
+  "ref": "마 13:55",
+  "desc": "나사렛 사람들이 예수님의 가족을 이야기하며 언급한 형제입니다.",
+  "t": 199.64,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_brothersimon",
+  "name": "예수님의 형제 시몬",
+  "ref": "마 13:55",
+  "desc": "나사렛에서 예수님의 형제들 가운데 한 사람으로 언급됩니다.",
+  "t": 199.88,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_brotherjudas",
+  "name": "예수님의 형제 유다",
+  "ref": "마 13:55",
+  "desc": "나사렛 사람들이 기억하던 예수님의 형제로 가룟 유다와 구별됩니다.",
+  "t": 200.15,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_gerasene",
+  "name": "거라사의 남자",
+  "ref": "막 5:1–20",
+  "desc": "무덤 사이에서 살다가 예수님이 귀신을 내쫓으신 뒤 고향으로 돌아가 자신에게 일어난 일을 알렸습니다.",
+  "t": 201.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_centurion",
+  "name": "가버나움의 백부장",
+  "ref": "마 8:5–13",
+  "desc": "하인을 위해 찾아와 예수님이 말씀만 하셔도 나을 것이라 믿었습니다.",
+  "t": 203.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_widow",
+  "name": "나인의 과부",
+  "ref": "눅 7:11–16",
+  "desc": "외아들의 장례를 치르러 가던 중 예수님이 아들을 살려 돌려주셨습니다.",
+  "t": 205,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_simonp",
+  "name": "바리새인 시몬",
+  "ref": "눅 7:36–50",
+  "desc": "예수님을 식사에 초대했다가 빚을 탕감받은 두 사람의 이야기를 들었습니다.",
+  "t": 206.1,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_woman",
+  "name": "죄를 용서받은 여인",
+  "ref": "눅 7:37–50",
+  "desc": "시몬의 집에서 눈물로 예수님의 발을 적시고 향유를 부었습니다.",
+  "t": 206.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_jairus",
+  "name": "야이로",
+  "ref": "막 5:22–24,35–43",
+  "desc": "회당장으로 죽어 가는 딸을 살려 달라고 예수님께 간청했습니다.",
+  "t": 207.95,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_herodias",
+  "name": "헤로디아",
+  "ref": "막 6:17–28",
+  "desc": "자신의 결혼을 지적한 요한에게 원한을 품고 딸을 통해 그의 죽음을 요구했습니다.",
+  "t": 209.3,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_hdaughter",
+  "name": "헤로디아의 딸",
+  "ref": "막 6:21–28",
+  "desc": "헤롯의 생일 잔치에서 춤을 춘 뒤 어머니가 일러 준 대로 요한의 머리를 요구했습니다.",
+  "t": 209.65,
+  "parent": "nt_herodias",
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_loaves",
+  "name": "보리떡을 가진 아이",
+  "ref": "요 6:8–13",
+  "desc": "떡 다섯 개와 물고기 두 마리를 가진 아이로 안드레가 예수님께 소개했습니다.",
+  "t": 210.1,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_canaan",
+  "name": "가나안 여인",
+  "ref": "마 15:21–28",
+  "desc": "귀신 들린 딸을 위해 거듭 간청해 예수님께 큰 믿음을 인정받았습니다.",
+  "t": 211.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_bethsaida",
+  "name": "벳새다의 맹인",
+  "ref": "막 8:22–26",
+  "desc": "예수님이 마을 밖으로 데리고 나가 두 차례 손을 얹으시자 분명하게 보게 됐습니다.",
+  "t": 212.65,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_epileptic",
+  "name": "아이의 아버지",
+  "ref": "막 9:17–27",
+  "desc": "아들을 위해 간청하며 자신의 부족한 믿음을 도와 달라고 구했습니다.",
+  "t": 214.1,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_child",
+  "name": "귀신 들린 아이",
+  "ref": "막 9:17–27",
+  "desc": "어린 시절부터 고통받다가 예수님이 귀신을 내쫓고 손을 잡아 일으키셨습니다.",
+  "t": 214.5,
+  "parent": "nt_epileptic",
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_leperthanks",
+  "name": "돌아와 감사한 사마리아인",
+  "ref": "눅 17:11–19",
+  "desc": "나병이 깨끗해진 열 사람 중 돌아와 예수님께 감사한 한 사람입니다.",
+  "t": 215.65,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_young",
+  "name": "부자 청년",
+  "ref": "마 19:16–22",
+  "desc": "영생을 얻는 길을 묻고 가진 것을 나누고 따르라는 말씀을 듣자 근심하며 떠났습니다.",
+  "t": 216.2,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_zacchaeus",
+  "name": "삭개오",
+  "ref": "눅 19:1–10",
+  "desc": "여리고의 세리장으로 예수님을 보려고 돌무화과나무에 올라갔다가 주님을 집에 모셨습니다.",
+  "t": 217.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_martha",
+  "name": "마르다",
+  "ref": "눅 10:38–42 · 요 11:20–27",
+  "desc": "나사로의 누이로 그가 죽은 뒤 예수님을 맞이하며 부활에 관한 말씀을 들었습니다.",
+  "t": 219.9,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_maryb",
+  "name": "베다니의 마리아",
+  "ref": "요 11:1–3,32 · 12:1–8",
+  "desc": "나사로의 누이이자 마르다의 자매로 예수님의 발에 향유를 붓고 머리털로 닦았습니다.",
+  "t": 222.4,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_caiaphas",
+  "name": "가야바",
+  "ref": "요 11:47–53",
+  "desc": "그해 대제사장으로 한 사람이 백성을 대신해 죽는 편이 낫다고 말했습니다.",
+  "t": 227.5,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_simonl",
+  "name": "나병환자 시몬",
+  "ref": "막 14:3–9",
+  "desc": "베다니에 있는 그의 집에서 한 여인이 예수님의 머리에 향유를 부었습니다.",
+  "t": 227.95,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_poor",
+  "name": "두 렙돈을 드린 과부",
+  "ref": "막 12:41–44",
+  "desc": "가난한 과부로 생활비 전부인 두 렙돈을 헌금함에 넣었습니다.",
+  "t": 228.4,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_malchus",
+  "name": "말고",
+  "ref": "요 18:10–11",
+  "desc": "예수님이 붙잡히시던 밤 베드로의 칼에 오른쪽 귀를 다친 대제사장의 종입니다.",
+  "t": 229.3,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_annas",
+  "name": "안나스",
+  "ref": "요 18:12–14,19–24",
+  "desc": "가야바의 장인으로 체포된 예수님이 먼저 끌려간 곳의 주인이었습니다.",
+  "t": 229.9,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_pilate",
+  "name": "본디오 빌라도",
+  "ref": "눅 23:13–25",
+  "desc": "예수님을 심문한 뒤 군중의 요구대로 십자가에 넘긴 로마 총독입니다.",
+  "t": 230.35,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_pwife",
+  "name": "빌라도의 아내",
+  "ref": "마 27:19",
+  "desc": "꿈으로 괴로움을 겪었다며 재판 중인 남편에게 사람을 보내 경고했습니다.",
+  "t": 230.75,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_barabbas",
+  "name": "바라바",
+  "ref": "막 15:6–15",
+  "desc": "폭동 중 살인한 사람들과 함께 갇혀 있다가 군중의 요구로 풀려났습니다.",
+  "t": 231.15,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_simonc",
+  "name": "구레네 시몬",
+  "ref": "막 15:21",
+  "desc": "들에서 돌아오다가 예수님의 십자가를 대신 지고 갔습니다.",
+  "t": 231.65,
+  "parent": null,
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_alexander",
+  "name": "구레네 시몬의 아들 알렉산더",
+  "ref": "막 15:21",
+  "desc": "마가는 십자가를 진 구레네 시몬을 소개하면서 그의 아들로 언급합니다.",
+  "t": 232,
+  "parent": "nt_simonc",
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_rufus",
+  "name": "구레네 시몬의 아들 루포",
+  "ref": "막 15:21",
+  "desc": "마가는 구레네 시몬이 알렉산더와 루포의 아버지라고 기록했습니다.",
+  "t": 232.3,
+  "parent": "nt_simonc",
+  "group": "witness",
+  "act": 10
+ },
+ {
+  "id": "nt_criminal",
+  "name": "회개한 죄수",
+  "ref": "눅 23:39–43",
+  "desc": "예수님 곁에서 십자가에 달려 자신을 기억해 달라고 간청했습니다.",
+  "t": 233.6,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_criminal2",
+  "name": "다른 죄수",
+  "ref": "눅 23:39–40",
+  "desc": "함께 십자가에 달린 채 예수님을 조롱하다가 다른 죄수에게 꾸지람을 들었습니다.",
+  "t": 235.4,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_guard",
+  "name": "십자가 곁의 백부장",
+  "ref": "막 15:39",
+  "desc": "예수님이 숨지시는 모습을 보고 하나님의 아들이셨다고 고백했습니다.",
+  "t": 237.6,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_salome",
+  "name": "살로메",
+  "ref": "막 15:40–41 · 16:1",
+  "desc": "십자가를 멀리서 지켜보았고 안식일이 지나 예수님께 바를 향품을 샀습니다.",
+  "t": 238.6,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_maryj",
+  "name": "야고보와 요세의 어머니 마리아",
+  "ref": "막 15:40,47",
+  "desc": "작은 야고보와 요세의 어머니로 예수님을 장사한 곳을 지켜보았습니다.",
+  "t": 239.1,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_josepha",
+  "name": "아리마대 요셉",
+  "ref": "요 19:38–42",
+  "desc": "빌라도에게 예수님의 시신을 요청해 니고데모와 함께 장례를 치렀습니다.",
+  "t": 239.9,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_cleopas",
+  "name": "글로바",
+  "ref": "눅 24:13–35",
+  "desc": "엠마오로 걸어가던 두 사람 가운데 하나로 부활하신 예수님과 길에서 대화했습니다.",
+  "t": 245,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_companion",
+  "name": "엠마오 길의 동행자",
+  "ref": "눅 24:13–35",
+  "desc": "글로바와 함께 길을 걷다가 떡을 떼시는 부활의 주님을 알아보았습니다.",
+  "t": 247,
+  "parent": null,
+  "group": "witness",
+  "act": 11
+ },
+ {
+  "id": "nt_josephb",
+  "name": "바사바 요셉",
+  "ref": "행 1:21–26",
+  "desc": "유스도라고도 불렸으며 가룟 유다의 빈자리를 채울 두 후보 중 한 명이었습니다.",
+  "t": 258.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_matthias",
+  "name": "맛디아",
+  "ref": "행 1:23–26",
+  "desc": "제비를 뽑아 열한 사도와 함께 사도의 직무를 맡았습니다.",
+  "t": 258.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_beautiful",
+  "name": "미문에서 구걸하던 사람",
+  "ref": "행 3:1–10",
+  "desc": "태어날 때부터 걷지 못했으나 베드로의 손을 잡고 일어나 성전에서 하나님을 찬송했습니다.",
+  "t": 258.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_barnabas",
+  "name": "바나바",
+  "ref": "행 4:36–37 · 9:26–27",
+  "desc": "본명은 요셉으로 두려워하는 제자들에게 사울을 소개하고 그가 겪은 일을 전했습니다.",
+  "t": 258.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_ananiash",
+  "name": "예루살렘의 아나니아",
+  "ref": "행 5:1–6",
+  "desc": "아내와 함께 땅을 판 값의 일부를 감추고 사도들 앞에서 거짓말했습니다.",
+  "t": 259.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_sapphira",
+  "name": "삽비라",
+  "ref": "행 5:7–10",
+  "desc": "남편 아나니아와 함께 땅값을 속이고 베드로의 질문에 거짓으로 답했습니다.",
+  "t": 259.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_gamaliel",
+  "name": "가말리엘",
+  "ref": "행 5:34–39 · 22:3",
+  "desc": "바울이 가르침을 받은 율법 교사로 공회에서 사도들을 죽이지 말라고 권했습니다.",
+  "t": 259.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_stephen",
+  "name": "스데반",
+  "ref": "행 6:5–10 · 7:54–60",
+  "desc": "일곱 사람 중 하나로 공회에서 증언하고 돌에 맞으면서 자신을 치는 이들을 위해 기도했습니다.",
+  "t": 259.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_philipe",
+  "name": "전도자 빌립",
+  "ref": "행 6:5 · 8:26–40 · 21:8",
+  "desc": "예루살렘에서 뽑힌 일곱 사람 가운데 하나로 에디오피아 관리에게 예수님을 전했습니다.",
+  "t": 260.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_prochorus",
+  "name": "브로고로",
+  "ref": "행 6:3–6",
+  "desc": "예루살렘에서 음식을 나누는 일을 맡도록 뽑힌 일곱 사람 가운데 하나입니다.",
+  "t": 260.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_nicanor",
+  "name": "니가노르",
+  "ref": "행 6:3–6",
+  "desc": "사도들이 기도하고 안수하여 공동체의 구제 사역을 맡겼습니다.",
+  "t": 260.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_timon",
+  "name": "디몬",
+  "ref": "행 6:3–6",
+  "desc": "예루살렘의 제자들이 과부들을 돌보는 일을 위해 뽑은 일곱 사람 가운데 하나입니다.",
+  "t": 260.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_parmenas",
+  "name": "바메나",
+  "ref": "행 6:3–6",
+  "desc": "매일 음식을 나누는 일을 맡도록 공동체가 추천했습니다.",
+  "t": 261,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_nicolas",
+  "name": "니골라",
+  "ref": "행 6:3–6",
+  "desc": "유대교에 입교했던 안디옥 출신으로 일곱 사람 중 하나로 뽑혔습니다.",
+  "t": 261.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_paul",
+  "name": "바울",
+  "ref": "행 7:58 · 9:1–22 · 13:9",
+  "desc": "사울이라고도 불린 인물로 다메섹 길에서 예수님을 만난 뒤 여러 민족에게 복음을 전했습니다.",
+  "t": 261.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_simonm",
+  "name": "마술사 시몬",
+  "ref": "행 8:9–24",
+  "desc": "사마리아에서 마술을 행하던 사람으로 돈을 주고 성령의 능력을 얻으려다 책망을 받았습니다.",
+  "t": 261.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_ethiopian",
+  "name": "에디오피아 관리",
+  "ref": "행 8:26–39",
+  "desc": "여왕의 국고를 맡은 관리로 이사야서를 읽다가 빌립에게 복음을 듣고 침례를 받았습니다.",
+  "t": 262,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_ananiad",
+  "name": "다메섹의 아나니아",
+  "ref": "행 9:10–19",
+  "desc": "주님의 말씀을 따라 사울을 찾아가 그에게 손을 얹었습니다.",
+  "t": 262.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_judasd",
+  "name": "다메섹의 유다",
+  "ref": "행 9:11",
+  "desc": "사울이 머물며 기도하던 직가 거리의 집주인입니다.",
+  "t": 262.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_aeneas",
+  "name": "애니아",
+  "ref": "행 9:32–35",
+  "desc": "룻다에서 중풍으로 여덟 해 동안 누워 있다가 나은 사람입니다.",
+  "t": 262.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_tabitha",
+  "name": "다비다",
+  "ref": "행 9:36–42",
+  "desc": "도르가라고도 불린 욥바의 여제자로 과부들을 위해 옷을 지었고 베드로가 기도한 뒤 살아났습니다.",
+  "t": 263,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_tanner",
+  "name": "무두장이 시몬",
+  "ref": "행 9:43 · 10:5–6",
+  "desc": "욥바 바닷가에 살았으며 베드로가 그의 집에 머물렀습니다.",
+  "t": 263.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_cornelius",
+  "name": "고넬료",
+  "ref": "행 10:1–48",
+  "desc": "가이사랴의 백부장으로 친척과 친구들을 모아 베드로가 전한 말씀을 들었습니다.",
+  "t": 263.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_agabus",
+  "name": "아가보",
+  "ref": "행 11:27–30 · 21:10–11",
+  "desc": "큰 흉년을 예고했고 훗날 바울이 예루살렘에서 결박될 일을 알린 선지자입니다.",
+  "t": 263.7,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_agrippai",
+  "name": "헤롯 아그립바 1세",
+  "ref": "행 12:1–4,20–23",
+  "desc": "야고보를 죽이고 베드로를 옥에 가두게 한 왕입니다.",
+  "t": 264,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_marymark",
+  "name": "마가의 어머니 마리아",
+  "ref": "행 12:12",
+  "desc": "풀려난 베드로가 찾아간 집의 주인으로 그곳에 많은 사람이 모여 기도하고 있었습니다.",
+  "t": 264.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_mark",
+  "name": "마가 요한",
+  "ref": "행 12:12,25 · 15:37–39",
+  "desc": "바나바와 바울을 도왔고 두 사람이 갈라선 뒤 바나바와 함께 구브로로 갔습니다.",
+  "t": 264.5,
+  "parent": "nt_marymark",
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_rhoda",
+  "name": "로데",
+  "ref": "행 12:13–16",
+  "desc": "문밖에서 베드로의 목소리를 듣고 너무 기뻐 문도 열지 않은 채 안으로 달려가 소식을 전했습니다.",
+  "t": 264.7,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_blastus",
+  "name": "블라스도",
+  "ref": "행 12:20",
+  "desc": "두로와 시돈 사람들이 헤롯 왕과 화해하려고 먼저 설득한 왕의 침소 담당자입니다.",
+  "t": 265,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_simeonb",
+  "name": "니게르 시므온",
+  "ref": "행 13:1",
+  "desc": "안디옥 교회의 선지자들과 교사들 가운데 니게르라는 별칭으로 소개됩니다.",
+  "t": 265.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_lucius",
+  "name": "구레네의 루기오",
+  "ref": "행 13:1",
+  "desc": "안디옥 교회의 선지자와 교사들 가운데 한 명입니다.",
+  "t": 265.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_manaen",
+  "name": "마나엔",
+  "ref": "행 13:1",
+  "desc": "헤롯 분봉 왕과 함께 자랐으며 안디옥 교회에서 섬겼습니다.",
+  "t": 265.7,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_elymas",
+  "name": "바예수",
+  "ref": "행 13:6–12",
+  "desc": "엘루마라고도 불린 마술사로 구브로에서 총독이 믿지 못하도록 방해했습니다.",
+  "t": 266,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_sergius",
+  "name": "서기오 바울",
+  "ref": "행 13:7–12",
+  "desc": "구브로 총독으로 바나바와 사울을 불러 하나님의 말씀을 들었습니다.",
+  "t": 266.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_lystra",
+  "name": "루스드라의 남자",
+  "ref": "행 14:8–10",
+  "desc": "태어날 때부터 걷지 못했지만 바울의 말을 듣고 일어나 걸었습니다.",
+  "t": 266.4,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_judasb",
+  "name": "바사바 유다",
+  "ref": "행 15:22–32",
+  "desc": "실라와 함께 예루살렘 교회의 편지를 안디옥에 전하고 형제들을 격려했습니다.",
+  "t": 266.7,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_silas",
+  "name": "실라",
+  "ref": "행 15:32,40 · 16:22–34",
+  "desc": "바울과 함께 빌립보 감옥에서 기도하고 찬송하며 간수에게 복음을 전했습니다.",
+  "t": 266.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_lois",
+  "name": "로이스",
+  "ref": "딤후 1:5",
+  "desc": "디모데의 외조모로 그의 가족에게 이어진 진실한 믿음이 먼저 그 안에 있었습니다.",
+  "t": 267.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_eunice",
+  "name": "유니게",
+  "ref": "딤후 1:5 · 행 16:1",
+  "desc": "디모데의 어머니로 바울은 그 안에 있던 진실한 믿음을 기억했습니다.",
+  "t": 267.4,
+  "parent": "nt_lois",
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_timothy",
+  "name": "디모데",
+  "ref": "행 16:1–3 · 빌 2:19–22",
+  "desc": "루스드라에서 바울의 일행에 합류해 아들이 아버지를 섬기듯 복음을 위해 함께 일했습니다.",
+  "t": 267.7,
+  "parent": "nt_eunice",
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_lydia",
+  "name": "루디아",
+  "ref": "행 16:13–15,40",
+  "desc": "두아디라 출신 자색 옷감 장수로 빌립보에서 말씀을 듣고 바울 일행을 집에 초대했습니다.",
+  "t": 267.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_slavegirl",
+  "name": "점치던 여종",
+  "ref": "행 16:16–19",
+  "desc": "빌립보에서 주인들에게 큰 이익을 주던 여종으로 바울이 예수님의 이름으로 귀신을 쫓아냈습니다.",
+  "t": 268.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_jailer",
+  "name": "빌립보 간수",
+  "ref": "행 16:25–34",
+  "desc": "지진으로 옥문이 열린 밤에 바울과 실라를 만나 가족과 함께 복음을 들었습니다.",
+  "t": 268.4,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_jason",
+  "name": "야손",
+  "ref": "행 17:5–9",
+  "desc": "데살로니가에서 바울 일행을 맞아들였다는 이유로 관리들 앞에 끌려갔습니다.",
+  "t": 268.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_dionysius",
+  "name": "디오누시오",
+  "ref": "행 17:34",
+  "desc": "아레오바고의 관리로 아덴에서 바울의 말을 듣고 믿었습니다.",
+  "t": 268.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_damaris",
+  "name": "다마리",
+  "ref": "행 17:34",
+  "desc": "아덴에서 바울이 전하는 말을 듣고 믿은 여인입니다.",
+  "t": 269.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_claudius",
+  "name": "글라우디오 황제",
+  "ref": "행 18:2",
+  "desc": "유대인들에게 로마를 떠나라고 명령해 아굴라와 브리스길라가 고린도로 오게 됐습니다.",
+  "t": 269.4,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_aquila",
+  "name": "아굴라",
+  "ref": "행 18:2–3,26",
+  "desc": "아내 브리스길라와 함께 천막을 만들며 바울과 일했고 아볼로에게 하나님의 도를 설명했습니다.",
+  "t": 269.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_priscilla",
+  "name": "브리스길라",
+  "ref": "행 18:2,18,26 · 롬 16:3–5",
+  "desc": "브리스가라고도 불리는 바울의 동역자로 남편 아굴라와 함께 아볼로를 도왔습니다.",
+  "t": 269.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_justus",
+  "name": "디도 유스도",
+  "ref": "행 18:7",
+  "desc": "고린도 회당 옆에 살던 사람으로 바울이 그의 집에 들어갔습니다.",
+  "t": 270.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_crispus",
+  "name": "그리스보",
+  "ref": "행 18:8 · 고전 1:14",
+  "desc": "고린도의 회당장으로 온 집안과 함께 주님을 믿었습니다.",
+  "t": 270.4,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_gallio",
+  "name": "갈리오",
+  "ref": "행 18:12–17",
+  "desc": "아가야 총독으로 유대인들이 바울을 고발했을 때 그 사건을 재판하기를 거절했습니다.",
+  "t": 270.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_sosthenes",
+  "name": "소스데네",
+  "ref": "행 18:17",
+  "desc": "고린도의 회당장으로 갈리오의 재판석 앞에서 매를 맞았습니다.",
+  "t": 270.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_apollos",
+  "name": "아볼로",
+  "ref": "행 18:24–28",
+  "desc": "알렉산드리아 출신으로 성경에 능통했으며 아가야에서 예수님이 그리스도이심을 증언했습니다.",
+  "t": 271.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_sceva",
+  "name": "스게와",
+  "ref": "행 19:13–16",
+  "desc": "에베소에서 귀신을 쫓아내려 했던 일곱 아들의 아버지로 불린 유대인 제사장입니다.",
+  "t": 271.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_demetrius",
+  "name": "은장색 데메드리오",
+  "ref": "행 19:23–29",
+  "desc": "아데미 신전 모형을 만들어 팔던 세공인으로 에베소에서 동업자들을 선동했습니다.",
+  "t": 271.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_aristarchus",
+  "name": "아리스다고",
+  "ref": "행 19:29 · 27:2",
+  "desc": "데살로니가 출신으로 바울과 동행했으며 로마로 향하는 배에도 함께 탔습니다.",
+  "t": 271.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_sopater",
+  "name": "소바더",
+  "ref": "행 20:4",
+  "desc": "베뢰아 출신 부로의 아들로 바울의 여행에 동행했습니다.",
+  "t": 272.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_secundus",
+  "name": "세군도",
+  "ref": "행 20:4",
+  "desc": "데살로니가에서 온 바울의 동행자입니다.",
+  "t": 272.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_gaiusd",
+  "name": "더베의 가이오",
+  "ref": "행 20:4",
+  "desc": "더베 출신으로 디모데 등과 함께 바울의 여행에 동행했습니다.",
+  "t": 272.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_tychicus",
+  "name": "두기고",
+  "ref": "행 20:4 · 골 4:7–8",
+  "desc": "아시아 출신 동역자로 골로새의 형제들에게 바울의 소식을 전하도록 보냄받았습니다.",
+  "t": 272.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_trophimus",
+  "name": "드로비모",
+  "ref": "행 21:29 · 딤후 4:20",
+  "desc": "에베소 출신으로 바울과 함께 예루살렘에 있다가 훗날 병으로 밀레도에 머물렀습니다.",
+  "t": 273.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_eutychus",
+  "name": "유두고",
+  "ref": "행 20:7–12",
+  "desc": "드로아에서 바울의 강론을 듣다가 삼층 창에서 떨어졌으나 살아난 청년입니다.",
+  "t": 273.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_mnason",
+  "name": "나손 제자",
+  "ref": "행 21:16",
+  "desc": "구브로 출신의 오랜 제자로 바울 일행이 머물기로 한 집의 주인입니다.",
+  "t": 273.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_lysias",
+  "name": "글라우디오 루시아",
+  "ref": "행 23:26–30",
+  "desc": "바울을 암살하려는 계획을 알고 그를 총독에게 호송한 천부장입니다.",
+  "t": 273.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_ananiashp",
+  "name": "대제사장 아나니아",
+  "ref": "행 23:1–5 · 24:1",
+  "desc": "공회에서 바울을 심문하고 가이사랴로 내려가 총독에게 고발했습니다.",
+  "t": 274,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_nephew",
+  "name": "바울의 조카",
+  "ref": "행 23:16–22",
+  "desc": "바울의 누이의 아들로 암살 계획을 듣고 천부장에게 알렸습니다.",
+  "t": 274.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_tertullus",
+  "name": "더둘로",
+  "ref": "행 24:1–9",
+  "desc": "대제사장과 장로들을 대리해 총독 앞에서 바울을 고발한 변호사입니다.",
+  "t": 274.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_felix",
+  "name": "벨릭스",
+  "ref": "행 24:22–27",
+  "desc": "바울의 변론을 들은 뒤 그를 가이사랴에 두 해 동안 가둔 총독입니다.",
+  "t": 274.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_drusilla",
+  "name": "드루실라",
+  "ref": "행 24:24",
+  "desc": "유대인으로 남편 벨릭스와 함께 바울이 그리스도를 믿는 도에 대해 전하는 말을 들었습니다.",
+  "t": 275,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_festus",
+  "name": "베스도",
+  "ref": "행 24:27 · 25:9–12",
+  "desc": "벨릭스의 뒤를 이은 총독으로 바울이 가이사에게 상소하자 이를 받아들였습니다.",
+  "t": 275.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_agrippa",
+  "name": "아그립바 2세",
+  "ref": "행 25:13–22 · 26:27–32",
+  "desc": "베스도를 찾아왔다가 바울이 들려준 회심과 소명의 이야기를 들은 왕입니다.",
+  "t": 275.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_bernice",
+  "name": "버니게",
+  "ref": "행 25:13,23 · 26:30",
+  "desc": "아그립바 왕과 함께 가이사랴에 와서 바울의 변론을 들었습니다.",
+  "t": 275.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_julius",
+  "name": "율리오",
+  "ref": "행 27:1–3,42–44",
+  "desc": "로마로 가는 바울을 호송한 백부장으로 배가 부서지자 죄수들을 죽이지 못하게 했습니다.",
+  "t": 276,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_publius",
+  "name": "보블리오",
+  "ref": "행 28:7–9",
+  "desc": "멜리데 섬의 지도자로 배가 부서져 상륙한 바울 일행을 사흘 동안 대접했습니다.",
+  "t": 276.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_publiusfather",
+  "name": "보블리오의 아버지",
+  "ref": "행 28:8",
+  "desc": "열병과 이질로 누워 있다가 바울이 기도하고 손을 얹자 나았습니다.",
+  "t": 276.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_phoebe",
+  "name": "뵈뵈",
+  "ref": "롬 16:1–2",
+  "desc": "겐그레아 교회를 섬기며 바울을 비롯한 많은 사람을 도왔습니다.",
+  "t": 276.7,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_epaenetus",
+  "name": "에배네도",
+  "ref": "롬 16:5",
+  "desc": "아시아에서 처음 그리스도께 돌아온 사람으로 소개됩니다.",
+  "t": 277,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_maryr",
+  "name": "로마의 마리아",
+  "ref": "롬 16:6",
+  "desc": "로마의 성도들을 위해 수고한 여인입니다.",
+  "t": 277.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_andronicus",
+  "name": "안드로니고",
+  "ref": "롬 16:7",
+  "desc": "유니아와 함께 바울보다 앞서 그리스도를 믿었고 바울과 함께 갇혔습니다.",
+  "t": 277.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_junia",
+  "name": "유니아",
+  "ref": "롬 16:7",
+  "desc": "안드로니고와 함께 바울이 문안한 친족으로 사도들에게 존중받았습니다.",
+  "t": 277.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_tert",
+  "name": "더디오",
+  "ref": "롬 16:22",
+  "desc": "로마서를 받아 적으면서 자신도 수신인들에게 안부를 전했습니다.",
+  "t": 278.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_erastus",
+  "name": "에라스도",
+  "ref": "롬 16:23",
+  "desc": "로마서 끝에서 문안한 도시의 재무관입니다.",
+  "t": 278.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_chloe",
+  "name": "글로에",
+  "ref": "고전 1:11",
+  "desc": "그의 집 사람들이 고린도 교회 안의 다툼을 바울에게 알렸습니다.",
+  "t": 278.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_steph",
+  "name": "스데바나",
+  "ref": "고전 16:15–17",
+  "desc": "아가야에서 처음 믿은 집안의 일원으로 성도들을 섬겼습니다.",
+  "t": 279.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_fort",
+  "name": "브드나도",
+  "ref": "고전 16:17–18",
+  "desc": "스데바나와 아가이고와 함께 바울을 찾아가 위로했습니다.",
+  "t": 279.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_ach",
+  "name": "아가이고",
+  "ref": "고전 16:17–18",
+  "desc": "고린도에서 바울에게 와서 그의 마음을 시원하게 했습니다.",
+  "t": 279.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_titus",
+  "name": "디도",
+  "ref": "갈 2:1–3 · 딛 1:4–5",
+  "desc": "헬라인으로 바울과 함께 예루살렘에 갔고 그레데에서 교회를 돌보았습니다.",
+  "t": 280.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_epa",
+  "name": "에바브로디도",
+  "ref": "빌 2:25–30",
+  "desc": "빌립보 교회가 보낸 동역자로 바울을 돕다가 큰 병을 앓았습니다.",
+  "t": 280.4,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_eu",
+  "name": "유오디아",
+  "ref": "빌 4:2–3",
+  "desc": "바울과 함께 복음을 위해 애썼으며 순두게와 한마음이 되라는 권면을 받았습니다.",
+  "t": 280.7,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_syn",
+  "name": "순두게",
+  "ref": "빌 4:2–3",
+  "desc": "바울은 복음을 위해 함께 수고한 순두게와 유오디아를 도와 달라고 부탁했습니다.",
+  "t": 281,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_clem",
+  "name": "글레멘드",
+  "ref": "빌 4:3",
+  "desc": "빌립보 교회에 보내는 편지에서 바울이 동역자로 소개했습니다.",
+  "t": 281.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_eph",
+  "name": "에바브라",
+  "ref": "골 4:12–13",
+  "desc": "골로새의 성도들이 하나님의 뜻 안에 굳게 서도록 기도했습니다.",
+  "t": 281.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_luke",
+  "name": "누가",
+  "ref": "골 4:14 · 딤후 4:11",
+  "desc": "바울이 사랑하는 의사라고 부른 동역자로 마지막까지 그의 곁을 지켰습니다.",
+  "t": 281.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_dem",
+  "name": "데마",
+  "ref": "골 4:14 · 딤후 4:10",
+  "desc": "바울과 함께 문안을 전했으나 훗날 그를 떠나 데살로니가로 갔습니다.",
+  "t": 282.2,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_nym",
+  "name": "눔바",
+  "ref": "골 4:15",
+  "desc": "그의 집에서 모이던 교회와 함께 바울의 문안을 받았습니다.",
+  "t": 282.5,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_phil",
+  "name": "빌레몬",
+  "ref": "몬 1:1,15–17",
+  "desc": "바울로부터 오네시모를 사랑받는 형제로 맞아 달라는 부탁을 받았습니다.",
+  "t": 282.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_ones",
+  "name": "오네시모",
+  "ref": "몬 1:10–16",
+  "desc": "바울이 감옥에서 얻은 아들이라 부르며 빌레몬에게 돌려보낸 사람입니다.",
+  "t": 283.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_app",
+  "name": "압비아",
+  "ref": "몬 1:2",
+  "desc": "빌레몬과 함께 편지를 받은 자매입니다.",
+  "t": 283.4,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_arch",
+  "name": "아킵",
+  "ref": "몬 1:2 · 골 4:17",
+  "desc": "바울은 그에게 주님 안에서 받은 직분을 이루라고 당부했습니다.",
+  "t": 283.8,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_onesi",
+  "name": "오네시보로",
+  "ref": "딤후 1:16–18",
+  "desc": "바울의 결박을 부끄러워하지 않고 로마에서 그를 찾아가 격려했습니다.",
+  "t": 284.1,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_car",
+  "name": "가보",
+  "ref": "딤후 4:13",
+  "desc": "바울이 드로아에서 그에게 겉옷을 맡겨 두었습니다.",
+  "t": 284.4,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_lin",
+  "name": "리노",
+  "ref": "딤후 4:21",
+  "desc": "바울을 통해 디모데에게 안부를 전했습니다.",
+  "t": 284.7,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_cla",
+  "name": "글라우디아",
+  "ref": "딤후 4:21",
+  "desc": "리노 등과 함께 디모데에게 문안을 보냈습니다.",
+  "t": 285,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_diot",
+  "name": "디오드레베",
+  "ref": "요삼 1:9–10",
+  "desc": "으뜸이 되려 하며 방문한 형제들을 받아들이지 않아 책망받았습니다.",
+  "t": 285.3,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_deme",
+  "name": "요한서신의 데메드리오",
+  "ref": "요삼 1:12",
+  "desc": "여러 사람에게 좋은 평판을 받은 인물로 소개됐습니다.",
+  "t": 285.6,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ },
+ {
+  "id": "nt_ant",
+  "name": "안디바",
+  "ref": "계 2:13",
+  "desc": "버가모에서 신실하게 증언하다가 목숨을 잃었습니다.",
+  "t": 285.9,
+  "parent": null,
+  "group": "witness",
+  "act": 12
+ }
+]
