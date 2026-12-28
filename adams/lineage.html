@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>인류계보 3D · 아담부터 예수님까지</title>
-<meta name="description" content="열두 장면으로 따라가는 성경의 계보. 인물의 이름을 누르거나 애덤스 연대표를 한국과 세계의 역사와 나란히 읽어 보세요.">
+<title>인류계보  ·  한 사람에게서</title>
+<meta name="description" content="한 사람에게서 시작된 인류의 흐름을 열두 장면으로 따라갑니다. 인물의 이름을 누르거나 애덤스 연대표를 한국과 세계의 역사와 나란히 읽어 보세요.">
 <meta name="theme-color" content="#03060d"><link rel="icon" href="data:,">
-<link rel="preload" as="font" href="lineage.woff2?v=3" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="river.woff2" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Adams;src:url(lineage.woff2) format("woff2");font-weight:400 900;font-display:swap}
-:root{color-scheme:dark;--ivory:#fff3d9;--sand:#ebc68b;--dim:#a9b4c4;--rule:#d7e5ff26;--type:Adams,AppleMyungjo,Batang,serif;--in:clamp(22px,4.5vw,88px)}
+@font-face{font-family:River;src:url(river.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{color-scheme:dark;--ivory:#fff3d9;--sand:#ebc68b;--dim:#a9b4c4;--rule:#d7e5ff26;--type:River,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--in:clamp(22px,4.5vw,88px)}
 *{box-sizing:border-box}
 body{margin:0;background:#03060d;color:var(--ivory);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 button,a,select,input{color:inherit;background:none;border:0;font:inherit;cursor:pointer;touch-action:manipulation}
@@ -121,29 +121,123 @@ summary:after{content:'+';color:var(--sand);margin-left:auto}details[open]>summa
 }
 @media(max-width:370px){#label #era{display:none}#caption h1{font-size:19px}}
 @media(max-height:560px){#caption{bottom:72px}#label{font-size:11px}#key{font-size:11px}}
+
+/* The film keeps a single horizon. Controls dissolve without moving the caption. */
+:root{--sand:#e8cc9c;--rule:#c4d8dc25;--ivory:#f7f3e8;--dim:#a4b7bd;--in:clamp(20px,4.6vw,94px)}
+body{font-family:var(--type);background:#040910;font-weight:410}
+header{padding-top:max(18px,env(safe-area-inset-top));background:linear-gradient(#040910d4,transparent)}
+.brand{font:530 19px var(--type);letter-spacing:.14em;gap:12px;white-space:nowrap}
+.brand svg{width:37px;height:37px;stroke-width:1.2}
+nav{gap:24px;font-size:13px;font-weight:420;color:#d0dcdf}
+nav svg{width:16px;height:16px}
+nav button:hover{color:var(--sand)}
+#label{font-size:12px;top:82px;color:#a0b3bf;letter-spacing:.025em}
+#label strong{font:400 12px var(--type);color:#dec595;letter-spacing:.12em;font-variant-numeric:tabular-nums}
+#key{font-size:12px;opacity:.76}
+#caption{left:var(--in);transform:none;width:calc(100% - var(--in)*2);max-width:1040px;text-align:left;bottom:108px}
+#caption h1,#caption.intro h1,#caption.person h1{font:360 clamp(23px,2.3vw,39px)/1.43 var(--type);letter-spacing:-.037em;text-wrap:balance}
+#caption.intro h1{font-size:clamp(31px,3.45vw,58px);font-weight:310;letter-spacing:-.045em}
+#caption p,#caption.person p{font:400 clamp(13px,1vw,16px)/1.6 var(--type);color:#b7c6ce;max-width:770px;margin:7px 0 0;letter-spacing:.012em}
+#caption.person h1{font-size:23px}#caption button{padding:4px 1px;margin-right:20px;color:var(--sand);border-bottom:1px solid var(--rule)}
+#caption button:after{content:'  ›'}
+#caption #back{color:var(--dim)}
+#theater.quiet #label,#theater.quiet #key{top:82px}
+#theater.quiet #caption{bottom:108px}
+#theater.quiet footer{opacity:.05}
+#theater.quiet #label,#theater.quiet #key{opacity:.65}
+#theater.quiet #number{opacity:.35}
+#label,#key{transition:opacity 1s}
+#theater:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(to top,#040910 0%,#040910ba 12%,transparent 32%,transparent 83%,#04091096)}
+#track #play{width:40px;height:40px;background:transparent;border:1px solid #dec5959b;color:var(--sand)}
+#track #play:hover{background:var(--sand);color:#041421}
+#bar{height:1px;background:linear-gradient(90deg,#ecd2aaac var(--progress),#c5d2cd42 var(--progress))}
+#rail i{height:5px;top:9px;width:1px;background:#eee3ce70}
+#seek::-webkit-slider-thumb{width:9px;height:9px;background:#f5dab0}
+#track{font-size:13px;color:#d3dcdf}
+#clock{font-size:12px;letter-spacing:.05em}
+#helper{font-size:12px;letter-spacing:.025em;color:#91a9b3}
+#sound{color:var(--sand);position:relative}
+#sound[aria-pressed=true] .silent,#sound[aria-pressed=false] .playing{display:none}
+#sound[aria-pressed=false]{color:#adbdc4}
+#sound span{font-size:12px}
+#sound[aria-pressed=true] span{display:none}
+#notice{position:absolute;right:var(--in);bottom:105px;font-size:12px;color:#ead4ab;max-width:290px;text-align:right;pointer-events:none}
+#notice:empty{display:none}
+#city,#chapters{white-space:nowrap}
+#city[aria-pressed=true]{color:var(--sand)}
+#drawer,.row{background:#08131b}#drawer{padding-inline:28px}
+.row h2{font-size:23px;font-weight:420}
+#box button b,summary{font-weight:480;font-size:16px}
+#box em{font-style:normal;color:var(--sand)}
+#box button{align-items:center}
+#box button span{max-width:54%}
+#box .rel li{list-style:none}
+#box .rel{padding:0;margin:0}
+#box .rel small{font-size:12px}
+#box .rel span{display:grid;grid-template-columns:1fr;row-gap:3px;color:#c1d9dc}
+#box h3{font-weight:450;font-size:16px;margin:32px 0 4px;color:var(--sand)}
+#maplink{pointer-events:auto}
+#box p.finding{font-weight:430}
+#box .groupNote{color:#98b7c1;font-size:13px;line-height:1.7}
+#box .switch{position:sticky;top:68px;background:#08131b;z-index:1}
+#box input{border-radius:2px}
+#caption.person p{word-break:keep-all}
+@media(max-width:1070px){#helper{display:none}}
+@media(max-width:850px){#sound span{display:none}nav{gap:16px}}
+@media(max-width:720px){
+ :root{--in:16px}.brand{font-size:16px;gap:6px;letter-spacing:.06em}.brand svg{width:24px;height:24px}
+ header{padding-top:max(9px,env(safe-area-inset-top))}nav{gap:14px;font-size:12px}nav button{gap:0}nav a{padding-left:0}
+ #label,#theater.quiet #label{top:60px;font-size:11px}#living{font-size:11px}
+ #key,#theater.quiet #key{top:89px;font-size:11px}
+ #caption,#theater.quiet #caption,#caption.person{bottom:102px;max-width:calc(100% - 32px)}
+ #caption h1,#caption.intro h1,#caption.person h1{font-size:clamp(18px,5.3vw,25px);font-weight:390;line-height:1.42}
+ #caption.intro h1{font-size:28px}
+ #caption p,#caption.person p{font-size:12px;line-height:1.55;word-break:keep-all}
+ #caption button{font-size:12px}#clock{font-size:11px}#clock span{display:none}
+ #track #play{width:34px;height:34px}#track{gap:2px}#track .cluster{gap:5px}#track button{min-width:26px}
+ #chapters{font-size:0;gap:0!important}#track #speed{font-size:12px;width:43px}
+ #track svg{width:17px}#drawer{padding-inline:20px}#box button b{font-size:15px}
+ #notice{top:105px;text-align:left;bottom:auto;left:var(--in)}
+}
+@media(max-width:405px){#track .cluster{gap:2px}nav{gap:11px}#track #screen{display:none}}
+@media(max-width:360px){.brand svg{display:none}nav{gap:8px}#track #reset{min-width:22px}#track .cluster{gap:0}}
+@media(max-height:560px){
+ header{padding-top:3px}#label,#key,#theater.quiet #label,#theater.quiet #key{top:48px}
+ #caption,#caption.person,#theater.quiet #caption{bottom:72px}
+ #caption h1,#caption.intro h1,#caption.person h1{font-size:17px}
+ #caption p,#caption.person p{font-size:12px;margin-top:2px;line-height:1.35}
+ #track #play{height:32px;width:32px}#caption.person p{max-height:50px;overflow:auto;pointer-events:auto}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+#rail #trace{position:absolute;left:0;bottom:13px;width:100%;height:21px;pointer-events:none;stroke-width:.85;stroke:#c0d7d7;opacity:.22;fill:#95ccd41f;clip-path:inset(0 calc(100% - var(--progress)) 0 0)}
+#caption{pointer-events:none}#caption button{pointer-events:auto}
+@media(max-width:720px){#rail #trace{height:13px}}
+@media(max-height:560px){#rail #trace{height:9px}}
 </style></head>
 <body><main id="theater">
-<canvas id="sky" aria-label="성경 인물 계보. 밝은 끝점은 그해 살아 있는 사람입니다. 드래그하여 회전하고 이름을 눌러 성경 구절과 소개를 읽으세요."></canvas>
+<canvas id="sky" aria-label="성경 인물 계보. 한 사람의 생애와 성경에 기록된 때를 따라가세요. 드래그하여 회전하고 이름을 눌러 성경 구절과 소개를 읽으세요."></canvas>
 <header><button class="brand" id="home" title="첫 장면">
-<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><ellipse cx="20" cy="20" rx="20" ry="7" transform="rotate(-35 20 20)"/><path d="M20 9v22m-6-15h12"/><circle cx="36.4" cy="8.7" r="2" fill="currentColor"/></svg>인류계보 <span>3D</span></button>
-<nav><button id="people"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>인물<span>찾기</span></button><button id="compare">연대 비교</button><a href="index.html" id="atlas"><svg viewBox="0 0 24 24"><path d="M21 5C16 4 14 5 12 7 10 5 8 4 3 5v14q5-1 9 1 4-2 9-1ZM12 7v13"/></svg>연대표</a></nav></header>
+<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 23C17 21 13 6 32 5M3 23C18 21 23 11 36 14M3 23C20 21 22 28 35 22M3 23C20 21 14 36 31 34"/><g fill="currentColor" stroke="none"><circle cx="32" cy="5" r="1.65"/><circle cx="36" cy="14" r="1.65"/><circle cx="35" cy="22" r="1.65"/><circle cx="31" cy="34" r="1.65"/><circle cx="3" cy="23" r="2.4"/></g></svg>인류계보</button>
+<nav><button id="city" aria-pressed="false" title="열두 장면을 한 공간에 겹쳐 보기"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>겹쳐 보기</button><button id="people"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>인물<span>찾기</span></button><button id="compare">연대<span>비교</span></button><a href="index.html" id="atlas"><svg viewBox="0 0 24 24"><path d="M21 5C16 4 14 5 12 7 10 5 8 4 3 5v14q5-1 9 1 4-2 9-1ZM12 7v13"/></svg>연대표</a></nav></header>
 <div id="label"><strong id="num"></strong><span id="era"></span><span id="year"></span><button id="living" title="이때 함께 살아 있던 세대" hidden><span id="countNow"></span><svg viewBox="0 0 20 20"><path d="m4 7 6 6 6-6"/></svg></button></div>
 <div id="key" hidden>━ 마태복음 <span>━ 누가복음</span></div>
-<section id="caption"><h1 id="title">아담부터 예수님까지</h1><p id="desc">계보를 불러오고 있습니다.</p><button id="back" hidden>장면으로 돌아가기</button></section>
+<section id="caption"><h1 id="title">아담부터 예수님까지</h1><p id="desc">계보를 불러오고 있습니다.</p><button id="maplink" hidden>관계와 같은 시대의 인물</button><button id="back" hidden>장면으로 돌아가기</button></section>
+<div role="status" id="notice"></div><audio id="score" preload="metadata" src="seventh.mp3"></audio>
 <footer>
-<div id="rail"><div id="bar"></div><input id="seek" type="range" value="0" min="0" max="289.9" step=".1" aria-label="재생 위치"></div>
+<div id="rail"><svg id="trace" viewBox="0 0 870 26" preserveAspectRatio="none" aria-hidden="true"><path id="profile"/></svg><div id="bar"></div><input id="seek" type="range" value="0" min="0" max="289.9" step=".1" aria-label="재생 위치"></div>
 <div id="track"><div class="cluster">
 <button id="prev" aria-label="이전 장면" title="이전 장면"><svg viewBox="0 0 24 24"><path d="M5 5v14L5 12 20 4v16L5 12"/></svg></button>
 <button id="play" aria-label="재생" title="재생 (Space)"><svg viewBox="0 0 24 24"><path id="symbol" d="M6 4L20 12 6 20Z"/></svg></button>
 <button id="next" aria-label="다음 장면" title="다음 장면"><svg viewBox="0 0 24 24"><path d="M19 5v14L19 12 4 4v16l15-8"/></svg></button>
 <div id="clock"><b id="position">0:00</b><span> / 4:50</span></div></div>
 <div id="helper">이름을 누르면 인물 소개가 열립니다</div><div class="cluster">
+<button id="sound" aria-pressed="false" aria-label="음악 켜기" title="베토벤 교향곡 7번 2악장"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="playing" d="M16 8q4 4 0 8M19 5q7 7 0 14"/><path class="silent" d="m16 10 5 5m0-5-5 5"/></svg><span>음악 켜기</span></button>
 <button id="chapters" title="12막 목차" aria-label="12막 목차"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5m-.5 6h.5m-.5 6h.5"/></svg>목차</button>
-<select id="speed" aria-label="재생 속도"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option></select>
+<select id="speed" aria-label="재생 속도"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="4">4×</option></select>
 <button id="reset" aria-label="시점 초기화" title="시점 초기화"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1.5 7"/></svg></button>
 <button id="screen" aria-label="전체 화면" title="전체 화면"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></button>
 </div></div></footer>
 <dialog id="drawer" aria-labelledby="drawerTitle"><div class="row"><h2 id="drawerTitle"></h2><button aria-label="닫기" id="close"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><div id="box"></div></dialog>
 </main>
-<script src="events.js"></script><script src="space.js?v=3"></script><script src="lineage.js?v=3"></script></body></html>
+<script src="events.js"></script><script src="world.js?v=4"></script><script src="space.js?v=4"></script><script src="lineage.js?v=4"></script></body></html>
 
